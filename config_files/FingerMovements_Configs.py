@@ -12,11 +12,11 @@ class Config(object):
         self.window_size_val = 5
         self.time_denpen_len_val = 10
 
-        self.convo_time_length = 7
+        self.convo_time_length = 11
         # self.features_len = 18
 
 
-        self.kernel_size = 5
+        self.kernel_size = 3
         self.stride = 1
 
         self.hidden_channels = 128
@@ -31,29 +31,29 @@ class Config(object):
 
 
         self.num_classes = 2
-        self.dropout = 0.2
+        self.dropout = 0.1
         # self.features_len = 18
 
         # training configs
-        self.num_epoch = 50
+        self.num_epoch = 20
 
         # optimizer parameters
         self.beta1 = 0.9
         self.beta2 = 0.99
-        self.lr = 5e-4
-        self.weight_decay = 3e-4
+        self.lr = 1e-3
+        self.weight_decay = 1e-3
 
         # data parameters
         self.drop_last = False
-        self.batch_size = 4
-        self.batch_size_test = 4
+        self.batch_size = 64
+        self.batch_size_test = 64
 
         self.Context_Cont = Context_Cont_configs()
         self.augmentation = augmentations()
 
         self.dimension_token = 128
         self.dimension_state = 64
-        self.dimension_conv = 5
+        self.dimension_conv = 3
         self.expand = 4
         self.num_local_layers = 2
         self.num_global_layers = 2
@@ -73,10 +73,10 @@ class Config(object):
         self.top_k = 8
         self.epsilon = 50
         self.log_beta = 3.0
-        self.supcon_weight = 0.0
-        self.compare_weight = 0.2
+        self.supcon_weight = 0.1
+        self.compare_weight = 0.0
         self.similarity_threshold = 0.3
-        self.graph_mode = "true"
+        self.graph_mode = "none"
         self.edge_num = 8
         self.mpnn_message_scales = None
         self.similar_edge = 3

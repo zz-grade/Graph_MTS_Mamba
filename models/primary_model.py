@@ -5,7 +5,7 @@ from sympy import totient
 from datetime import datetime
 import os, threading, traceback, torch
 
-
+from models.Cnn_more import MultiScaleConcatCNN
 from models.Construction_anchor import AnchorRouter, SparseHBuilder
 from models.Fre_GraphCont import FreqGraphEncoder
 from models.GraphMamba import GraphMambaGMN, BidirectionalMamba
@@ -13,7 +13,7 @@ from models.Graph_GNN import GraphGNN
 from models.Graph_construction import Feature_extractor_1DCNN_Tiny, Dot_Graph_Construction, TopKNeuralSparseSparsifier, \
     Mask_Matrix, \
     NeuralSparseSparsifier, Dot_Graph_Construction_weights, NeuralSparseSparsifier_Mul, \
-    ThresholdNeuralSparseSparsifier
+    ThresholdNeuralSparseSparsifier, Dot_Graph_Construction_thre, WeightedMultiScaleCNN
 from models.Mamba_CNN import NodeTemporalConv
 from models.augmentation import contrastive_loss, disturbance_correlations_edge_index, \
     augment_with_adaptive_shift
@@ -35,8 +35,17 @@ class Base_model(nn.Module):
         self.hidden_dim = configs.hidden_channels
         self.output_dim = configs.final_out_channels
         self.time_length = configs.convo_time_length
-        self.Time_Graph_contrustion = Feature_extractor_1DCNN_Tiny(configs.window_size, 32, configs.hidden_channels,
-                                                                   configs.kernel_size, configs.stride, configs.dropout)
+        # self.Time_Graph_contrustion = Feature_extractor_1DCNN_Tiny(configs.window_size, 32, configs.hidden_channels,
+        #                                                            configs.kernel_size, configs.stride, configs.dropout)
+        self.Time_Graph_contrustion = MultiScaleConcatCNN(
+            input_channels=configs.window_size,
+            num_hidden=32,
+            out_dim=configs.branch_dim,
+            target_length=configs.convo_time_length,
+            kernel_sizes=(1, 3, 5, 7, 9),
+            dropout=configs.dropout,
+        )
+
         self.Time_embed = Feature_extractor_1DCNN_Tiny(configs.window_size, 32, configs.hidden_channels,
                                                                    configs.kernel_size, configs.stride, configs.dropout)
         self.sparseEdge = NeuralSparseSparsifier(configs, configs.similarity_threshold, configs.similar_edge, configs.hidden_channels)
@@ -103,6 +112,7 @@ class Base_model(nn.Module):
         cnn_features = torch.reshape(cnn_features, [b_samples, -1, self.hidden_dim])  # size is (b_samples, tlen * num_nodes, dimension)
         # print(datetime.now(), "构建时间戳图开始")
         Adj_input = Dot_Graph_Construction(GC_input, self.device)
+        Adj_input_2 = Dot_Graph_Construction_thre(GC_input, self.device)
         # Adj_input = self.graph_weight(GC_input)
         # loss_cl = neighbor_contrastive_loss_ratio(GC_input, Adj_input)
 
@@ -111,7 +121,7 @@ class Base_model(nn.Module):
         GC_input = torch.reshape(GC_input, [b_samples, -1, self.hidden_dim])
         cnn_features = torch.reshape(cnn_features, [b_samples, -1, self.hidden_dim])
         Adj_output, Adj_weight = self.sparseEdge(GC_input, Adj_input, num_nodes)
-        Adj_topk, Adj_k_weight = self.sparseEdge_the(GC_input, Adj_input, num_nodes)
+        Adj_topk, Adj_k_weight = self.sparseEdge_the(GC_input, Adj_input_2, num_nodes)
 
         # self.imdiscover(GC_input, Adj_output, Adj_weight)
         # Adj_input = disturbance_correlations_edge_index(Adj_input, 10)

@@ -779,6 +779,82 @@ def Dot_Graph_Construction(node_features, device):
     return Adj
 
 
+def Dot_Graph_Construction_thre(
+        node_features,
+        device=None,
+        threshold=0.1,
+        edge_num=10
+):
+    """
+    node_features: (B, N, D)
+    """
+    B, N, _ = node_features.shape
+    device = node_features.device
+
+    # 余弦相似度
+    features = fun.normalize(node_features, p=2, dim=-1)
+    similarity = torch.bmm(
+        features,
+        features.transpose(1, 2)
+    )
+
+    eye_mask = torch.eye(
+        N,
+        device=device,
+        dtype=torch.bool
+    ).unsqueeze(0).expand(B, -1, -1)
+
+    # 相似度达到阈值的非自环候选边
+    candidate_mask = (similarity >= threshold) & (~eye_mask)
+
+    # 为候选边生成随机分数
+    random_score = torch.rand_like(similarity)
+    random_score = random_score.masked_fill(
+        ~candidate_mask,
+        float("-inf")
+    )
+
+    # 每个节点随机选取最多 10 条候选边
+    k = min(edge_num, max(N - 1, 1))
+    k = N // 10
+    selected_index = torch.topk(
+        random_score,
+        k=k,
+        dim=-1
+    ).indices
+
+    # 排除候选边不足 10 条时选中的无效位置
+    selected_valid = candidate_mask.gather(
+        dim=-1,
+        index=selected_index
+    )
+
+    selected_mask = torch.zeros_like(
+        candidate_mask
+    )
+
+    selected_mask.scatter_(
+        dim=-1,
+        index=selected_index,
+        src=selected_valid
+    )
+
+    # 保留选中边的相似度作为权重
+    Adj = similarity * selected_mask.to(similarity.dtype)
+
+    # 行归一化
+    Adj = Adj / Adj.sum(
+        dim=-1,
+        keepdim=True
+    ).clamp_min(1e-8)
+
+    # 添加自环
+    Adj = Adj + eye_mask.to(Adj.dtype)
+
+    return Adj
+
+
+
 class Dot_Graph_Construction_weights(nn.Module):
     def __init__(self, input_dim, hidden_dim=None, normalize=True):
         super().__init__()
@@ -858,6 +934,45 @@ def Mask_Matrix(num_node, time_length, decay_rate):
     return Adj
 
 
+class MultiScaleConv1d(nn.Module):
+    def __init__(
+        self,
+        in_channels,
+        out_channels,
+        kernel_sizes=(1, 3, 5, 7, 9),
+        stride=1,
+    ):
+        super().__init__()
+
+        if len(kernel_sizes) != 5 or len(set(kernel_sizes)) != 5:
+            raise ValueError("必须提供五个不同大小的卷积核")
+
+        # 将输出通道分配给五个卷积分支
+        base, remainder = divmod(out_channels, len(kernel_sizes))
+        branch_channels = [
+            base + (i < remainder)
+            for i in range(len(kernel_sizes))
+        ]
+
+        self.convs = nn.ModuleList([
+            nn.Conv1d(
+                in_channels=in_channels,
+                out_channels=channels,
+                kernel_size=kernel_size,
+                stride=stride,
+                padding=kernel_size // 2,
+                bias=False,
+            )
+            for kernel_size, channels in zip(
+                kernel_sizes, branch_channels
+            )
+        ])
+
+    def forward(self, x):
+        outputs = [conv(x) for conv in self.convs]
+        return torch.cat(outputs, dim=1)
+
+
 
 def Conv_GraphST(input, time_window_size, stride):
     ## input size is (bs, time_length, num_sensors, feature_dim)
@@ -881,3 +996,191 @@ def sample_gumbel(shape, device, eps=1e-10):
 # ====== 温度 tau 的一个常用退火（从大到小）:contentReference[oaicite:9]{index=9}
 def tau_anneal(epoch, r=1e-2, tau_min=0.05):
     return max(tau_min, float(torch.exp(torch.tensor(-r * epoch))))
+
+
+class WeightedMultiScaleConv1d(nn.Module):
+    def __init__(
+        self,
+        in_channels,
+        out_channels,
+        kernel_sizes=(1, 3, 5, 7, 9),
+        stride=1,
+        bias=False,
+    ):
+        super().__init__()
+
+        if len(kernel_sizes) != 5 or len(set(kernel_sizes)) != 5:
+            raise ValueError("需要提供五个不同大小的卷积核")
+
+        # 每个卷积分支输出相同维度
+        self.convs = nn.ModuleList([
+            nn.Conv1d(
+                in_channels=in_channels,
+                out_channels=out_channels,
+                kernel_size=k,
+                stride=stride,
+                padding=k // 2,
+                bias=bias,
+            )
+            for k in kernel_sizes
+        ])
+
+        # 五个可学习权重，初始时权重相同
+        self.weight_logits = nn.Parameter(
+            torch.zeros(len(kernel_sizes))
+        )
+
+    def forward(self, x):
+        # 每个元素形状：[B, C, L]
+        branch_outputs = [conv(x) for conv in self.convs]
+
+        # [5, B, C, L]
+        branch_outputs = torch.stack(branch_outputs, dim=0)
+
+        # 保证权重非负且总和为1
+        weights = torch.softmax(self.weight_logits, dim=0)
+
+        # [5, 1, 1, 1]
+        weights = weights.view(-1, 1, 1, 1)
+
+        # 加权融合：[B, C, L]
+        output = torch.sum(
+            branch_outputs * weights,
+            dim=0,
+        )
+
+        return output
+
+    def get_weights(self):
+        """返回五个卷积核当前的融合权重。"""
+        return torch.softmax(
+            self.weight_logits.detach(),
+            dim=0,
+        )
+
+
+class WeightedMultiScaleCNN(nn.Module):
+    def __init__(
+        self,
+        input_channels,
+        num_hidden,
+        out_dim,
+        kernel_sizes=(1, 3, 5, 7, 9),
+        stride=1,
+        dropout=0.2,
+    ):
+        super().__init__()
+
+        self.kernel_sizes = kernel_sizes
+
+        # 每种卷积核都有独立的三层卷积网络
+        self.branches = nn.ModuleList([
+            ThreeLayerConvBranch(
+                input_channels=input_channels,
+                num_hidden=num_hidden,
+                out_dim=out_dim,
+                kernel_size=kernel_size,
+                stride=stride,
+                dropout=dropout,
+            )
+            for kernel_size in kernel_sizes
+        ])
+
+        # 每个三层卷积分支对应一个可学习权重
+        self.weight_logits = nn.Parameter(
+            torch.zeros(len(kernel_sizes))
+        )
+
+    def forward(self, x):
+        # 每个分支输出：[B, out_dim, L]
+        branch_outputs = [
+            branch(x) for branch in self.branches
+        ]
+
+        # [5, B, out_dim, L]
+        branch_outputs = torch.stack(
+            branch_outputs,
+            dim=0,
+        )
+
+        # 权重非负且总和为1：[5]
+        weights = torch.softmax(
+            self.weight_logits,
+            dim=0,
+        )
+
+        # 加权融合
+        output = torch.sum(
+            branch_outputs * weights[:, None, None, None],
+            dim=0,
+        )
+
+        return output
+
+    def get_weights(self):
+        return {
+            kernel_size: weight.item()
+            for kernel_size, weight in zip(
+                self.kernel_sizes,
+                torch.softmax(
+                    self.weight_logits.detach(),
+                    dim=0,
+                ),
+            )
+        }
+
+
+class ThreeLayerConvBranch(nn.Module):
+    """一种卷积核对应的三层卷积分支。"""
+
+    def __init__(
+        self,
+        input_channels,
+        num_hidden,
+        out_dim,
+        kernel_size,
+        stride=1,
+        dropout=0.2,
+    ):
+        super().__init__()
+
+        # 推荐使用奇数卷积核，保证时间长度不变
+        padding = kernel_size // 2
+
+        self.network = nn.Sequential(
+            nn.Conv1d(
+                input_channels,
+                num_hidden,
+                kernel_size=kernel_size,
+                stride=stride,
+                padding=padding,
+                bias=False,
+            ),
+            nn.BatchNorm1d(num_hidden),
+            nn.ReLU(),
+            nn.Dropout(dropout),
+
+            nn.Conv1d(
+                num_hidden,
+                num_hidden * 2,
+                kernel_size=kernel_size,
+                padding=padding,
+                bias=False,
+            ),
+            nn.BatchNorm1d(num_hidden * 2),
+            nn.ReLU(),
+            nn.Dropout(dropout),
+
+            nn.Conv1d(
+                num_hidden * 2,
+                out_dim,
+                kernel_size=kernel_size,
+                padding=padding,
+                bias=False,
+            ),
+            nn.BatchNorm1d(out_dim),
+            nn.ReLU(),
+        )
+
+    def forward(self, x):
+        return self.network(x)

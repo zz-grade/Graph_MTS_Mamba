@@ -7,7 +7,7 @@ class Config(object):
         self.window_size = 16
         self.time_denpen_len = 8
 
-        self.convo_time_length = 17
+        self.convo_time_length = 8
         # self.features_len = 18
 
 
@@ -45,7 +45,7 @@ class Config(object):
         self.Context_Cont = Context_Cont_configs()
         self.augmentation = augmentations()
 
-        self.dimension_token = 128
+        self.dimension_token = 64
         self.dimension_state = 64
         self.dimension_conv = 4
         self.expand = 2
@@ -61,9 +61,13 @@ class Config(object):
         self.decay_rate = 0.7
 
         self.use_mpnn = 1
+        self.top_k = 8
         self.mpnn_layer = 1
         self.log_beta = 3.0
         self.supcon_weight = 0.3
+        self.compare_weight = 0.2
+        self.similarity_threshold = 0.3
+        self.graph_mode = "true"
         self.epsilon = 20
 
 

@@ -4,8 +4,8 @@ class Config(object):
         # self.input_channels = 28
         self.num_nodes = 144
 
-        self.window_size = 31
-        self.time_denpen_len = 2
+        self.window_size = 2
+        self.time_denpen_len = 31
         self.window_size_train = 5
         self.time_denpen_len_train = 10
 
@@ -16,10 +16,13 @@ class Config(object):
         # self.features_len = 18
 
 
-        self.kernel_size = 4
+        self.kernel_size = 3
         self.stride = 1
 
-        self.hidden_channels = 128
+        self.branch_dim = 64
+        self.cnn_feature_dim = 320
+
+        self.hidden_channels = 320
         self.final_out_channels = 64
         #
         # self.hidden_channels = 96
@@ -36,7 +39,7 @@ class Config(object):
         # self.features_len = 18
 
         # training configs
-        self.num_epoch = 15
+        self.num_epoch = 10
 
         # optimizer parameters
         self.beta1 = 0.9
@@ -46,13 +49,13 @@ class Config(object):
 
         # data parameters
         self.drop_last = False
-        self.batch_size = 32
-        self.batch_size_test = 32
+        self.batch_size = 8
+        self.batch_size_test = 8
 
         self.Context_Cont = Context_Cont_configs()
         self.augmentation = augmentations()
 
-        self.dimension_token = 64
+        self.dimension_token = 128
         self.dimension_state = 64
         self.dimension_conv = 4
         self.expand = 2
@@ -74,8 +77,8 @@ class Config(object):
         self.top_k = 8
         self.epsilon = 50
         self.log_beta = 3.0
-        self.supcon_weight = 0.0
-        self.compare_weight = 0.2
+        self.supcon_weight = 0.1
+        self.compare_weight = 0.1
         self.similarity_threshold = 0.3
         self.graph_mode = "true"
         self.edge_num = 8

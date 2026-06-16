@@ -1,12 +1,12 @@
 class Config(object):
     def __init__(self):
         # 本项目预处理会把 SpokenArabicDigits_eq 的 65 裁成 64
-        _base(self, num_nodes=13, seq_len=64, time_len=16, window=4,
+        _base(self, num_nodes=13, seq_len=64, time_len=13, window=5,
               num_classes=10, batch_size=64, epochs=30, lr=5e-4)
 
 def _base(c, num_nodes, seq_len, time_len, window, num_classes,
           batch_size, epochs, lr, hidden=64, token=64, dropout=0.1,
-          supcon=0.0, compare=0.2):
+          supcon=0.1, compare=0.1):
     assert time_len * window == seq_len
 
     c.input_channels = num_nodes

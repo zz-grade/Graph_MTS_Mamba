@@ -1,72 +1,75 @@
 class Config(object):
     def __init__(self):
-        # model configs
-        self.input_channels = 9
-        self.num_nodes = 9
+        _base(self, num_nodes=9, seq_len=144, time_len=6, window=24,
+              num_classes=25, batch_size=128, epochs=60, lr=3e-4)
 
-        self.window_size = 6
-        self.time_denpen_len = 24
+def _base(c, num_nodes, seq_len, time_len, window, num_classes,
+          batch_size, epochs, lr, hidden=64, token=64, dropout=0.1,
+          supcon=0.1, compare=0.1):
+    assert time_len * window == seq_len
 
-        self.window_size_train = 6
-        self.time_denpen_len_train = 24
+    c.input_channels = num_nodes
+    c.num_nodes = num_nodes
+    c.window_size = window
+    c.time_denpen_len = time_len
+    c.window_size_train = window
+    c.time_denpen_len_train = time_len
+    c.window_size_val = window
+    c.time_denpen_len_val = time_len
 
+    c.kernel_size = 4
+    c.stride = 1
+    c.convo_time_length = time_len
 
-        self.window_size_val = 5
-        self.time_denpen_len_val = 10
+    c.hidden_channels = hidden
+    c.final_out_channels = 64
+    c.dimension_token = token
+    c.dimension_state = 64
+    c.dimension_conv = 4
+    c.expand = 2
+    c.num_local_layers = 1
+    c.num_global_layers = 1
 
-        self.convo_time_length = 13
-        self.features_len = 18
+    c.num_classes = num_classes
+    c.dropout = dropout
+    c.num_epoch = epochs
+    c.beta1 = 0.9
+    c.beta2 = 0.99
+    c.lr = lr
+    c.weight_decay = 3e-4
 
+    c.drop_last = False
+    c.batch_size = batch_size
+    c.batch_size_test = batch_size
 
-        self.kernel_size = 4
-        self.stride = 1
+    c.wavelet_aug = True
+    c.random_aug = True
+    c.Context_Cont = Context_Cont_configs()
+    c.augmentation = augmentations()
 
-        self.hidden_channels = 64
-        self.final_out_channels = 64
-        #
-        # self.hidden_channels = 96
-        # self.final_out_channels = 64
+    c.use_mpnn = 1
+    c.mpnn_layer = 5
+    c.max_hop = 6
+    c.ran_num = 3
+    c.repeat_sample = 1
+    c.sample_num = 1
+    c.show_interval = 1
+    c.decay_rate = 0.7
 
-        self.wavelet_aug = True
-        self.random_aug = True
-
-
-        self.num_classes = 25
-        self.dropout = 0.05
-        # self.features_len = 18
-
-        # training configs
-        self.num_epoch = 40
-
-        # optimizer parameters
-        self.beta1 = 0.9
-        self.beta2 = 0.99
-        self.lr = 3e-4
-
-        # data parameters
-        self.drop_last = True
-        self.batch_size = 256
-        self.batch_size_test = 16
-
-        self.Context_Cont = Context_Cont_configs()
-        self.augmentation = augmentations()
-
-        self.dimension_token = 64
-        self.dimension_state = 64
-        self.dimension_conv = 4
-        self.expand = 2
-        self.num_local_layers = 1
-        self.num_global_layers = 3
-        self.use_mpnn = 0
-
-        self.max_hop = 2
-        self.ran_num = 3
-
-        self.repeat_sample = 2
-
-        self.show_interval = 1
-
-        self.decay_rate = 0.7
+    total_nodes = num_nodes * time_len
+    c.mlp_hidden = token * 4
+    c.top_k = min(8, total_nodes - 1)
+    c.edge_num = min(8, total_nodes - 1)
+    c.similar_edge = min(3, total_nodes - 1)
+    c.random_edge = min(8, total_nodes - 1)
+    c.num_anchors = min(8, num_nodes)
+    c.epsilon = 20
+    c.log_beta = 3.0
+    c.supcon_weight = supcon
+    c.compare_weight = compare
+    c.similarity_threshold = 0.3
+    c.graph_mode = "true"
+    c.mpnn_message_scales = None
 
 
 class augmentations(object):
@@ -74,7 +77,6 @@ class augmentations(object):
         self.jitter_scale_ratio = 0.3
         self.jitter_ratio = 0.8
         self.max_seg = 2
-        # self.wavelet_aug_coeffi = 0.3
         self.wavelet_aug_coeffi_weak = 0.003
         self.wavelet_aug_coeffi_strong = 0.008
 

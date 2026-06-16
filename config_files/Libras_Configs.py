@@ -4,17 +4,15 @@ class Config(object):
         self.input_channels = 2
         self.num_nodes = 2
 
-        # The loader reshapes each dimension from length 45 to (9, 5).
-        self.time_denpen_len = 9
-        self.window_size = 5
-        self.time_denpen_len_train = 9
-        self.window_size_train = 5
-        self.time_denpen_len_val = 9
-        self.window_size_val = 5
+        self.time_denpen_len = 11
+        self.window_size = 4
+        self.time_denpen_len_train = 11
+        self.window_size_train = 4
+        self.time_denpen_len_val = 11
+        self.window_size_val = 4
 
-        # With kernel_size=3, the current CNN maps length 9 to length 10.
-        self.convo_time_length = 10
-        self.kernel_size = 3
+        self.convo_time_length = 11
+        self.kernel_size = 4
         self.stride = 1
 
         self.hidden_channels = 64
@@ -45,11 +43,17 @@ class Config(object):
         self.num_local_layers = 1
         self.num_global_layers = 1
 
+        self.use_mpnn = 1
+        self.show_interval = 1
+
 
         self.mpnn_layer = 5
         self.epsilon = 20
+        self.top_k = 8
         self.log_beta = 3.0
-        self.supcon_weight = 0.3
+        self.supcon_weight = 0.1
+        self.compare_weight = 0.1
+        self.similarity_threshold = 0.3
         self.graph_mode = "true"
         self.edge_num = 8
         self.mpnn_message_scales = None
