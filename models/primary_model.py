@@ -35,14 +35,23 @@ class Base_model(nn.Module):
         self.hidden_dim = configs.hidden_channels
         self.output_dim = configs.final_out_channels
         self.time_length = configs.convo_time_length
-        # self.Time_Graph_contrustion = Feature_extractor_1DCNN_Tiny(configs.window_size, 32, configs.hidden_channels,
-        #                                                            configs.kernel_size, configs.stride, configs.dropout)
-        self.Time_Graph_contrustion = MultiScaleConcatCNN(
-            input_channels=configs.window_size,
-            num_hidden=32,
-            out_dim=configs.branch_dim,
-            target_length=configs.convo_time_length,
-            kernel_sizes=(1, 3, 5, 7, 9),
+        self.Time_Graph_contrustion = Feature_extractor_1DCNN_Tiny(configs.window_size, 32, configs.hidden_channels,
+                                                                   configs.kernel_size, configs.stride, configs.dropout)
+        # self.Time_Graph_contrustion = MultiScaleConcatCNN(
+        #     input_channels=configs.window_size,
+        #     num_hidden=32,
+        #     out_dim=configs.branch_dim,
+        #     target_length=configs.convo_time_length,
+        #     kernel_sizes=(1, 3, 5, 7, 9),
+        #     dropout=configs.dropout,
+        # )
+
+        self.Fre_graph = FreqGraphEncoder(
+            signal_length=None,
+            num_ts=configs.num_nodes,
+            hidden_size=configs.hidden_channels,
+            k=getattr(configs, "top_k", 8),
+            node_mode="time",
             dropout=configs.dropout,
         )
 
@@ -90,26 +99,15 @@ class Base_model(nn.Module):
         cnn_features = torch.transpose(cnn_features, 1, 2)  # size is (b_samples, tlen, num_nodes * dimension)
         z1 = TS_output.reshape(-1, TS_output.size(-1))
 
-        # print(datetime.now(), "节点嵌入完成")
-        # data_noise = torch.transpose(data_noise, 2, 1)  # (b_samples, num_nodes, time_length, dimension)
-        # data_noise = torch.reshape(data_noise, [b_samples * num_nodes, time_length, dimension])
-        # # print(datetime.now(), "训练开始--------------------------------------------------")
-        # data_noise = self.nonlin_map(data_noise)
-        # TS_input_noise = torch.transpose(data_noise, 1, 2)  # (b_samples, num_nodes, dimension, time_length)
-        # TS_output_noise = self.Time_Graph_contrustion(TS_input_noise)  # size is (b_samples,  num_nodes * dimension, tlen)
-        # TS_output_noise = torch.transpose(TS_output_noise, 1, 2)  # size is (b_samples, tlen, num_nodes * dimension)
-        # z2 = TS_output_noise.reshape(-1, TS_output_noise.size(-1))
-
-        # loss_cl = contrastive_loss(z1,z2)
         loss_cl = data.new_zeros(())
         GC_input = torch.reshape(TS_output, [b_samples, -1, num_nodes, self.hidden_dim])  # size is (b_samples, tlen, num_nodes, dimension)
         cnn_features = torch.reshape(cnn_features, [b_samples, -1, num_nodes, self.hidden_dim])
-        # Gc_fre, Edge_n, Edge_w = self.Fre_graph(GC_input)
-
+        fre_input, fre_edge, fre_weight = self.Fre_graph(GC_input)
 
         # GC_input = torch.reshape(GC_input, [-1, num_nodes, self.hidden_dim])  # size is (b_samples * tlen, num_nodes, dimension)
         GC_input = torch.reshape(GC_input, [b_samples, -1, self.hidden_dim])  # size is (b_samples, tlen * num_nodes, dimension)
         cnn_features = torch.reshape(cnn_features, [b_samples, -1, self.hidden_dim])  # size is (b_samples, tlen * num_nodes, dimension)
+
         # print(datetime.now(), "构建时间戳图开始")
         Adj_input = Dot_Graph_Construction(GC_input, self.device)
         Adj_input_2 = Dot_Graph_Construction_thre(GC_input, self.device)
@@ -123,18 +121,10 @@ class Base_model(nn.Module):
         Adj_output, Adj_weight = self.sparseEdge(GC_input, Adj_input, num_nodes)
         Adj_topk, Adj_k_weight = self.sparseEdge_the(GC_input, Adj_input_2, num_nodes)
 
-        # self.imdiscover(GC_input, Adj_output, Adj_weight)
-        # Adj_input = disturbance_correlations_edge_index(Adj_input, 10)
-        # print(datetime.now(), "构建时间戳图完成")
-        # rng = random.Random(self.seed)
-        # print(datetime.now(), "mamba提取开始")
-        # GC_output = self.Graph_Mamba(Gc_fre, Edge_n, Edge_w)
-        # for i in range(0, 6):
-        #     GC_output, _ = self.Graph_Mamba(GC_output, Adj_output, Adj_weight, Adj_input)
+
         GC_output, graph_loss = self.Graph_Mamba(GC_input, Adj_output, Adj_weight, Adj_input, Adj_topk, Adj_k_weight)
         logits_input = torch.reshape(GC_output, [b_samples, -1])
-        # logits_input = GC_output.mean(dim=1)
-        # print(datetime.now(), "mamba提取完成")
+
         logits = self.logits(logits_input)
 
         if labels is not None and self.training:
