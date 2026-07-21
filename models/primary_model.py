@@ -123,6 +123,9 @@ class Base_model(nn.Module):
 
 
         GC_output, graph_loss = self.Graph_Mamba(GC_input, Adj_output, Adj_weight, Adj_input, Adj_topk, Adj_k_weight)
+        # Fre_output, Fre_loss = self.Graph_Mamba(
+        #     fre_input, fre_edge, fre_weight, Adj_input, Adj_topk, Adj_k_weight
+        # )
         logits_input = torch.reshape(GC_output, [b_samples, -1])
 
         logits = self.logits(logits_input)
