@@ -153,7 +153,7 @@ class GraphMambaGMN(nn.Module):
 
 
 
-    def forward(self, x, edge_index_big, edge_weight_big, adj, Adj_topk, Adj_k_weight):
+    def forward(self, x, time_edge_index, time_edge_weight, freq_edge_index, freq_edge_weight):
         device = x.device
         b_samples, num_node, dimension = x.size()
 
@@ -166,8 +166,8 @@ class GraphMambaGMN(nn.Module):
         edge_index_list = []
         # print(datetime.now(), "mamba训练开始")
         # print(b_samples, "每批次样本数")
-        node_token_feats, perm_batch, inv_perm_batch, edge_index_big = self.Graph_del(x, edge_index_big, edge_weight_big, b_samples, 1, device)
-        node_token_feat_topk, _, _, _ = self.Graph_del(x, Adj_topk, Adj_k_weight, b_samples, 0, device)
+        node_token_feats, perm_batch, inv_perm_batch, edge_index_big = self.Graph_del(x, time_edge_index, time_edge_weight, b_samples, 1, device)
+        node_token_feat_freq, _, _, _ = self.Graph_del(x, freq_edge_index, freq_edge_weight, b_samples, 1, device)
         # node_token_feats = self.gnn_pre(x,edge_index_big,adj)
         # print(datetime.now(), "子图构建及编码完成")
 
@@ -196,29 +196,29 @@ class GraphMambaGMN(nn.Module):
 
         # node_repr_global_2 = build_feature_perturbed_view(node_repr_global_1,0.05, 0.002)
 
-        x_intra_k = node_token_feat_topk.permute(0, 2, 1, 3).contiguous().view(b_samples * L, -1, dimension)
+        x_intra_freq = node_token_feat_freq.permute(0, 2, 1, 3).contiguous().view(b_samples * L, -1, dimension)
         # x_intra = node_token_feats
         for layer in self.local_mamba:  # 你需要新加这个模块列表
-            x_intra_k = layer(x_intra_k)  # 仍是 (B*L, N, D)
+            x_intra_freq = layer(x_intra_freq)  # 仍是 (B*L, N, D)
 
         # 回到 (B, N, L, D)
-        x_intra_k = x_intra_k.view(b_samples, L, -1, dimension).permute(0, 2, 1, 3).contiguous()
+        x_intra_freq = x_intra_freq.view(b_samples, L, -1, dimension).permute(0, 2, 1, 3).contiguous()
 
         # ========== 3) 全局：跨时间 mamba（沿 L 维）==========
         # (B,N,L,D) -> (B*N, L, D)
-        h_time_k = x_intra_k.view(b_samples * num_node, L, dimension)
+        h_time_freq = x_intra_freq.view(b_samples * num_node, L, dimension)
         for layer in self.global_mamba:
-            h_time_k = layer(h_time_k)  # (B*N, L, D)
-        node_repr_all_k = h_time_k[:, -1, :]  # (B*N, D)
-        node_repr_global_k = node_repr_all_k.view(b_samples, num_node, dimension)  # (B,N,D)
+            h_time_freq = layer(h_time_freq)  # (B*N, L, D)
+        node_repr_freq = h_time_freq[:, -1, :]  # (B*N, D)
+        node_repr_freq = node_repr_freq.view(b_samples, num_node, dimension)  # (B,N,D)
 
 
 
         # print(datetime.now(), "对比学习开始")
-        token_contrastive_loss = self.node_token_contrast(
-            node_repr_global_1,
-            node_repr_global_k,
-        )
+        # token_contrastive_loss = self.node_token_contrast(
+        #     node_repr_global_1,
+        #     node_repr_global_k,
+        # )
         # # print("对比学习之前", torch.cuda.memory_allocated() / 1024 ** 3, "GB")
         z1 = self.proj(node_repr_global_1)  # (B,N,Dproj)
         z2 = self.proj(node_repr_global_1)  # (B,N,Dproj)
@@ -238,7 +238,7 @@ class GraphMambaGMN(nn.Module):
         # loss_con = node_info_nce_cross_graph_only(z2, z1)
         # print(datetime.now(), "对比损失计算完成")
         # print(datetime.now(), "对比学习结束")
-        return node_repr_global_k, token_contrastive_loss
+        return node_repr_global_1, node_repr_freq
 
     def _merge_edge_index_list(self, edge_index_list_in, b_samples, num_node, device):
         # edge_index_list_in: list长度B，每个是 (2, E_b)

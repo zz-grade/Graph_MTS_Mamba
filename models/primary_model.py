@@ -46,6 +46,36 @@ class Base_model(nn.Module):
         #     dropout=configs.dropout,
         # )
 
+        representation_dim = (
+                configs.dimension_token
+                * configs.num_nodes
+        )
+
+        self.time_classifier = nn.Linear(
+            representation_dim,
+            configs.num_classes,
+        )
+
+        self.freq_classifier = nn.Linear(
+            representation_dim,
+            configs.num_classes,
+        )
+
+        self.fused_classifier = nn.Linear(
+            representation_dim,
+            configs.num_classes,
+        )
+
+        self.view_gate = nn.Sequential(
+            nn.Linear(representation_dim * 2, 128),
+            nn.ReLU(),
+            nn.Linear(128, 2),
+        )
+
+        self.freq_fusion_logit = nn.Parameter(
+            torch.tensor(-2.2)
+        )
+
         self.Fre_graph = FreqGraphEncoder(
             signal_length=None,
             num_ts=configs.num_nodes,
@@ -104,42 +134,49 @@ class Base_model(nn.Module):
         cnn_features = torch.reshape(cnn_features, [b_samples, -1, num_nodes, self.hidden_dim])
         fre_input, fre_edge, fre_weight = self.Fre_graph(GC_input)
 
-        # GC_input = torch.reshape(GC_input, [-1, num_nodes, self.hidden_dim])  # size is (b_samples * tlen, num_nodes, dimension)
         GC_input = torch.reshape(GC_input, [b_samples, -1, self.hidden_dim])  # size is (b_samples, tlen * num_nodes, dimension)
         cnn_features = torch.reshape(cnn_features, [b_samples, -1, self.hidden_dim])  # size is (b_samples, tlen * num_nodes, dimension)
 
-        # print(datetime.now(), "构建时间戳图开始")
-        Adj_input = Dot_Graph_Construction(GC_input, self.device)
+        Adj_time_dense = Dot_Graph_Construction(GC_input, self.device)
         Adj_input_2 = Dot_Graph_Construction_thre(GC_input, self.device)
-        # Adj_input = self.graph_weight(GC_input)
-        # loss_cl = neighbor_contrastive_loss_ratio(GC_input, Adj_input)
 
 
-        # GC_input = torch.reshape(GC_input, [-1, num_nodes, self.hidden_dim])
+
         GC_input = torch.reshape(GC_input, [b_samples, -1, self.hidden_dim])
         cnn_features = torch.reshape(cnn_features, [b_samples, -1, self.hidden_dim])
-        Adj_output, Adj_weight = self.sparseEdge(GC_input, Adj_input, num_nodes)
+        time_edge, time_weight = self.sparseEdge(GC_input, Adj_time_dense, num_nodes)
         Adj_topk, Adj_k_weight = self.sparseEdge_the(GC_input, Adj_input_2, num_nodes)
 
 
-        GC_output, graph_loss = self.Graph_Mamba(GC_input, Adj_output, Adj_weight, Adj_input, Adj_topk, Adj_k_weight)
+        node_repr_time, node_repr_freq = self.Graph_Mamba(GC_input, time_edge, time_weight, fre_edge, fre_weight)
         # Fre_output, Fre_loss = self.Graph_Mamba(
         #     fre_input, fre_edge, fre_weight, Adj_input, Adj_topk, Adj_k_weight
         # )
-        logits_input = torch.reshape(GC_output, [b_samples, -1])
+        # logits_input = torch.reshape(GC_output, [b_samples, -1])
+        # logits = self.logits(logits_input)
+        #
+        # if labels is not None and self.training:
+        #     z = self.supcon_head(logits_input)
+        #     supcon_loss = supervised_contrastive_loss(
+        #         z, labels, temperature=self.supcon_temperature
+        #     )
+        #     loss_cl = self.supcon_weight * supcon_loss
+        #
+        # if torch.is_tensor(graph_loss):
+        #     loss_cl = loss_cl + self.compare_weight * graph_loss
 
-        logits = self.logits(logits_input)
+        freq_ratio = torch.sigmoid(
+            self.freq_fusion_logit
+        )
 
-        if labels is not None and self.training:
-            z = self.supcon_head(logits_input)
-            supcon_loss = supervised_contrastive_loss(
-                z, labels, temperature=self.supcon_temperature
-            )
-            loss_cl = self.supcon_weight * supcon_loss
+        # 两个分支共同受到最终分类损失监督
+        node_repr_fused = (
+                (1.0 - freq_ratio) * node_repr_time
+                + freq_ratio * node_repr_freq
+        )
 
-        if torch.is_tensor(graph_loss):
-            loss_cl = loss_cl + self.compare_weight * graph_loss
-        return logits, loss_cl
+
+        return node_repr_fused, loss_cl
 
 
 class Base_model03(nn.Module):
