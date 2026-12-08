@@ -1,0 +1,122 @@
+{
+  "RacketSports": {
+    "TRAIN": "f5374faaaf6a1aad9ca2ec26d0e39ba61f26b8a6d6bf1766a691027c1ca6f023",
+    "TEST": "c8179bbde0e45f41218ce4a46258524ae7abca7d0e7e45f4424a23d1b1d98d8d"
+  },
+  "NATOPS": {
+    "TRAIN": "3567f0aa297e89327215ee1147537e06f7bdc51f48ac8d2c39aaa34fb1eab1b7",
+    "TEST": "3a9a41a948c30d19db6b9e0ec44d946d42199c4f8724c2aa6e8b71b28612404e"
+  },
+  "Handwriting": {
+    "TRAIN": "c187e2288bd7f0667ab7453de436feeadb5dd417c5778a6c62b71852b50736cc",
+    "TEST": "156ee781ad41d58b4e5d48a907aef956f5a3756e1ab2d796c785db1a47863524"
+  },
+  "EthanolConcentration": {
+    "TRAIN": "3255f7f6c2e0f3f6b4dbb53fee55460baf60c634de54088d6f69660f0b360ba8",
+    "TEST": "66a1ed323a73366b7544b3f980c1a33722beaaabecb87a6a060755ea08a96913"
+  },
+  "Heartbeat": {
+    "TRAIN": "4c9b4e877d94e64f70b5bb8a063c7712d41b2f09290236745c9b6db08d87513a",
+    "TEST": "0891d32cf46e52d4c38c6ce3c0d00180ebd18352d4654e209972d413169a96a9"
+  },
+  "FingerMovements": {
+    "TRAIN": "bb8ec0c9a55c3a75f1bee488aa2118e365448d59bcfdbbb23843b31a9c2f6791",
+    "TEST": "95d0ee150e5dea8f9fcb1002c509027327b4f336d9a3e630446141d7c61c5f74"
+  },
+  "HandMovementDirection": {
+    "TRAIN": "f6af44ee301109b53f605e03e35201de79fbee6aa54106edb0f9428bf9851585",
+    "TEST": "7142f46d18a1c53b9a32400c3b7b8e73f10fae73646ef5f3bc340253ab980eb6"
+  },
+  "ERing": {
+    "TRAIN": "582d9d14bcda44a4bb4b7dc37bb210df70b57e4bf030245ebf1c28ae7e59edab",
+    "TEST": "2399c7d2bc7d8b57466441e9f499afdace7ff8353b8ebff090799b22aaa8f812"
+  },
+  "UWaveGestureLibrary": {
+    "TRAIN": "cb7cd8cb995775d30dacbfd5c2a9cb3a80dfbd186fd444294bae70c9162dead1",
+    "TEST": "517dbc817c3f181c64727a84ee8bd0cedd3554346042898b9107010b690c331a"
+  },
+  "Epilepsy": {
+    "TRAIN": "e2555afb91b2484831bcc66b3b5db3a362ba0697e855cfbb041eac165e371022",
+    "TEST": "e68e220e31a9235fd7da23bbae2e59bd8315a3cc4c2b12f803885235b61b52ac"
+  },
+  "ArticularyWordRecognition": {
+    "TRAIN": "40c54640f20aa094115a47ad1f4745f5adcc08a65085659a4a042aee1c32a6d5",
+    "TEST": "b4431c96e04310c55b8f50b6f93b0e20cfa019a2d25ab2a5c844e5e0b1375995"
+  },
+  "AtrialFibrillation": {
+    "TRAIN": "1037b09c03dfc9d9d6af0a32208519ae4697f6c86083d80dd4f57f7fc1f2cdc9",
+    "TEST": "fed5ef4795417dd14513aa39233676d20f9dbc8d016acc71940ef3f74368ade7"
+  },
+  "StandWalkJump": {
+    "TRAIN": "8c8c6ed5178ea28781f6e06f5bd5e4c032f1600570343f7f7ca596c936497237",
+    "TEST": "2309512e424c608393a1af7296fb8b53780b54699f5146283a19411bc3419959"
+  },
+  "Cricket": {
+    "TRAIN": "8753cc5611ed194596932e8945e5c8608d31af31da837c1807603dacf5bd6057",
+    "TEST": "c5ee278268a2fea9b3e20d8627c11cde7ef2a8efa6bc6c73f287ce50cca76761"
+  },
+  "JapaneseVowels": {
+    "TRAIN": "72736f735163ce25d1dab5566a1115254601642db12c3b72b3ca5f49aafc95be",
+    "TEST": "41760aefffc8e4dd221ae33954ddbab2df8c15fd66ca0efe08b744e962311ac2"
+  },
+  "SelfRegulationSCP1": {
+    "TRAIN": "3c3d53543b0c732788d03f47c1b34b36fd5f4f5415d29ebccc7323b67889444f",
+    "TEST": "e4ffaf3639cf91ee979fb9083155b2d29a052c264534ed7d793e195cbaf5d943"
+  },
+  "SelfRegulationSCP2": {
+    "TRAIN": "d0ef3a7fc63fb19d0245f87574107dd5d9f673fff21080d4d49c6f8eba7020a8",
+    "TEST": "aaf7f9aef7808377d826104f0bb67c3a50d504eddfe60f6e3169190502642cde"
+  },
+  "Libras": {
+    "TRAIN": "e3e50019f02dccb95b930df592b36d388a3a1b5f7a222c1e8ec2bb3137ed102a",
+    "TEST": "1aec3b3737c3bdaf82cbc25e715f4a5beb25f11fac092337c2bdc0f866934788"
+  },
+  "BasicMotions": {
+    "TRAIN": "3dcb66b389ba93ed2de7879bceb27548e0ea7a5ffb59888d0db36b59af2a0e28",
+    "TEST": "ea93ab9f58faa6869c18bbe16a6dca0b02f174aa676af7568788a1a2a8e7e8da"
+  },
+  "PenDigits": {
+    "TRAIN": "4d24d1f0d4f477cfc3efeaa1aebacba53c8c145d99b7fa37b962139958c1f4af",
+    "TEST": "ddd62484a72ebf058f8f0e0390ba3cdff174faa71397ff5336b2d4119ee76f6c"
+  },
+  "CharacterTrajectories": {
+    "TRAIN": "099a838a1a3a94ad2163162a3b17b0184d43e31c4a86c56a5b3e0382a27f43f1",
+    "TEST": "9fb2c929b4d6609cee7d03d6b4190c89a6c5fad86e709abd72dfd9e68c4ee5f0"
+  },
+  "SpokenArabicDigits": {
+    "TRAIN": "77c1650c5f72d418e63848cdb456ee3a27a491e95c142e9cc20855c5aa9758c4",
+    "TEST": "b4c6c528c0dd3089238c925d3f697889c19013930afd151bd8caf00757292fb8"
+  },
+  "LSST": {
+    "TRAIN": "34cd6eedbf0d555d737a052b1836d0247a699e254dafc8d2d87522301d6cd7fd",
+    "TEST": "cfbd8e01f6229dbaf0b9bbdd8bd2d263c24089ce40688566defac3638eeb4894"
+  },
+  "MotorImagery": {
+    "TRAIN": "aa5331781a768792d5ca66b700fd30b0e0807eeb1f5be92e4e2314885a10557e",
+    "TEST": "9668eeb4eb47b351f64608139811aa226b2521e2e4370387a4eaba14de53fbea"
+  },
+  "PhonemeSpectra": {
+    "TRAIN": "395e370dc1d2e6f34483b5fcf981b1aa9516772abfeefe5ea16c63919dffd1b7",
+    "TEST": "24f1f7b85759334501bcf5a96fde497faec0c456f1d247c62d850be9329ea261"
+  },
+  "EigenWorms": {
+    "TRAIN": "0732d9e58932b084545fddfb34a3fcf7edacf9917ce1e624fde5ea5b31b099de",
+    "TEST": "c857e52906834bbebcbbaad968b136308c162c8d103b6adf5a4832b025e30b2e"
+  },
+  "PEMS-SF": {
+    "TRAIN": "1f84939377b2c16ef0df6d135154bfcf684a76d86a4095b43900df75adf64f78",
+    "TEST": "4f0306cc5943674a9b6531cff4d24e8e4c0360480ada8838bbf4015cdf26608b"
+  },
+  "DuckDuckGeese": {
+    "TRAIN": "d8d4e7cb50116803f4035278f2b48949ae4ce25a1bba96043995ac98096917ad",
+    "TEST": "8b261347a2c9b914825d8bae19950c62be4dfade733082dbf0d0509978e975d9"
+  },
+  "FaceDetection": {
+    "TRAIN": "c494573a6a56d586e578ef501e54ba26fa0ebe4149e960ecf183662dfc56e7d1",
+    "TEST": "27751e7e8cf287c056f82ca4fd35d1dc2dd79b4a7bd1ec3202420242a294e242"
+  },
+  "InsectWingbeat": {
+    "TRAIN": "122cddf12b5344121fa28306d5b806b94b21be359736ca948e9a83b9ebf6ad85",
+    "TEST": "75a6a60a0e0809499ca05b1de1e55245efffe4357177899ce4d2bae2fb034dc1"
+  }
+}
