@@ -1,0 +1,48 @@
+{
+  "dataset": "Cricket",
+  "model": {
+    "enc_in": 6,
+    "seq_len": 1197,
+    "num_class": 12,
+    "dropout": 0.1,
+    "num_kernels": 24
+  },
+  "train": {
+    "epochs": 100,
+    "batch_size": 16,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "patience": 10,
+    "grad_clip": 4.0,
+    "seed": 2021
+  },
+  "members": [
+    [
+      0,
+      1,
+      3,
+      5
+    ],
+    [
+      1,
+      0,
+      2,
+      3,
+      5
+    ],
+    [
+      2,
+      3,
+      5
+    ]
+  ],
+  "micro": 16,
+  "original_sha": {},
+  "initial": {
+    "lru": "6c945b715e4f238a680231a7cd2eb73078416f74b3d869a6ae175d9b8afc2cea",
+    "mamba2": "a2230d183ec3145d92ef2726913f76f1f650ab5d2f022d86ebf137252856b251",
+    "linoss_im": "41fbcf495142510874a64be46bacc6bad5f42b94ed33065b4d6e8220fcf46823",
+    "lrc_real": "486bc26e0ace7de773d6ccf4be90211cb3949f24f0f2f21450a8d1ed9eaaa632",
+    "mamba3": "1a6d83ca9b1a77d3bdb53e45454d228270f417caae42c584ff1b31d277b420c8"
+  }
+}

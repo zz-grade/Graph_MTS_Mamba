@@ -1,0 +1,46 @@
+{
+  "dataset": "PhonemeSpectra",
+  "model": {
+    "enc_in": 11,
+    "seq_len": 217,
+    "num_class": 39,
+    "dropout": 0.1,
+    "num_kernels": 5
+  },
+  "train": {
+    "epochs": 100,
+    "batch_size": 16,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "patience": 10,
+    "grad_clip": 4.0,
+    "seed": 2021
+  },
+  "members": [
+    [
+      0,
+      5,
+      6,
+      8,
+      10
+    ],
+    [
+      2,
+      3,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  ],
+  "micro": 16,
+  "original_sha": {},
+  "initial": {
+    "lru": "f9cca14a13cc089121b1b1a1873ddb1a302f9dbe31a92c44bc10825c356d2fa8",
+    "mamba2": "37447b2a53cb9f23682f3b192a0bbe3c7df501cc4a833ae4b6f535afb344858f",
+    "linoss_im": "aab0f1901e64328ca21dd997d548c086ad826e828e61d9267ba227c0315c6b1a",
+    "lrc_real": "b0ecb57c6d8f1e69a5de211baaa11066c86c0e7110d53067e95eeb0f9d228975",
+    "mamba3": "d85b197b43cccd0a2f3cdbca1c4afbc9d9790c0a3c7b88da43ea723d1759a757"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "dataset": "StandWalkJump",
+  "model": {
+    "enc_in": 4,
+    "seq_len": 2500,
+    "num_class": 3,
+    "dropout": 0.1,
+    "num_kernels": 50
+  },
+  "train": {
+    "epochs": 100,
+    "batch_size": 16,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "patience": 10,
+    "grad_clip": 4.0,
+    "seed": 2021
+  },
+  "members": [
+    [
+      1,
+      0,
+      2,
+      3
+    ]
+  ],
+  "micro": 16,
+  "original_sha": {},
+  "initial": {
+    "lru": "d9d2fd0f7c3dbf8802d7f31e8e74da24e00cf8ce84562c3c9f6f5e4b5a574b3c",
+    "mamba2": "c3d97a7ef0bfaa966005c5959d37adac6b167564da099924d0bcde9d5bd7d9c8",
+    "linoss_im": "9410459cdac240d41348b9791cd176d74faddd618441d4ff8ecbe3148373d9d1",
+    "lrc_real": "082108a30b305d7faf0af58d90ff4e843cc7a19e3868f2a28b1e790e7868b707",
+    "mamba3": "079b35dbe9e3354e6fb3349543d1041651f7e2325d0356c741fd409ba5aee21e"
+  }
+}

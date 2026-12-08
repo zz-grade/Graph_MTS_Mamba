@@ -1,0 +1,37 @@
+{
+  "dataset": "SelfRegulationSCP2",
+  "model": {
+    "enc_in": 7,
+    "seq_len": 1152,
+    "num_class": 2,
+    "dropout": 0.1,
+    "num_kernels": 24
+  },
+  "train": {
+    "epochs": 100,
+    "batch_size": 16,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "patience": 10,
+    "grad_clip": 4.0,
+    "seed": 2021
+  },
+  "members": [
+    [
+      3,
+      1,
+      4,
+      5,
+      6
+    ]
+  ],
+  "micro": 16,
+  "original_sha": {},
+  "initial": {
+    "lru": "9aae222bb66b604d497f6a63c12aa836c3f8f53ef0eba60ed9643f2c8db42de3",
+    "mamba2": "cb741bea936ba4c7362964bb07c7de573562358af7a0b21e7ee5bac77bc1b1a3",
+    "linoss_im": "e6f2fb571672b0c6d4fca7cfb4813049ce81c0b83409b1e189eb689f9941154a",
+    "lrc_real": "61c5b7c2790fed5dc743f8488d5cd7b22569527822b6a5815349603dfd985525",
+    "mamba3": "af117d095dfe3c6c44bc84d1426132163add9b43af7f7ccb4c95a66762675e5d"
+  }
+}

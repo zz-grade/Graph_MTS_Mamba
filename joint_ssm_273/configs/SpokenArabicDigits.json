@@ -1,0 +1,51 @@
+{
+  "dataset": "SpokenArabicDigits",
+  "model": {
+    "enc_in": 13,
+    "seq_len": 93,
+    "num_class": 10,
+    "dropout": 0.1,
+    "num_kernels": 3
+  },
+  "train": {
+    "epochs": 100,
+    "batch_size": 16,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "patience": 10,
+    "grad_clip": 4.0,
+    "seed": 2021
+  },
+  "members": [
+    [
+      9,
+      0,
+      1,
+      2,
+      7
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ]
+  ],
+  "micro": 16,
+  "original_sha": {},
+  "initial": {
+    "lru": "7e8eadfc667bd323345e5cfb91aeaeecfed8c6cd91bb35863c0e8c7ae1166d43",
+    "mamba2": "5f36869971eba0422491bd86ab7ffa735524635d36b89db1a12655a9da9eac93",
+    "linoss_im": "38a8b64b7534d5f0a019436eb7bf99e934c86db98ef49451946be818894245cd",
+    "lrc_real": "e13894ffe0a70cde7379e034b455c3451fd1c519da42a3d179acfd22d5e9f2e1",
+    "mamba3": "673573dd57fe1361af6214463d145f05d03d909c9203a3d3a04f9817caf0e60a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "dataset": "EthanolConcentration",
+  "model": {
+    "enc_in": 3,
+    "seq_len": 1751,
+    "num_class": 4,
+    "dropout": 0.1,
+    "num_kernels": 36
+  },
+  "train": {
+    "epochs": 100,
+    "batch_size": 16,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "patience": 10,
+    "grad_clip": 4.0,
+    "seed": 2021
+  },
+  "members": [
+    [
+      2,
+      0,
+      1
+    ]
+  ],
+  "micro": 16,
+  "original_sha": {},
+  "initial": {
+    "lru": "ccc39e5fc947e5dc17174cece861fa653f7a9082e8725be5a57a93ee2f7a12ed",
+    "mamba2": "5e0da923fe565089d6e7b7f4283fa0751087583b20bcfc4fd24d42ac5af5be28",
+    "linoss_im": "0ff752d7d11d2f3e762ffef7808fca900143fe8342a395df9a4f18fd8975e787",
+    "lrc_real": "b2caf795cc9b8e894ceb10af856f2f204df3ecd83f18e7d2a485656b0e229e0a",
+    "mamba3": "87b409ba3719ef99c23fd2212f97407ee2bddd9620e61e6ada94096a545cc719"
+  }
+}

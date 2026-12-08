@@ -1,0 +1,45 @@
+{
+  "dataset": "ArticularyWordRecognition",
+  "model": {
+    "enc_in": 9,
+    "seq_len": 144,
+    "num_class": 25,
+    "dropout": 0.1,
+    "num_kernels": 3
+  },
+  "train": {
+    "epochs": 100,
+    "batch_size": 16,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "patience": 10,
+    "grad_clip": 4.0,
+    "seed": 2021
+  },
+  "members": [
+    [
+      6,
+      1,
+      2,
+      4,
+      5
+    ],
+    [
+      5,
+      1,
+      2,
+      4,
+      7,
+      8
+    ]
+  ],
+  "micro": 16,
+  "original_sha": {},
+  "initial": {
+    "lru": "6d7948fc76ad1075a217e547cc051eb630a6d0428d6974c5a976696f6716fefc",
+    "mamba2": "21dee0c7f8e262963075da8bc2ee7db1fc8c29e154e665f37603c5780e160045",
+    "linoss_im": "14d29f57c96793bc958f973b75c8e31769b97a9616bb0faa0c3fdd2641fd70dc",
+    "lrc_real": "71893f5f97e208bb244667a47ea6ee45ed1244c91ffe8f16ce948d9c85451124",
+    "mamba3": "d09aea76b9072e0cba9cad57ce4b3bb526676cdad4fbbe71c81f755eaa4100dd"
+  }
+}

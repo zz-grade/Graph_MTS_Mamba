@@ -1,0 +1,29 @@
+{
+  "dataset": "Libras",
+  "model": {
+    "enc_in": 2,
+    "seq_len": 45,
+    "num_class": 15,
+    "dropout": 0.1,
+    "num_kernels": 3
+  },
+  "train": {
+    "epochs": 100,
+    "batch_size": 16,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "patience": 10,
+    "grad_clip": 4.0,
+    "seed": 2021
+  },
+  "members": [],
+  "micro": 16,
+  "original_sha": {},
+  "initial": {
+    "lru": "14df04fb3f21995433dec576842b6d8cc2d9418d4c805f399bcc67894c6e8c22",
+    "mamba2": "0af1772539a5ffa810ebf893b6220eab0a9e3d032ae7939d752d02851bf040b8",
+    "linoss_im": "13cc8fd37d2ef56d3f10e099e73b688fde7bcf56d6226ef821faead4b12240f0",
+    "lrc_real": "011df182c6c3a561f45e2194efbfb8413ab35a8380f3e92e00712a60f5c0e515",
+    "mamba3": "462b458d38f0c49550e7274831f4106aff0c5d352b18a3f82056a211633e7696"
+  }
+}

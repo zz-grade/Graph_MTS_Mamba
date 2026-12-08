@@ -1,0 +1,34 @@
+{
+  "dataset": "PenDigits",
+  "model": {
+    "enc_in": 2,
+    "seq_len": 8,
+    "num_class": 10,
+    "dropout": 0.1,
+    "num_kernels": 3
+  },
+  "train": {
+    "epochs": 100,
+    "batch_size": 16,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "patience": 10,
+    "grad_clip": 4.0,
+    "seed": 2021
+  },
+  "members": [
+    [
+      0,
+      1
+    ]
+  ],
+  "micro": 16,
+  "original_sha": {},
+  "initial": {
+    "lru": "b62ca32e8cedf0d035838b4b988406996ce309fc104ff39bbf668c638c485282",
+    "mamba2": "b7caee76e2a96f304b88df0f7673b7e1c46d527918079b836b7e1e6f14217bda",
+    "linoss_im": "270194473d72afdc3728b5e79edb52d16cafb7f3ce9f61f8a6459375a3833c97",
+    "lrc_real": "2c19721209fe182eed5c5ba40bf1c61a9eb0ab07275ade1928382975e0a62136",
+    "mamba3": "6740a5157b3046b7f54932f72f373005cd4a3588d5a4b24e7db17ef2f37e9b0d"
+  }
+}

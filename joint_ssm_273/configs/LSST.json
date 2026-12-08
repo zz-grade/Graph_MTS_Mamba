@@ -1,0 +1,36 @@
+{
+  "dataset": "LSST",
+  "model": {
+    "enc_in": 6,
+    "seq_len": 36,
+    "num_class": 14,
+    "dropout": 0.1,
+    "num_kernels": 3
+  },
+  "train": {
+    "epochs": 100,
+    "batch_size": 16,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "patience": 10,
+    "grad_clip": 4.0,
+    "seed": 2021
+  },
+  "members": [
+    [
+      2,
+      0,
+      3,
+      4
+    ]
+  ],
+  "micro": 16,
+  "original_sha": {},
+  "initial": {
+    "lru": "921af78b1f86167d0073dd98e60ae9690baff2808b8638eb1de797de22831554",
+    "mamba2": "1c7032e59e2e6c2ae5c3440df65b20c542fd5b0e42081d3f02fb295be35375aa",
+    "linoss_im": "1a4161544001950a324ae6de4c97933fac917656a6b5961e24eefa65ba21280f",
+    "lrc_real": "f2e45f16df44041e3f93e1eeb148fdbdb67d60adc060c6c4f5384d656de6b1b1",
+    "mamba3": "957b0cabea621e26da186f948320fb12434dd4c16d3de508a834beb61502cfcf"
+  }
+}

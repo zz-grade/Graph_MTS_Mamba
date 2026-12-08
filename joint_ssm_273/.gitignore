@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+*.ckpt
+*.ts
+*.npy
+*.npz
+*.tmp
+.env
+.venv/
+runs/
+data/
+mamba_ssm/
+*.log
+.cache/

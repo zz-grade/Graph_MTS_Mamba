@@ -1,0 +1,34 @@
+{
+  "dataset": "AtrialFibrillation",
+  "model": {
+    "enc_in": 2,
+    "seq_len": 640,
+    "num_class": 3,
+    "dropout": 0.1,
+    "num_kernels": 13
+  },
+  "train": {
+    "epochs": 100,
+    "batch_size": 16,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "patience": 10,
+    "grad_clip": 4.0,
+    "seed": 2021
+  },
+  "members": [
+    [
+      0,
+      1
+    ]
+  ],
+  "micro": 16,
+  "original_sha": {},
+  "initial": {
+    "lru": "266c2210e28ad4194c314e3c53aeb84712d0ce8b93dd69e1cfa7b428d76e5c48",
+    "mamba2": "786e3650b8257afe4544fa54dda4be6e1afc579a32f6d9f915ae532bff3733b6",
+    "linoss_im": "8dc6cea35040d8485cfb785499869682aa5678794f337b3e60cd865a40f12698",
+    "lrc_real": "abdc71f556a681727bedeb56db8151c50d5dcf4c073bfd49dd2e91bc1af552bc",
+    "mamba3": "d7a925a101e8248313597fbea648624a512d6ce1db9079b13df0220c516d76c8"
+  }
+}

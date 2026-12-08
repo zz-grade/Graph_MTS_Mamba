@@ -1,0 +1,37 @@
+{
+  "dataset": "EigenWorms",
+  "model": {
+    "enc_in": 6,
+    "seq_len": 17984,
+    "num_class": 5,
+    "dropout": 0.1,
+    "num_kernels": 360
+  },
+  "train": {
+    "epochs": 100,
+    "batch_size": 4,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "patience": 10,
+    "grad_clip": 4.0,
+    "seed": 2021
+  },
+  "members": [
+    [
+      5,
+      0,
+      1,
+      3,
+      4
+    ]
+  ],
+  "micro": 4,
+  "original_sha": {},
+  "initial": {
+    "lru": "334609a7be13432d321518ecdba6b13060589ae3f960d46906ad33da1ca5c671",
+    "mamba2": "745ae0872ae7dd9f3e38df3cb60ca965598a5962a9895f42f7a3128a784f290a",
+    "linoss_im": "b0acd6d2346cab1ec9a768e36afbbbb7ee327a73c7711a6303e63110132eb926",
+    "lrc_real": "2a60df0da5931a70bd96d9bf1620242232de64606938efe51b280883ef6c79f3",
+    "mamba3": "80ccf111d757b8780d08aa9079a8c0e9441bae104d59cccf51f34937d7511bef"
+  }
+}

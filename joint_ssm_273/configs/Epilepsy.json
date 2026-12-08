@@ -1,0 +1,34 @@
+{
+  "dataset": "Epilepsy",
+  "model": {
+    "enc_in": 3,
+    "seq_len": 206,
+    "num_class": 4,
+    "dropout": 0.1,
+    "num_kernels": 5
+  },
+  "train": {
+    "epochs": 100,
+    "batch_size": 16,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "patience": 10,
+    "grad_clip": 4.0,
+    "seed": 2021
+  },
+  "members": [
+    [
+      0,
+      2
+    ]
+  ],
+  "micro": 16,
+  "original_sha": {},
+  "initial": {
+    "lru": "9a231d2e40476cb987cbaf61027bcc32e6f3b1a26a2d79e61c99a77144469d89",
+    "mamba2": "40c3990b4c4f4d71c2872a910192df117d6d1b5df49657dc82353a9ce1543311",
+    "linoss_im": "c0cbaa640ffa930b829fc7e53578e12249efe33326cbf83d8a017b0a6c30c149",
+    "lrc_real": "98f707ad05e32b3eab6c8f9ced1fdd3f73b8d2fa9f8615c3568e15354c6c7bba",
+    "mamba3": "c9b294e5dcf671696a400b73240b0d93723bd57ddc05b85fb54e57a7b0266d4c"
+  }
+}

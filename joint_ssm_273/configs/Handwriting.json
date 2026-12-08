@@ -1,0 +1,37 @@
+{
+  "dataset": "Handwriting",
+  "model": {
+    "enc_in": 3,
+    "seq_len": 152,
+    "num_class": 26,
+    "dropout": 0.1,
+    "num_kernels": 4
+  },
+  "train": {
+    "epochs": 100,
+    "batch_size": 16,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "patience": 10,
+    "grad_clip": 4.0,
+    "seed": 2021
+  },
+  "members": [
+    [
+      0,
+      1
+    ]
+  ],
+  "micro": 16,
+  "original_sha": {
+    "TRAIN": "c187e2288bd7f0667ab7453de436feeadb5dd417c5778a6c62b71852b50736cc",
+    "TEST": "156ee781ad41d58b4e5d48a907aef956f5a3756e1ab2d796c785db1a47863524"
+  },
+  "initial": {
+    "lru": "463c62310fbcc6e8072898f82ff0ac0165ee7405de2733368bc831821e0dc681",
+    "mamba2": "4dd6316b87ffbb760b647e28196b60da1c62100fbdc33d6e359a9ebec00d7f6f",
+    "linoss_im": "b559da1ac40257dc4db1a7b5d9151186d69f47d0944b1e5d71c42b7189aa17f2",
+    "lrc_real": "d5251e4a10bb6d7d1fb7caa05ae7b4b4e252e89f8714bf9d6fa7753b40308b12",
+    "mamba3": "abe7845e688d2bc54b0aa54ca554d91c10aeb4cffcb0d6e7fda561fb94a17dfa"
+  }
+}

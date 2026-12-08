@@ -1,0 +1,35 @@
+{
+  "dataset": "UWaveGestureLibrary",
+  "model": {
+    "enc_in": 3,
+    "seq_len": 315,
+    "num_class": 8,
+    "dropout": 0.1,
+    "num_kernels": 7
+  },
+  "train": {
+    "epochs": 100,
+    "batch_size": 16,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "patience": 10,
+    "grad_clip": 4.0,
+    "seed": 2021
+  },
+  "members": [
+    [
+      1,
+      0,
+      2
+    ]
+  ],
+  "micro": 16,
+  "original_sha": {},
+  "initial": {
+    "lru": "8bbc152002ca47ed45e7e6a14fa8db394c0ccb6cee84898c7e31c62c120ff53b",
+    "mamba2": "fd7fb4dbf82b8ea1298c9509f05cb3938a517ff775f8c19e62411108a2efdde0",
+    "linoss_im": "2cd8850fe83e73724c07e7193f47e62769e811c2127dddb7ba1a9f502d3e5170",
+    "lrc_real": "b28546b642b10480b2fd05d4bd99a681e61bfd7803a341a532c766301bab7140",
+    "mamba3": "a759527761939b8765ca795db4666cba4b16bc065bfddc4a4bda991680f64d85"
+  }
+}

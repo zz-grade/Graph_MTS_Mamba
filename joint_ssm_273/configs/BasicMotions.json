@@ -1,0 +1,37 @@
+{
+  "dataset": "BasicMotions",
+  "model": {
+    "enc_in": 6,
+    "seq_len": 100,
+    "num_class": 4,
+    "dropout": 0.1,
+    "num_kernels": 3
+  },
+  "train": {
+    "epochs": 100,
+    "batch_size": 16,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "patience": 10,
+    "grad_clip": 4.0,
+    "seed": 2021
+  },
+  "members": [
+    [
+      1,
+      0,
+      3,
+      4,
+      5
+    ]
+  ],
+  "micro": 16,
+  "original_sha": {},
+  "initial": {
+    "lru": "e00039800080ccbfd1a3826d9b55d1911bd0455103cefbdef44ff5700c8ee3a0",
+    "mamba2": "4f8831ba235830b53656ddcf3285d9b87016d1e2a09b7939778d744c74dee948",
+    "linoss_im": "ac82142186e35b81c189a0fdb4fc9577ef5e243f2d3d538595860dd8b867fc4c",
+    "lrc_real": "0e87fc67785c61ebcd7d69f40d243a5ce135d9812d2319c06e8268c8e907e5c2",
+    "mamba3": "dd9197ce7dc2c2f3f28f14a4805f07b80cd25512be69a30925c99e198ea4d743"
+  }
+}

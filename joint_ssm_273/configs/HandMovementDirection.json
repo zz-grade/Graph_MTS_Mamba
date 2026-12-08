@@ -1,0 +1,46 @@
+{
+  "dataset": "HandMovementDirection",
+  "model": {
+    "enc_in": 10,
+    "seq_len": 400,
+    "num_class": 4,
+    "dropout": 0.1,
+    "num_kernels": 8
+  },
+  "train": {
+    "epochs": 100,
+    "batch_size": 16,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "patience": 10,
+    "grad_clip": 4.0,
+    "seed": 2021
+  },
+  "members": [
+    [
+      3,
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      8,
+      9
+    ],
+    [
+      7,
+      4,
+      6
+    ]
+  ],
+  "micro": 16,
+  "original_sha": {},
+  "initial": {
+    "lru": "60bbeecda9725d6fd91de9150dfdc06904aabb789eebb63d2dbf63f6d15bbf3d",
+    "mamba2": "acc85877f3656b76a6e9d4f263ac715857a627885a82659c6ef7a234d5a1eca2",
+    "linoss_im": "05808ce54113f19bef709095110226e6bc3166bc70760a1716a6e249e0cf4b8e",
+    "lrc_real": "dc5f9e6da606138ddbc2e3c4d8f95ad81b8119c3568ac916ff620ebc788490be",
+    "mamba3": "fa3c47be5a4ca5d094d0dda5c4a20cc8bd6523e50a30351f1e3d13fe6e77c61c"
+  }
+}

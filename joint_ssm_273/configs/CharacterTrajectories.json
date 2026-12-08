@@ -1,0 +1,35 @@
+{
+  "dataset": "CharacterTrajectories",
+  "model": {
+    "enc_in": 3,
+    "seq_len": 182,
+    "num_class": 20,
+    "dropout": 0.1,
+    "num_kernels": 4
+  },
+  "train": {
+    "epochs": 100,
+    "batch_size": 16,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "patience": 10,
+    "grad_clip": 4.0,
+    "seed": 2021
+  },
+  "members": [
+    [
+      0,
+      1,
+      2
+    ]
+  ],
+  "micro": 16,
+  "original_sha": {},
+  "initial": {
+    "lru": "60d8f6c117531a391da1b564e23d5a815c6bf6bc26143a90b0d9960a3dc0deff",
+    "mamba2": "70bd43729fa31b12a89b596fd074b34589ba19d453307c5fb7cc8dd43844b48b",
+    "linoss_im": "a98a5b9c5e45516197415479801a95108675479e4c617d341e460d3b4f9b756f",
+    "lrc_real": "3bc202f3af7384b0ff70a8f9eb04a228185f4346e7bb40ede15a7af5418ca729",
+    "mamba3": "f11e298b62b6308d6f27f0ab8ae37ba3c71e8217e43e5adf71bc9f89a8d63d52"
+  }
+}
