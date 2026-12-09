@@ -20,6 +20,10 @@
 
 2026-12-09 确认此主线。现有分类消融显示，关闭关系累积后仍保留部分收益。预测第 283 批在 ETTh2 上的真实配对比打乱配对降低 4.58% 的测试 MSE；这项对照同时改变当步关系和跨时配对，关系记忆的独立贡献仍待验证。跨骨干、跨任务的普遍性是研究问题。
 
+## 293 设计端 · 跨图预期与调节目标组记忆
+
+承接 291 的共享变量接口，分别测试历史修正当前成员变化预期、历史只调节本组保留与写入。每种各配同宽的独立变量来源；固定两集、两骨干、seed 2021，完成 16 次从头联合训练。完整作者选优下，两种关系版相对 291 分别为 −1.23、−0.33 个百分点，相对同版独立源分别为 −0.72、+0.03。各版与 291、同版独立源限制共同轮数后，两版相对 291 分别为 −0.73 和 0.00。最佳权重的关系历史修正使四格辅助 MSE 均升高；门控版单步源输入可改变后续状态，独立变量来源同样具有持续性。按预设判据，保留 291 作分类参照，结束本地小试。[结果及干预](classify293/results.md) · [结构、预设判据和代码](classify293/README.md)
+
 ## 292 设计端 · 子图内不同来源是否需要分槽记忆
 
 在 291 真实联合接口上，仅把每个目标成员的入向历史拆成两个来源槽，保留原图、读出维度和主路融合。RacketSports、NATOPS 各配 LinOSS-IM、Mamba-2，8 次从头联合训练完成。来源分槽、同容量两槽接收同一均值和 291 三组在四格的答对数均为 136/152、142/152、157/180、168/180。分槽版与等容量对照逐样本同判，共同轮数重选仍持平。最佳权重去除来源分配后，组关系表示的相对变化为 0.14%～0.59%，四格均无改判。按预设 +0.5 个百分点的判据保留 291 参照，本版到此结束。[分类结果](classify292/results.md) · [方案及代码](classify292/README.md)
@@ -526,3 +530,28 @@ LRU 平均 +0.749 个百分点，1 胜 2 负。Mamba-2 平均 −0.478 个百分
 | RacketSports | mamba2 | duplicate | 16/32/128 | 2021 | 16 | 66/76 | 142/152 (93.42%) | 445f0c21f2 | 1a9dea9a6b |
 | RacketSports | mamba2 | split | 16/32/128 | 2021 | 16 | 66/76 | 142/152 (93.42%) | 445f0c21f2 | 1a9dea9a6b |
 <!-- end design-292-source-roles -->
+
+<!-- begin design-293-cross-memory -->
+### design-293-cross-memory
+
+已完成 16/16 个已建档任务。未派发的任务不计入分母。TEST 参与选优。
+
+| 数据集 | 骨干 | 组 | 宽度 | 种子 | 微批 | 最佳/总轮 | 正确数与准确率 | 源码摘要 | 配置摘要 |
+|---|---|---|---|---:|---:|---:|---|---|---|
+| NATOPS | linoss_im | expect_individual | 16/32/128 | 2021 | 16 | 11/21 | 159/180 (88.33%) | 85a0cffa33 | e164b3b703 |
+| NATOPS | linoss_im | expect_joint | 16/32/128 | 2021 | 16 | 10/20 | 159/180 (88.33%) | 85a0cffa33 | e164b3b703 |
+| NATOPS | linoss_im | gate_individual | 16/32/128 | 2021 | 16 | 17/27 | 158/180 (87.78%) | 85a0cffa33 | e164b3b703 |
+| NATOPS | linoss_im | gate_joint | 16/32/128 | 2021 | 16 | 17/27 | 157/180 (87.22%) | 85a0cffa33 | e164b3b703 |
+| NATOPS | mamba2 | expect_individual | 16/32/128 | 2021 | 16 | 33/43 | 173/180 (96.11%) | 85a0cffa33 | e164b3b703 |
+| NATOPS | mamba2 | expect_joint | 16/32/128 | 2021 | 16 | 33/43 | 169/180 (93.89%) | 85a0cffa33 | e164b3b703 |
+| NATOPS | mamba2 | gate_individual | 16/32/128 | 2021 | 16 | 17/27 | 168/180 (93.33%) | 85a0cffa33 | e164b3b703 |
+| NATOPS | mamba2 | gate_joint | 16/32/128 | 2021 | 16 | 17/27 | 168/180 (93.33%) | 85a0cffa33 | e164b3b703 |
+| RacketSports | linoss_im | expect_individual | 16/32/128 | 2021 | 16 | 21/31 | 132/152 (86.84%) | 85a0cffa33 | 1a9dea9a6b |
+| RacketSports | linoss_im | expect_joint | 16/32/128 | 2021 | 16 | 21/31 | 131/152 (86.18%) | 85a0cffa33 | 1a9dea9a6b |
+| RacketSports | linoss_im | gate_individual | 16/32/128 | 2021 | 16 | 29/39 | 136/152 (89.47%) | 85a0cffa33 | 1a9dea9a6b |
+| RacketSports | linoss_im | gate_joint | 16/32/128 | 2021 | 16 | 29/39 | 136/152 (89.47%) | 85a0cffa33 | 1a9dea9a6b |
+| RacketSports | mamba2 | expect_individual | 16/32/128 | 2021 | 16 | 31/41 | 137/152 (90.13%) | 85a0cffa33 | 1a9dea9a6b |
+| RacketSports | mamba2 | expect_joint | 16/32/128 | 2021 | 16 | 15/25 | 137/152 (90.13%) | 85a0cffa33 | 1a9dea9a6b |
+| RacketSports | mamba2 | gate_individual | 16/32/128 | 2021 | 16 | 31/41 | 139/152 (91.45%) | 85a0cffa33 | 1a9dea9a6b |
+| RacketSports | mamba2 | gate_joint | 16/32/128 | 2021 | 16 | 31/41 | 140/152 (92.11%) | 85a0cffa33 | 1a9dea9a6b |
+<!-- end design-293-cross-memory -->
