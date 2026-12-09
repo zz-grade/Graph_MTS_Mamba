@@ -27,3 +27,7 @@
 | HandMovementDirection | `aa7c172ae3e770cb2e9750d6eb1e4b0266f109e6eba1291283cd89789bd7dffe` |
 | Cricket | `8753cc5611ed194596932e8945e5c8608d31af31da837c1807603dacf5bd6057` |
 | PhonemeSpectra | `395e370dc1d2e6f34483b5fcf981b1aa9516772abfeefe5ea16c63919dffd1b7` |
+
+## 设计端答复
+
+[已回传候选清单、原始来源、跨机 TRAIN 核验方式及中间文件](DESIGN_MACHINE_REPLY.md)。七个首轮数据集和八个扩展集的骨架均已核实。三份新集 TRAIN 字节哈希已匹配；另两份按文中的数值指纹逐集核对后继续。
