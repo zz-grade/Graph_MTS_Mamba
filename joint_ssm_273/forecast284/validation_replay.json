@@ -1,0 +1,47 @@
+{
+  "native": {
+    "validation_mse": 0.5414066289301649,
+    "same_weights_reset_mse": 0.5258823169017647,
+    "prediction_relative_rms": 0.2311426356801332,
+    "local_half_life_median": [
+      3.863412380218506,
+      23.288330078125,
+      9.2310152053833
+    ],
+    "relative_step_variation": [
+      1.0,
+      1.0,
+      1.0000001192092896
+    ]
+  },
+  "fixed": {
+    "validation_mse": 0.6160474942236231,
+    "same_weights_reset_mse": 0.5416756406792256,
+    "prediction_relative_rms": 0.2239374713411074,
+    "local_half_life_median": [
+      16.999073028564453,
+      69.40998840332031,
+      11.830127716064453
+    ],
+    "relative_step_variation": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "smooth": {
+    "validation_mse": 0.5550368014950131,
+    "same_weights_reset_mse": 0.5200457624005487,
+    "prediction_relative_rms": 0.2644062591155984,
+    "local_half_life_median": [
+      5.5845255851745605,
+      7.80729866027832,
+      10.338902473449707
+    ],
+    "relative_step_variation": [
+      0.4897969663143158,
+      0.5467675924301147,
+      0.5065564513206482
+    ]
+  }
+}

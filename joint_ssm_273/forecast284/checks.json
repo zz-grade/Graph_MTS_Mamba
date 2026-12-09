@@ -1,0 +1,111 @@
+{
+  "models": {
+    "reset": {
+      "scan": {
+        "max_relative_error": 6.601180189136358e-07,
+        "output_max": 8.940696716308594e-08,
+        "state_max": 0.0,
+        "gradient_max": 4.6193599700927734e-07,
+        "impulse_relative_error": 0.0,
+        "impulse_next": 0.0
+      },
+      "structure": {
+        "aux_grad": 0.0009319091332145035,
+        "native_free_max": 5.0067901611328125e-06,
+        "true_sham_identical_input_max": 1.4901161193847656e-07
+      }
+    },
+    "fixed": {
+      "scan": {
+        "max_relative_error": 0.0014992482028901577,
+        "output_max": 0.0008187294006347656,
+        "state_max": 0.0006033778190612793,
+        "gradient_max": 0.0032312870025634766,
+        "impulse_relative_error": 0.0007980421651154757,
+        "impulse_next": 0.54150390625
+      },
+      "structure": {
+        "aux_grad": 0.011377246119081974,
+        "native_free_max": 5.0067901611328125e-06,
+        "true_sham_identical_input_max": 1.4901161193847656e-07
+      }
+    },
+    "smooth": {
+      "scan": {
+        "max_relative_error": 0.0020770649425685406,
+        "output_max": 0.0007235109806060791,
+        "state_max": 0.0006043612957000732,
+        "gradient_max": 0.0027354955673217773,
+        "impulse_relative_error": 0.0007980421651154757,
+        "impulse_next": 0.509765625
+      },
+      "structure": {
+        "aux_grad": 0.010095539502799511,
+        "native_free_max": 5.0067901611328125e-06,
+        "true_sham_identical_input_max": 1.7881393432617188e-07
+      }
+    }
+  },
+  "ridge": [
+    {
+      "first_origin": 1440,
+      "fit_last_target": 1439,
+      "horizon": 1
+    },
+    {
+      "first_origin": 1440,
+      "fit_last_target": 1439,
+      "horizon": 24
+    },
+    {
+      "first_origin": 2880,
+      "fit_last_target": 2879,
+      "horizon": 1
+    },
+    {
+      "first_origin": 2880,
+      "fit_last_target": 2879,
+      "horizon": 24
+    },
+    {
+      "first_origin": 4320,
+      "fit_last_target": 4319,
+      "horizon": 1
+    },
+    {
+      "first_origin": 4320,
+      "fit_last_target": 4319,
+      "horizon": 24
+    },
+    {
+      "first_origin": 5760,
+      "fit_last_target": 5759,
+      "horizon": 1
+    },
+    {
+      "first_origin": 5760,
+      "fit_last_target": 5759,
+      "horizon": 24
+    },
+    {
+      "first_origin": 7200,
+      "fit_last_target": 7199,
+      "horizon": 1
+    },
+    {
+      "first_origin": 7200,
+      "fit_last_target": 7199,
+      "horizon": 24
+    },
+    {
+      "first_origin": 8639,
+      "fit_last_target": 8639,
+      "horizon": 1
+    },
+    {
+      "first_origin": 8639,
+      "fit_last_target": 8639,
+      "horizon": 24
+    }
+  ]
+}
