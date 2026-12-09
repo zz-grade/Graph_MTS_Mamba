@@ -1,0 +1,27 @@
+{
+  "linoss_im": {
+    "common_epochs": 12,
+    "init_hash": "ff062b89e25f10e2b4df8e20c1081ceee9b262984f65927c9088e7972301eeba",
+    "best_hashes_verified": true
+  },
+  "lru": {
+    "common_epochs": 12,
+    "init_hash": "44f581999ad6783ee7419e718edc2276ee29aaf50bffb2a85e4e9018b01d5d2d",
+    "best_hashes_verified": true
+  },
+  "mamba2": {
+    "common_epochs": 12,
+    "init_hash": "4ca6ed5cf95cd06b5a50009f8e1caa84d4e116cda813a10fb79c1c15c203e935",
+    "best_hashes_verified": true
+  },
+  "mamba3": {
+    "common_epochs": 13,
+    "init_hash": "2a366edcab8b4261a3fbf5fa4ab988f1e58545f52f4cba5f199b17c4fb93b6e7",
+    "best_hashes_verified": true
+  },
+  "lrc_real": {
+    "common_epochs": 14,
+    "init_hash": "5ccceef65b3514bef7394d842d1844e29545177bb225b1502f9edbbf9900c93c",
+    "best_hashes_verified": true
+  }
+}
