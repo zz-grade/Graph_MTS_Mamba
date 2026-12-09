@@ -1,0 +1,182 @@
+{
+  "results": {
+    "mamba2": {
+      "independent": {
+        "epoch": 22,
+        "epochs": 30,
+        "val": {
+          "mse": 0.10827168888542132,
+          "mae": 0.22098041798843826,
+          "count": 467880
+        },
+        "test": {
+          "mse": 0.33375751794782843,
+          "mae": 0.4185126355460414,
+          "count": 467880
+        },
+        "sha": "d07d3b5dc1629883b4932143d04c0e97f938fc4d900c8576df28a10da23b4844",
+        "parameters": 138655,
+        "validation_replay": {
+          "off": 0.11951880130192062,
+          "current_only": 0.10836495224928201,
+          "full": 0.10827168888542132
+        }
+      },
+      "real": {
+        "epoch": 28,
+        "epochs": 30,
+        "val": {
+          "mse": 0.10923368556943999,
+          "mae": 0.22131435245406492,
+          "count": 467880
+        },
+        "test": {
+          "mse": 0.33822859180315856,
+          "mae": 0.42337161439093324,
+          "count": 467880
+        },
+        "sha": "77871926661c6daa8b0174c2106f7c71f12461710b9dd12620b2ee30c11990ab",
+        "parameters": 140703,
+        "validation_intervention": {
+          "off": 0.11837002223267953,
+          "real": 0.10923368556943999,
+          "sham": 0.11938764134932171,
+          "prediction_swap_relative_rms": 0.061399598208592025,
+          "state_swap_relative_rms": 0.34206922050887734
+        }
+      },
+      "sham": {
+        "epoch": 22,
+        "epochs": 30,
+        "val": {
+          "mse": 0.10763431748295275,
+          "mae": 0.2203873932135398,
+          "count": 467880
+        },
+        "test": {
+          "mse": 0.3172846306641363,
+          "mae": 0.40766937519218827,
+          "count": 467880
+        },
+        "sha": "1e7a12ac933a3908b3376c59450ef7c17857f568d5b7c1916e2f95a2569ac0d2",
+        "parameters": 140703,
+        "validation_intervention": {
+          "off": 0.1148641592440751,
+          "real": 0.11054740155373535,
+          "sham": 0.10763431748295275,
+          "prediction_swap_relative_rms": 0.032150955599079746,
+          "state_swap_relative_rms": 0.29845484924846905
+        }
+      }
+    },
+    "linoss_im": {
+      "independent": {
+        "epoch": 13,
+        "epochs": 23,
+        "val": {
+          "mse": 0.1239245108978689,
+          "mae": 0.24976892391231936,
+          "count": 467880
+        },
+        "test": {
+          "mse": 0.23264106906933224,
+          "mae": 0.34906422794640213,
+          "count": 467880
+        },
+        "sha": "b308a8b752b52fabc0562a476109c38cedd5607ca4a68389e0c293c423282d6a",
+        "parameters": 37383,
+        "validation_replay": {
+          "off": 0.13885604329033724,
+          "current_only": 0.12476223155714293,
+          "full": 0.1239245108978689
+        }
+      },
+      "real": {
+        "epoch": 14,
+        "epochs": 24,
+        "val": {
+          "mse": 0.11409107826307496,
+          "mae": 0.23895112654054915,
+          "count": 467880
+        },
+        "test": {
+          "mse": 0.2253290156535381,
+          "mae": 0.34039003106008225,
+          "count": 467880
+        },
+        "sha": "8fb21c8bb8f9a6118ee73678f9d39a18ada824733c4051f2fecb3214bc29072a",
+        "parameters": 39431,
+        "validation_intervention": {
+          "off": 0.13420851167457598,
+          "real": 0.11409107826307496,
+          "sham": 0.12359629902142606,
+          "prediction_swap_relative_rms": 0.07541081833250533,
+          "state_swap_relative_rms": 0.3714395744612592
+        }
+      },
+      "sham": {
+        "epoch": 12,
+        "epochs": 22,
+        "val": {
+          "mse": 0.12085978192030197,
+          "mae": 0.24811763039999218,
+          "count": 467880
+        },
+        "test": {
+          "mse": 0.23318150541303312,
+          "mae": 0.35150449602441514,
+          "count": 467880
+        },
+        "sha": "139c3e8cbf80b67ef7e5a7e562a6ed9834b835a210651c57384b6feb65c232e6",
+        "parameters": 39431,
+        "validation_intervention": {
+          "off": 0.12491804516332934,
+          "real": 0.12450066715789095,
+          "sham": 0.12085978192030197,
+          "prediction_swap_relative_rms": 0.06783686814501404,
+          "state_swap_relative_rms": 0.29547926897322246
+        }
+      }
+    }
+  },
+  "checks": {
+    "mamba2": {
+      "checks": {
+        "routes": 24,
+        "permuted": 24,
+        "common_init": "0ef92e6dd3c02ba59d6ffde106454b4367ca4514d45677e611ef677411917771",
+        "native_init": "1c1e3889aef82edf0a0b60a4022387eb129edfb4788aefee20f636358c155c89",
+        "zero_bridge_exact": true,
+        "causal": true,
+        "probe_real_sham_state_relative": 0.4311562180519104,
+        "query_and_value_gradient_norms": [
+          0.001285900711081922,
+          0.0007479990017600358
+        ]
+      },
+      "full_init": "083a1889fe2bd89fec59263fb7ae4e3b1a1fc6fc6b815fbe3bdf65398aad9bc6",
+      "best_hashes_verified": true,
+      "joint_parameter_difference": 2048,
+      "common_epochs": 30
+    },
+    "linoss_im": {
+      "checks": {
+        "routes": 24,
+        "permuted": 24,
+        "common_init": "8866c6954811069ed8d8da6fea3dc58f2fab06197d6b2e77fa11fbfb506eeaee",
+        "native_init": "7c4c20897a3c4e99f825b499d6bb989989f927209b90348aa4953e564d68cf42",
+        "zero_bridge_exact": true,
+        "causal": true,
+        "probe_real_sham_state_relative": 0.3943602442741394,
+        "query_and_value_gradient_norms": [
+          0.0007372896070592105,
+          0.00041561207035556436
+        ]
+      },
+      "full_init": "0ba858c99113ececb6336b09fa3897a744bbab3bd0e01dcf80815805a65a679d",
+      "best_hashes_verified": true,
+      "joint_parameter_difference": 2048,
+      "common_epochs": 22
+    }
+  }
+}
