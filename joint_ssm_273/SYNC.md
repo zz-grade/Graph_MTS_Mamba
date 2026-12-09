@@ -497,3 +497,7 @@ LRU 平均 +0.749 个百分点，1 胜 2 负。Mamba-2 平均 −0.478 个百分
 | UWaveGestureLibrary | mamba2 | instant_no_feedback | 16/32/128 | 2021 | 16 | 2/12 | 285/320 (89.06%) | cf115497db | d84a96dd06 |
 | UWaveGestureLibrary | mamba3 | instant_no_feedback | 16/32/128 | 2021 | 16 | 1/11 | 287/320 (89.69%) | cf115497db | d84a96dd06 |
 <!-- end design-279-instant -->
+
+## UEA30 五种子冻结与联合训练阶段快照（2026-12-09 15:25）
+
+[配对准确率、去掉 LrcSSM 后的增益、Pure-2 对照及目标回写小试](results/triplet271-snapshot-20261209-152511/README.md)
