@@ -20,6 +20,10 @@
 
 2026-12-09 确认此主线。现有分类消融显示，关闭关系累积后仍保留部分收益。预测第 283 批在 ETTh2 上的真实配对比打乱配对降低 4.58% 的测试 MSE；这项对照同时改变当步关系和跨时配对，关系记忆的独立贡献仍待验证。跨骨干、跨任务的普遍性是研究问题。
 
+## 295 设计端 · 用关系的时间可预测性确定记忆读写分组
+
+完成 RacketSports、NATOPS × LinOSS-IM、Mamba-2 的互斥版和可重叠版配对。两集 TRAIN 审计的关系预测误差都有下降，NATOPS 在两种规则下选回完全相同的图。分类真实配对相对角色错配的四格等权差，互斥版 −0.49、可重叠版 +0.33 个百分点；限制为各对共同轮数后分别为 −0.77、+0.05。已完成 12 次从头联合训练，两个版本均保留，不扩测。[逐集结果](classify295/results.md) · [结构、运行入口及判据](classify295/README.md)
+
 ## 294 设计端 · 共享变量对应项的记忆周期
 
 在 291 联合接口中保留完整对应消息，只给精确匹配项增加一个可学习的保留率偏移。RacketSports、NATOPS 各配 LinOSS-IM 和 Mamba-2，seed 2021，完成 8 次从头联合训练。原 291、固定零偏移重训、可学习版四格均逐样本同判，等权平均 90.86%，共同轮数重选亦同。RacketSports 的两个骨干均略缩短对应记忆，NATOPS 均略延长；四格中四步保留量最大相差 0.58 个百分点。最佳权重置零偏移后均无改判。保留 291 参照，本版不扩大。[逐集结果与诊断](classify294/results.md) · [方案、判据和训练入口](classify294/README.md)
@@ -576,3 +580,24 @@ LRU 平均 +0.749 个百分点，1 胜 2 负。Mamba-2 平均 −0.478 个百分
 | RacketSports | mamba2 | learned | 16/32/128 | 2021 | 16 | 66/76 | 142/152 (93.42%) | 84ea9fd016 | 1a9dea9a6b |
 | RacketSports | mamba2 | tied | 16/32/128 | 2021 | 16 | 66/76 | 142/152 (93.42%) | 84ea9fd016 | 1a9dea9a6b |
 <!-- end design-294-identity-retention -->
+
+<!-- begin design-295-predictive-roles -->
+### design-295-predictive-roles
+
+已完成 12/12 个已建档任务。未派发的任务不计入分母。TEST 参与选优。
+
+| 数据集 | 骨干 | 组 | 宽度 | 种子 | 微批 | 最佳/总轮 | 正确数与准确率 | 源码摘要 | 配置摘要 |
+|---|---|---|---|---:|---:|---:|---|---|---|
+| NATOPS | linoss_im | exclusive_real | 16/32/128 | 2021 | 16 | 48/58 | 161/180 (89.44%) | 7279faa7ee | e164b3b703 |
+| NATOPS | linoss_im | exclusive_sham | 16/32/128 | 2021 | 16 | 25/35 | 159/180 (88.33%) | 7279faa7ee | e164b3b703 |
+| NATOPS | mamba2 | exclusive_real | 16/32/128 | 2021 | 16 | 19/29 | 166/180 (92.22%) | 7279faa7ee | e164b3b703 |
+| NATOPS | mamba2 | exclusive_sham | 16/32/128 | 2021 | 16 | 21/31 | 168/180 (93.33%) | 7279faa7ee | e164b3b703 |
+| RacketSports | linoss_im | exclusive_real | 16/32/128 | 2021 | 16 | 19/29 | 129/152 (84.87%) | 7279faa7ee | 1a9dea9a6b |
+| RacketSports | linoss_im | exclusive_sham | 16/32/128 | 2021 | 16 | 25/35 | 127/152 (83.55%) | 7279faa7ee | 1a9dea9a6b |
+| RacketSports | linoss_im | overlap_real | 16/32/128 | 2021 | 16 | 30/40 | 126/152 (82.89%) | 7279faa7ee | 1a9dea9a6b |
+| RacketSports | linoss_im | overlap_sham | 16/32/128 | 2021 | 16 | 31/41 | 124/152 (81.58%) | 7279faa7ee | 1a9dea9a6b |
+| RacketSports | mamba2 | exclusive_real | 16/32/128 | 2021 | 16 | 16/26 | 132/152 (86.84%) | 7279faa7ee | 1a9dea9a6b |
+| RacketSports | mamba2 | exclusive_sham | 16/32/128 | 2021 | 16 | 31/41 | 137/152 (90.13%) | 7279faa7ee | 1a9dea9a6b |
+| RacketSports | mamba2 | overlap_real | 16/32/128 | 2021 | 16 | 15/25 | 133/152 (87.50%) | 7279faa7ee | 1a9dea9a6b |
+| RacketSports | mamba2 | overlap_sham | 16/32/128 | 2021 | 16 | 14/24 | 133/152 (87.50%) | 7279faa7ee | 1a9dea9a6b |
+<!-- end design-295-predictive-roles -->
