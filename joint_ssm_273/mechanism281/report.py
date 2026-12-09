@@ -1,6 +1,7 @@
 """Paired sample changes, costs and limitations for the preselected high-gain panel."""
 import argparse
 import json
+import math
 from pathlib import Path
 
 import numpy as np
@@ -19,22 +20,60 @@ def paired(difference):
 
 def paired_bounds(a,b):
     # Conservative simultaneous exact marginal bounds on the two discordance probabilities.
-    from scipy.stats import beta
     n=len(a)
+    def upper(count):
+        if count==n:
+            return 1.
+        if count==0:
+            return -math.expm1(math.log(.0125)/n)
+        k=np.arange(count+1)
+        logcoef=np.array([math.lgamma(n+1)-math.lgamma(i+1)-math.lgamma(n-i+1) for i in k])
+        lo,hi=0.,1.
+        for _ in range(48):
+            p=(lo+hi)/2
+            logcdf=np.logaddexp.reduce(logcoef+k*math.log(p)+(n-k)*math.log1p(-p))
+            if logcdf>math.log(.0125):
+                lo=p
+            else:
+                hi=p
+        return hi
     def bounds(count):
-        return (0. if count==0 else beta.ppf(.0125,count,n-count+1),
-                1. if count==n else beta.ppf(.9875,count+1,n-count))
+        return 1.-upper(n-count),upper(count)
     p=bounds(int(((a==1)&(b==0)).sum()))
     q=bounds(int(((b==1)&(a==0)).sum()))
     return f"[{100*(p[0]-q[1]):+.2f}, {100*(p[1]-q[0]):+.2f}]"
 
 
-def document(root):
+def document(root,priors):
     rows=json.loads((root/"pairs.json").read_text())
     out=["# 第 281 批　已获益配对的三项机制验证","",
          f"已核验 {len(rows)}/33 项。原图、已有 280 的相同对照从最佳权重复核，其余各自训练至作者早停。",
          "每项均冻结同一骨干，seed 2021，两次 TEST 评估，TEST 参与选优。三个案例依据历史增益选定。",
          "准确率以 % 计，差值以百分点计。括号内区间为固定预测上的 20,000 次配对样本重抽，仅描述测试样本的不确定性。"]
+    out.extend(["","## 三个问题的配对总表","",
+                "|数据集 / 骨干|纯模型|逐变量历史|组内同变量乘积|组内跨变量乘积|",
+                "|---|---:|---:|---:|---:|"])
+    for name,core in PANEL.items():
+        by_arm={r["arm"]:r for r in rows if r["dataset"]==name}
+        if all(a in by_arm for a in ("original","self_variable","self_group")):
+            first=by_arm["original"]
+            counts=[first["pure"],by_arm["self_variable"]["correct"],by_arm["self_group"]["correct"],first["correct"]]
+            out.append(f"|{name} / {core}|"+'|'.join(f"{100*v/first['n']:.2f}%" for v in counts)+"|")
+    out.extend(["","|数据集|原完整分组减随机|50% 预算原图减随机|25%|10%|",
+                "|---|---:|---:|---:|---:|"])
+    for name in PANEL:
+        by_arm={r["arm"]:r for r in rows if r["dataset"]==name}
+        if "perm2" in by_arm:
+            values=[]
+            for suffix in ("","_50","_25","_10"):
+                keys=[a+suffix for a in ("original","perm1","perm2")]
+                if all(k in by_arm for k in keys):
+                    x,p,q=[by_arm[k]["correct"] for k in keys]
+                    values.append(f"{100*(x-(p+q)/2)/by_arm['original']['n']:+.2f}")
+                else:
+                    values.append("待完成")
+            out.append(f"|{name}|"+'|'.join(values)+"|")
+    out.append("\n随机取两个固定置换的平均。只有后两集能够在保留每个变量归属次数时真正改变分组。")
     for name,core in PANEL.items():
         panel={r["arm"]:r for r in rows if r["dataset"]==name}
         if not panel:
@@ -57,6 +96,21 @@ def document(root):
         for a,b in [("original","self_group"),("self_group","self_variable"),("original","self_variable")]:
             if a in ok and b in ok:
                 out.append(f"\n{a} 减 {b} 为 {paired(ok[a]-ok[b])}。另以两种改判概率的同时区间保守核对接近程度，95% 范围 {paired_bounds(ok[a],ok[b])}。")
+        if priors and "self_variable" in ok:
+            key=json.loads((root/name/core/"original/manifest.json").read_text())["pure"]
+            frozen=[]
+            for parent in priors:
+                folder=parent/name/core/"pure"
+                if (folder/"metrics.json").exists() and json.loads((folder/"metrics.json").read_text())["sha256"]==key:
+                    frozen.append(torch.load(folder/"logits.pt",weights_only=True).argmax(-1).numpy())
+            assert frozen and all(np.array_equal(frozen[0],p) for p in frozen)
+            pure=frozen[0]==y
+            assert pure.sum()==first["pure"]
+            orig=ok["original"].astype(bool)
+            own=ok["self_variable"].astype(bool)
+            out.append(f"\n纯骨干答错的样本中，两版都改对 {int((~pure&orig&own).sum())} 个，仅原图改对 "
+                       f"{int((~pure&orig&~own).sum())} 个，仅逐变量版改对 {int((~pure&~orig&own).sum())} 个。"
+                       f"纯骨干本已答对的样本中，两版分别又错 {int((pure&~orig).sum())}、{int((pure&~own).sum())} 个。")
         if name=="RacketSports":
             out.append("\n两组嵌套，保持每个变量所属组数的置换无法改变实际分组。")
         elif "global" in ok:
@@ -78,6 +132,18 @@ def document(root):
                 out.append(f"|{label}|{count}|{100*v.mean():.2f}%|{100*p.mean():.2f}%|{100*q.mean():.2f}%|"
                            f"{paired(v-(p+q)/2)}|{100*(v.mean()-global_score):+.2f}|")
             if all(a in ok for a in ("original","perm1","perm2")):
+                def edge_set(plan):
+                    if "edges" in plan:
+                        return {tuple(edge) for group in plan["edges"] for edge in group}
+                    return {(i,j) for group in plan["groups"] for i in group for j in group if i!=j}
+                out.extend(["","|预算|两次置换各替换原有多少个不同有向对|各槽接收到的有向对数（含跨组重复）|",
+                            "|---|---:|---|"])
+                for suffix,label in [("","原成员表"),("_50","50%"),("_25","25%"),("_10","10%")]:
+                    plan=plans["original"+suffix]
+                    actual=edge_set(plan)
+                    gs=[len(x) for x in plan["edges"]] if "edges" in plan else [len(g)*(len(g)-1) for g in plan["groups"]]
+                    swaps=[len(actual-edge_set(plans[a+suffix])) for a in ("perm1","perm2")]
+                    out.append(f"|{label}|{swaps[0]} / {swaps[1]}|{', '.join(map(str,gs))}|")
                 out.extend(["","|预算|原图相对自身完整分组|两次置换平均相对各自完整分组|二者的变化量之差|原图相对全局的保守范围|",
                             "|---|---:|---:|---:|---:|"])
                 for budget in (50,25,10):
@@ -102,5 +168,6 @@ if __name__=="__main__":
     p=argparse.ArgumentParser()
     p.add_argument("root",type=Path)
     p.add_argument("output",type=Path)
+    p.add_argument("--prior",type=Path,action="append",default=[])
     a=p.parse_args()
-    a.output.write_text(document(a.root),encoding="utf8")
+    a.output.write_text(document(a.root,a.prior),encoding="utf8")
