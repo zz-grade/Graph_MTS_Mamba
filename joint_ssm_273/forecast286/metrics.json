@@ -1,0 +1,257 @@
+{
+  "mamba2": {
+    "pure": {
+      "epoch": 2,
+      "epochs": 12,
+      "parameters": 131071,
+      "val_mse": 0.6990811520062103,
+      "test_mse": 1.6632425468198184,
+      "test_mae": 0.9859214058328125,
+      "sha": "8a8204d98cebee4fa90efe30900a829b043d39371f7c425d2a44a11a56e624a6"
+    },
+    "instant": {
+      "epoch": 2,
+      "epochs": 12,
+      "parameters": 147967,
+      "val_mse": 0.762590810249853,
+      "test_mse": 1.7162568701704801,
+      "test_mae": 1.0289560820983066,
+      "sha": "34b767564e54bcc8f9c39c3fd5e0d0f85cb136ff8633b12795dc76602391cdbc",
+      "common_pure_epochs": 12
+    },
+    "memory": {
+      "epoch": 3,
+      "epochs": 13,
+      "parameters": 147967,
+      "val_mse": 0.7713014230170936,
+      "test_mse": 2.091014958814354,
+      "test_mae": 1.142793889988366,
+      "sha": "d9ff5857119c393ad5f34db0dbfae20c9e2bebd1aae5bb416e5ac4593684f80b",
+      "common_pure_epochs": 12
+    },
+    "comparison": {
+      "pure": {
+        "validation_gain_pct": -10.330742118225732,
+        "test_gain_pct": -25.719184060824585,
+        "decision": "退化"
+      },
+      "instant": {
+        "validation_gain_pct": -1.1422394094136479,
+        "test_gain_pct": -21.83578082962885,
+        "decision": "退化"
+      }
+    },
+    "carry_off_forecast_rms_pct": 9.57326741111197,
+    "checks": {
+      "native": "4ca6ed5cf95cd06b5a50009f8e1caa84d4e116cda813a10fb79c1c15c203e935",
+      "zero_read_exact": true,
+      "group_isolation": true,
+      "recurrence_max_error": 1.4901161193847656e-8,
+      "relation_gradient_norm": 0.0016988837160170078
+    }
+  },
+  "mamba3": {
+    "pure": {
+      "epoch": 5,
+      "epochs": 15,
+      "parameters": 134135,
+      "val_mse": 0.5983621824533226,
+      "test_mse": 1.7129780397653966,
+      "test_mae": 1.0431374066873533,
+      "sha": "b0ae0a92a55d2ef3f556b1026fdc644296d31c7a4e73be75f7db0cc211295ba7"
+    },
+    "instant": {
+      "epoch": 4,
+      "epochs": 14,
+      "parameters": 151031,
+      "val_mse": 0.5830008482067784,
+      "test_mse": 1.6919924193884277,
+      "test_mae": 1.037198113159842,
+      "sha": "301da75ac6b67b951776f4d51140ba3cacb55ea450ad81c0a5b2c8e31debd43b",
+      "common_pure_epochs": 14
+    },
+    "memory": {
+      "epoch": 7,
+      "epochs": 17,
+      "parameters": 151031,
+      "val_mse": 0.5539165793003381,
+      "test_mse": 1.6820076633820158,
+      "test_mae": 0.9974166754805248,
+      "sha": "eff655c2d6f0760385420b63226f59ea1ba69365acba072690436e5a3823d6d3",
+      "common_pure_epochs": 15
+    },
+    "comparison": {
+      "pure": {
+        "validation_gain_pct": 7.42787636925093,
+        "test_gain_pct": 1.8079844378870447,
+        "decision": "改善"
+      },
+      "instant": {
+        "validation_gain_pct": 4.988718111800194,
+        "test_gain_pct": 0.5901182471030775,
+        "decision": "未决"
+      }
+    },
+    "carry_off_forecast_rms_pct": 3.5601272752602906,
+    "checks": {
+      "native": "2a366edcab8b4261a3fbf5fa4ab988f1e58545f52f4cba5f199b17c4fb93b6e7",
+      "zero_read_exact": true,
+      "group_isolation": true,
+      "recurrence_max_error": 1.4901161193847656e-8,
+      "relation_gradient_norm": 0.0004694105009548366
+    }
+  },
+  "lru": {
+    "pure": {
+      "epoch": 5,
+      "epochs": 15,
+      "parameters": 79207,
+      "val_mse": 0.45544794177983594,
+      "test_mse": 1.6258524763308748,
+      "test_mae": 1.0248443884888847,
+      "sha": "fb1be240580d4cc9b45f1f7fca1d930f6d1440c73c663aa8548d178ddecbcae7"
+    },
+    "instant": {
+      "epoch": 4,
+      "epochs": 14,
+      "parameters": 96103,
+      "val_mse": 0.5562876144677654,
+      "test_mse": 1.529641081161935,
+      "test_mae": 0.9767525825199491,
+      "sha": "8089de1430abc57e693b040c42e35ff35975c2c6906f2cee191d749acac48562",
+      "common_pure_epochs": 14
+    },
+    "memory": {
+      "epoch": 2,
+      "epochs": 12,
+      "parameters": 96103,
+      "val_mse": 0.5990017341305355,
+      "test_mse": 1.4785570178214944,
+      "test_mae": 0.9725347745549395,
+      "sha": "2255e378ff9fb01725cb0e51a3ee2225b037b200db66777ef6eda2cda3c6385a",
+      "common_pure_epochs": 12
+    },
+    "comparison": {
+      "pure": {
+        "validation_gain_pct": -31.51925372408284,
+        "test_gain_pct": 9.05958324348024,
+        "decision": "未决"
+      },
+      "instant": {
+        "validation_gain_pct": -7.678423634083109,
+        "test_gain_pct": 3.3396111002481965,
+        "decision": "未决"
+      }
+    },
+    "carry_off_forecast_rms_pct": 7.3364737772462245,
+    "checks": {
+      "native": "44f581999ad6783ee7419e718edc2276ee29aaf50bffb2a85e4e9018b01d5d2d",
+      "zero_read_exact": true,
+      "group_isolation": true,
+      "recurrence_max_error": 1.4901161193847656e-8,
+      "relation_gradient_norm": 0.00042754795867949724
+    }
+  },
+  "linoss_im": {
+    "pure": {
+      "epoch": 2,
+      "epochs": 12,
+      "parameters": 29799,
+      "val_mse": 0.6696072459509667,
+      "test_mse": 1.9752713323275248,
+      "test_mae": 1.1310531282078942,
+      "sha": "9b8f0baba12e086a9df9243f7f834fec99958dc036977b0f5f7828f2da75691d"
+    },
+    "instant": {
+      "epoch": 2,
+      "epochs": 12,
+      "parameters": 46695,
+      "val_mse": 0.7348873199913263,
+      "test_mse": 2.028877953454875,
+      "test_mae": 1.1448039769246592,
+      "sha": "4a307298a86ca963fbaf6bd3a453c589562654c870d92418ad4ee699a275343a",
+      "common_pure_epochs": 12
+    },
+    "memory": {
+      "epoch": 2,
+      "epochs": 12,
+      "parameters": 46695,
+      "val_mse": 0.7487797256949931,
+      "test_mse": 2.080989873502394,
+      "test_mae": 1.159216113137076,
+      "sha": "530799da45ad93a27b78fcccb1f3ce48478fe738bd5554c3c4dbc23aae570f76",
+      "common_pure_epochs": 12
+    },
+    "comparison": {
+      "pure": {
+        "validation_gain_pct": -11.823719086490293,
+        "test_gain_pct": -5.352102237534018,
+        "decision": "退化"
+      },
+      "instant": {
+        "validation_gain_pct": -1.8904130369034933,
+        "test_gain_pct": -2.568509355566717,
+        "decision": "退化"
+      }
+    },
+    "carry_off_forecast_rms_pct": 12.64308278835713,
+    "checks": {
+      "native": "ff062b89e25f10e2b4df8e20c1081ceee9b262984f65927c9088e7972301eeba",
+      "zero_read_exact": true,
+      "group_isolation": true,
+      "recurrence_max_error": 1.4901161193847656e-8,
+      "relation_gradient_norm": 0.0005746959359385073
+    }
+  },
+  "lrc_real": {
+    "pure": {
+      "epoch": 6,
+      "epochs": 16,
+      "parameters": 47207,
+      "val_mse": 0.5114026087296504,
+      "test_mse": 1.202952269069236,
+      "test_mae": 0.8958612272037672,
+      "sha": "4dce186a804d20b5909f229223cb6be9efaa28c170648b51efeb47ee411ca790"
+    },
+    "instant": {
+      "epoch": 2,
+      "epochs": 12,
+      "parameters": 64103,
+      "val_mse": 1.0774514884006772,
+      "test_mse": 2.8184978208374076,
+      "test_mae": 1.3356170140924606,
+      "sha": "f3ea90ba01b7863cbb86be6fb104d286ee819e0e9f789708a524d7314caa9e38",
+      "common_pure_epochs": 12
+    },
+    "memory": {
+      "epoch": 2,
+      "epochs": 12,
+      "parameters": 64103,
+      "val_mse": 1.3460090383650556,
+      "test_mse": 3.211511460194466,
+      "test_mae": 1.4772431151497505,
+      "sha": "d1e8745767975e32168a30e6788a03077498d0f81429c00cb4014efbc9825daf",
+      "common_pure_epochs": 12
+    },
+    "comparison": {
+      "pure": {
+        "validation_gain_pct": -163.19948615604628,
+        "test_gain_pct": -166.96915104365019,
+        "decision": "退化"
+      },
+      "instant": {
+        "validation_gain_pct": -24.925256761491287,
+        "test_gain_pct": -13.944081717980161,
+        "decision": "退化"
+      }
+    },
+    "carry_off_forecast_rms_pct": 42.238930945841275,
+    "checks": {
+      "native": "5ccceef65b3514bef7394d842d1844e29545177bb225b1502f9edbbf9900c93c",
+      "zero_read_exact": true,
+      "group_isolation": true,
+      "recurrence_max_error": 1.4901161193847656e-8,
+      "relation_gradient_norm": 0.0700681135058403
+    }
+  }
+}
