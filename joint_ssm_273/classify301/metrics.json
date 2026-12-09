@@ -1,0 +1,1813 @@
+{
+  "NATOPS/linoss_im": {
+    "previous": {
+      "accuracy": 0.9,
+      "loss": 0.3045591711997986,
+      "correct": 162,
+      "n": 180
+    },
+    "arms": {
+      "prior_only": {
+        "best": {
+          "accuracy": 0.9111111111111111,
+          "loss": 0.284739226102829,
+          "correct": 164,
+          "n": 180
+        },
+        "epoch": 34,
+        "epochs": 44,
+        "compared_to_300": [
+          {
+            "test_index": 12,
+            "label": 2,
+            "before": 1,
+            "after": 2
+          },
+          {
+            "test_index": 50,
+            "label": 2,
+            "before": 2,
+            "after": 1
+          },
+          {
+            "test_index": 95,
+            "label": 2,
+            "before": 1,
+            "after": 2
+          },
+          {
+            "test_index": 125,
+            "label": 2,
+            "before": 2,
+            "after": 1
+          },
+          {
+            "test_index": 137,
+            "label": 2,
+            "before": 1,
+            "after": 2
+          },
+          {
+            "test_index": 138,
+            "label": 1,
+            "before": 1,
+            "after": 2
+          },
+          {
+            "test_index": 144,
+            "label": 1,
+            "before": 2,
+            "after": 1
+          },
+          {
+            "test_index": 164,
+            "label": 1,
+            "before": 2,
+            "after": 1
+          }
+        ],
+        "common_with_300": {
+          "epochs": 35,
+          "correct": [
+            162,
+            164
+          ]
+        },
+        "diagnostics": {
+          "gates": [
+            0.25,
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ],
+          "new_pairs": [
+            [
+              2,
+              14
+            ],
+            [
+              5,
+              20
+            ],
+            [
+              11,
+              22
+            ],
+            [
+              13,
+              15
+            ],
+            [
+              21,
+              23
+            ]
+          ],
+          "extra_mass_fraction": 0.0,
+          "without_group_prior": {
+            "measured": {
+              "accuracy": 0.9,
+              "loss": 0.28520867228507996,
+              "correct": 162,
+              "n": 180
+            },
+            "cases": [
+              {
+                "test_index": 8,
+                "label": 2,
+                "before": 2,
+                "after": 1
+              },
+              {
+                "test_index": 137,
+                "label": 2,
+                "before": 2,
+                "after": 1
+              }
+            ],
+            "relative_logit_change": 0.02979832887649536
+          },
+          "without_graph_readout": {
+            "measured": {
+              "accuracy": 0.7555555555555555,
+              "loss": 0.5970828533172607,
+              "correct": 136,
+              "n": 180
+            },
+            "cases": [
+              {
+                "test_index": 9,
+                "label": 0,
+                "before": 0,
+                "after": 5
+              },
+              {
+                "test_index": 14,
+                "label": 1,
+                "before": 1,
+                "after": 2
+              },
+              {
+                "test_index": 19,
+                "label": 0,
+                "before": 0,
+                "after": 5
+              },
+              {
+                "test_index": 26,
+                "label": 1,
+                "before": 1,
+                "after": 2
+              },
+              {
+                "test_index": 27,
+                "label": 0,
+                "before": 0,
+                "after": 5
+              },
+              {
+                "test_index": 35,
+                "label": 5,
+                "before": 5,
+                "after": 0
+              },
+              {
+                "test_index": 39,
+                "label": 5,
+                "before": 5,
+                "after": 0
+              },
+              {
+                "test_index": 41,
+                "label": 2,
+                "before": 1,
+                "after": 5
+              },
+              {
+                "test_index": 42,
+                "label": 1,
+                "before": 1,
+                "after": 2
+              },
+              {
+                "test_index": 43,
+                "label": 5,
+                "before": 5,
+                "after": 0
+              },
+              {
+                "test_index": 44,
+                "label": 0,
+                "before": 0,
+                "after": 5
+              },
+              {
+                "test_index": 50,
+                "label": 2,
+                "before": 1,
+                "after": 2
+              },
+              {
+                "test_index": 57,
+                "label": 0,
+                "before": 0,
+                "after": 5
+              },
+              {
+                "test_index": 59,
+                "label": 1,
+                "before": 1,
+                "after": 5
+              },
+              {
+                "test_index": 64,
+                "label": 1,
+                "before": 1,
+                "after": 2
+              },
+              {
+                "test_index": 66,
+                "label": 1,
+                "before": 0,
+                "after": 5
+              },
+              {
+                "test_index": 71,
+                "label": 3,
+                "before": 3,
+                "after": 4
+              },
+              {
+                "test_index": 72,
+                "label": 0,
+                "before": 0,
+                "after": 5
+              },
+              {
+                "test_index": 83,
+                "label": 5,
+                "before": 5,
+                "after": 0
+              },
+              {
+                "test_index": 96,
+                "label": 1,
+                "before": 1,
+                "after": 2
+              },
+              {
+                "test_index": 98,
+                "label": 0,
+                "before": 0,
+                "after": 5
+              },
+              {
+                "test_index": 103,
+                "label": 5,
+                "before": 5,
+                "after": 0
+              },
+              {
+                "test_index": 104,
+                "label": 0,
+                "before": 0,
+                "after": 5
+              },
+              {
+                "test_index": 105,
+                "label": 5,
+                "before": 5,
+                "after": 0
+              },
+              {
+                "test_index": 106,
+                "label": 5,
+                "before": 5,
+                "after": 0
+              },
+              {
+                "test_index": 109,
+                "label": 5,
+                "before": 5,
+                "after": 0
+              },
+              {
+                "test_index": 110,
+                "label": 0,
+                "before": 0,
+                "after": 5
+              },
+              {
+                "test_index": 116,
+                "label": 0,
+                "before": 0,
+                "after": 5
+              },
+              {
+                "test_index": 119,
+                "label": 1,
+                "before": 1,
+                "after": 2
+              },
+              {
+                "test_index": 124,
+                "label": 1,
+                "before": 0,
+                "after": 1
+              },
+              {
+                "test_index": 125,
+                "label": 2,
+                "before": 1,
+                "after": 2
+              },
+              {
+                "test_index": 127,
+                "label": 2,
+                "before": 1,
+                "after": 2
+              },
+              {
+                "test_index": 129,
+                "label": 0,
+                "before": 0,
+                "after": 5
+              },
+              {
+                "test_index": 133,
+                "label": 1,
+                "before": 1,
+                "after": 2
+              },
+              {
+                "test_index": 138,
+                "label": 1,
+                "before": 2,
+                "after": 1
+              },
+              {
+                "test_index": 140,
+                "label": 1,
+                "before": 1,
+                "after": 5
+              },
+              {
+                "test_index": 144,
+                "label": 1,
+                "before": 1,
+                "after": 5
+              },
+              {
+                "test_index": 161,
+                "label": 2,
+                "before": 0,
+                "after": 2
+              },
+              {
+                "test_index": 166,
+                "label": 0,
+                "before": 0,
+                "after": 5
+              },
+              {
+                "test_index": 168,
+                "label": 5,
+                "before": 5,
+                "after": 0
+              },
+              {
+                "test_index": 173,
+                "label": 1,
+                "before": 1,
+                "after": 5
+              },
+              {
+                "test_index": 179,
+                "label": 3,
+                "before": 3,
+                "after": 4
+              }
+            ],
+            "relative_logit_change": 0.5990427732467651
+          }
+        }
+      },
+      "full": {
+        "best": {
+          "accuracy": 0.9166666666666666,
+          "loss": 0.2643785774707794,
+          "correct": 165,
+          "n": 180
+        },
+        "epoch": 45,
+        "epochs": 55,
+        "compared_to_300": [
+          {
+            "test_index": 12,
+            "label": 2,
+            "before": 1,
+            "after": 2
+          },
+          {
+            "test_index": 95,
+            "label": 2,
+            "before": 1,
+            "after": 2
+          },
+          {
+            "test_index": 110,
+            "label": 0,
+            "before": 0,
+            "after": 1
+          },
+          {
+            "test_index": 125,
+            "label": 2,
+            "before": 2,
+            "after": 1
+          },
+          {
+            "test_index": 127,
+            "label": 2,
+            "before": 1,
+            "after": 2
+          },
+          {
+            "test_index": 137,
+            "label": 2,
+            "before": 1,
+            "after": 2
+          },
+          {
+            "test_index": 138,
+            "label": 1,
+            "before": 1,
+            "after": 2
+          },
+          {
+            "test_index": 144,
+            "label": 1,
+            "before": 2,
+            "after": 1
+          },
+          {
+            "test_index": 161,
+            "label": 2,
+            "before": 0,
+            "after": 1
+          },
+          {
+            "test_index": 164,
+            "label": 1,
+            "before": 2,
+            "after": 1
+          }
+        ],
+        "common_with_300": {
+          "epochs": 35,
+          "correct": [
+            162,
+            165
+          ]
+        },
+        "diagnostics": {
+          "gates": [
+            0.24454008042812347,
+            0.24559052288532257,
+            0.24876214563846588,
+            0.24930617213249207,
+            0.25528672337532043
+          ],
+          "new_pairs": [
+            [
+              2,
+              14
+            ],
+            [
+              5,
+              20
+            ],
+            [
+              11,
+              22
+            ],
+            [
+              13,
+              15
+            ],
+            [
+              21,
+              23
+            ]
+          ],
+          "extra_mass_fraction": 0.006241035647690296,
+          "relative_relation_readout_change": 0.05526862682349253,
+          "without_new_edges": {
+            "measured": {
+              "accuracy": 0.9111111111111111,
+              "loss": 0.2596663534641266,
+              "correct": 164,
+              "n": 180
+            },
+            "cases": [
+              {
+                "test_index": 144,
+                "label": 1,
+                "before": 1,
+                "after": 2
+              }
+            ],
+            "relative_logit_change": 0.01768362894654274
+          },
+          "without_group_prior": {
+            "measured": {
+              "accuracy": 0.9,
+              "loss": 0.2610623240470886,
+              "correct": 162,
+              "n": 180
+            },
+            "cases": [
+              {
+                "test_index": 55,
+                "label": 1,
+                "before": 1,
+                "after": 2
+              },
+              {
+                "test_index": 69,
+                "label": 1,
+                "before": 1,
+                "after": 2
+              },
+              {
+                "test_index": 119,
+                "label": 1,
+                "before": 1,
+                "after": 2
+              }
+            ],
+            "relative_logit_change": 0.03210044279694557
+          },
+          "without_graph_readout": {
+            "measured": {
+              "accuracy": 0.7444444444444445,
+              "loss": 0.5638691782951355,
+              "correct": 134,
+              "n": 180
+            },
+            "cases": [
+              {
+                "test_index": 14,
+                "label": 1,
+                "before": 1,
+                "after": 2
+              },
+              {
+                "test_index": 24,
+                "label": 1,
+                "before": 1,
+                "after": 2
+              },
+              {
+                "test_index": 26,
+                "label": 1,
+                "before": 1,
+                "after": 2
+              },
+              {
+                "test_index": 35,
+                "label": 5,
+                "before": 5,
+                "after": 0
+              },
+              {
+                "test_index": 39,
+                "label": 5,
+                "before": 5,
+                "after": 0
+              },
+              {
+                "test_index": 41,
+                "label": 2,
+                "before": 1,
+                "after": 2
+              },
+              {
+                "test_index": 42,
+                "label": 1,
+                "before": 1,
+                "after": 2
+              },
+              {
+                "test_index": 43,
+                "label": 5,
+                "before": 5,
+                "after": 0
+              },
+              {
+                "test_index": 55,
+                "label": 1,
+                "before": 1,
+                "after": 2
+              },
+              {
+                "test_index": 57,
+                "label": 0,
+                "before": 0,
+                "after": 5
+              },
+              {
+                "test_index": 59,
+                "label": 1,
+                "before": 1,
+                "after": 5
+              },
+              {
+                "test_index": 64,
+                "label": 1,
+                "before": 1,
+                "after": 2
+              },
+              {
+                "test_index": 65,
+                "label": 1,
+                "before": 1,
+                "after": 2
+              },
+              {
+                "test_index": 66,
+                "label": 1,
+                "before": 0,
+                "after": 5
+              },
+              {
+                "test_index": 69,
+                "label": 1,
+                "before": 1,
+                "after": 2
+              },
+              {
+                "test_index": 71,
+                "label": 3,
+                "before": 3,
+                "after": 4
+              },
+              {
+                "test_index": 72,
+                "label": 0,
+                "before": 0,
+                "after": 5
+              },
+              {
+                "test_index": 83,
+                "label": 5,
+                "before": 5,
+                "after": 0
+              },
+              {
+                "test_index": 94,
+                "label": 5,
+                "before": 5,
+                "after": 0
+              },
+              {
+                "test_index": 96,
+                "label": 1,
+                "before": 1,
+                "after": 2
+              },
+              {
+                "test_index": 98,
+                "label": 0,
+                "before": 0,
+                "after": 5
+              },
+              {
+                "test_index": 103,
+                "label": 5,
+                "before": 5,
+                "after": 0
+              },
+              {
+                "test_index": 104,
+                "label": 0,
+                "before": 0,
+                "after": 5
+              },
+              {
+                "test_index": 105,
+                "label": 5,
+                "before": 5,
+                "after": 0
+              },
+              {
+                "test_index": 106,
+                "label": 5,
+                "before": 5,
+                "after": 0
+              },
+              {
+                "test_index": 109,
+                "label": 5,
+                "before": 5,
+                "after": 0
+              },
+              {
+                "test_index": 110,
+                "label": 0,
+                "before": 1,
+                "after": 5
+              },
+              {
+                "test_index": 116,
+                "label": 0,
+                "before": 0,
+                "after": 5
+              },
+              {
+                "test_index": 119,
+                "label": 1,
+                "before": 1,
+                "after": 2
+              },
+              {
+                "test_index": 124,
+                "label": 1,
+                "before": 0,
+                "after": 2
+              },
+              {
+                "test_index": 125,
+                "label": 2,
+                "before": 1,
+                "after": 2
+              },
+              {
+                "test_index": 129,
+                "label": 0,
+                "before": 0,
+                "after": 5
+              },
+              {
+                "test_index": 133,
+                "label": 1,
+                "before": 1,
+                "after": 2
+              },
+              {
+                "test_index": 140,
+                "label": 1,
+                "before": 1,
+                "after": 5
+              },
+              {
+                "test_index": 144,
+                "label": 1,
+                "before": 1,
+                "after": 2
+              },
+              {
+                "test_index": 161,
+                "label": 2,
+                "before": 1,
+                "after": 2
+              },
+              {
+                "test_index": 166,
+                "label": 0,
+                "before": 0,
+                "after": 5
+              },
+              {
+                "test_index": 168,
+                "label": 5,
+                "before": 5,
+                "after": 0
+              },
+              {
+                "test_index": 173,
+                "label": 1,
+                "before": 1,
+                "after": 5
+              },
+              {
+                "test_index": 179,
+                "label": 3,
+                "before": 3,
+                "after": 4
+              }
+            ],
+            "relative_logit_change": 0.5931352972984314
+          }
+        }
+      }
+    },
+    "precheck": {
+      "gate_grad_norm": 0.00042847817530855536,
+      "readout_shift": 0.06584303081035614
+    },
+    "full_vs_prior": {
+      "cases": [
+        {
+          "test_index": 50,
+          "label": 2,
+          "before": 1,
+          "after": 2
+        },
+        {
+          "test_index": 110,
+          "label": 0,
+          "before": 0,
+          "after": 1
+        },
+        {
+          "test_index": 127,
+          "label": 2,
+          "before": 1,
+          "after": 2
+        },
+        {
+          "test_index": 161,
+          "label": 2,
+          "before": 0,
+          "after": 1
+        }
+      ],
+      "common": {
+        "epochs": 44,
+        "correct": [
+          164,
+          165
+        ]
+      }
+    }
+  },
+  "NATOPS/mamba2": {
+    "previous": {
+      "accuracy": 0.95,
+      "loss": 0.18189257383346558,
+      "correct": 171,
+      "n": 180
+    },
+    "arms": {
+      "prior_only": {
+        "best": {
+          "accuracy": 0.9444444444444444,
+          "loss": 0.15052145719528198,
+          "correct": 170,
+          "n": 180
+        },
+        "epoch": 21,
+        "epochs": 31,
+        "compared_to_300": [
+          {
+            "test_index": 69,
+            "label": 1,
+            "before": 1,
+            "after": 2
+          },
+          {
+            "test_index": 125,
+            "label": 2,
+            "before": 2,
+            "after": 1
+          },
+          {
+            "test_index": 161,
+            "label": 2,
+            "before": 1,
+            "after": 2
+          }
+        ],
+        "common_with_300": {
+          "epochs": 31,
+          "correct": [
+            169,
+            170
+          ]
+        },
+        "diagnostics": {
+          "gates": [
+            0.25,
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ],
+          "new_pairs": [
+            [
+              2,
+              14
+            ],
+            [
+              5,
+              20
+            ],
+            [
+              11,
+              22
+            ],
+            [
+              13,
+              15
+            ],
+            [
+              21,
+              23
+            ]
+          ],
+          "extra_mass_fraction": 0.0,
+          "without_group_prior": {
+            "measured": {
+              "accuracy": 0.9444444444444444,
+              "loss": 0.14940817654132843,
+              "correct": 170,
+              "n": 180
+            },
+            "cases": [],
+            "relative_logit_change": 0.010498454794287682
+          },
+          "without_graph_readout": {
+            "measured": {
+              "accuracy": 0.9722222222222222,
+              "loss": 0.12966175377368927,
+              "correct": 175,
+              "n": 180
+            },
+            "cases": [
+              {
+                "test_index": 41,
+                "label": 2,
+                "before": 1,
+                "after": 2
+              },
+              {
+                "test_index": 66,
+                "label": 1,
+                "before": 0,
+                "after": 1
+              },
+              {
+                "test_index": 84,
+                "label": 1,
+                "before": 2,
+                "after": 1
+              },
+              {
+                "test_index": 125,
+                "label": 2,
+                "before": 1,
+                "after": 2
+              },
+              {
+                "test_index": 164,
+                "label": 1,
+                "before": 2,
+                "after": 1
+              },
+              {
+                "test_index": 170,
+                "label": 1,
+                "before": 2,
+                "after": 1
+              },
+              {
+                "test_index": 176,
+                "label": 2,
+                "before": 2,
+                "after": 1
+              }
+            ],
+            "relative_logit_change": 0.17102673649787903
+          }
+        }
+      },
+      "full": {
+        "best": {
+          "accuracy": 0.9444444444444444,
+          "loss": 0.14975610375404358,
+          "correct": 170,
+          "n": 180
+        },
+        "epoch": 21,
+        "epochs": 31,
+        "compared_to_300": [
+          {
+            "test_index": 69,
+            "label": 1,
+            "before": 1,
+            "after": 2
+          },
+          {
+            "test_index": 125,
+            "label": 2,
+            "before": 2,
+            "after": 1
+          },
+          {
+            "test_index": 161,
+            "label": 2,
+            "before": 1,
+            "after": 2
+          }
+        ],
+        "common_with_300": {
+          "epochs": 31,
+          "correct": [
+            169,
+            170
+          ]
+        },
+        "diagnostics": {
+          "gates": [
+            0.2481842041015625,
+            0.25172004103660583,
+            0.24819430708885193,
+            0.2483600229024887,
+            0.247574582695961
+          ],
+          "new_pairs": [
+            [
+              2,
+              14
+            ],
+            [
+              5,
+              20
+            ],
+            [
+              11,
+              22
+            ],
+            [
+              13,
+              15
+            ],
+            [
+              21,
+              23
+            ]
+          ],
+          "extra_mass_fraction": 0.006243766285479069,
+          "relative_relation_readout_change": 0.05512670595720235,
+          "without_new_edges": {
+            "measured": {
+              "accuracy": 0.9444444444444444,
+              "loss": 0.15020368993282318,
+              "correct": 170,
+              "n": 180
+            },
+            "cases": [],
+            "relative_logit_change": 0.00486953929066658
+          },
+          "without_group_prior": {
+            "measured": {
+              "accuracy": 0.9444444444444444,
+              "loss": 0.1490764021873474,
+              "correct": 170,
+              "n": 180
+            },
+            "cases": [],
+            "relative_logit_change": 0.008571072481572628
+          },
+          "without_graph_readout": {
+            "measured": {
+              "accuracy": 0.9722222222222222,
+              "loss": 0.12908582389354706,
+              "correct": 175,
+              "n": 180
+            },
+            "cases": [
+              {
+                "test_index": 41,
+                "label": 2,
+                "before": 1,
+                "after": 2
+              },
+              {
+                "test_index": 66,
+                "label": 1,
+                "before": 0,
+                "after": 1
+              },
+              {
+                "test_index": 84,
+                "label": 1,
+                "before": 2,
+                "after": 1
+              },
+              {
+                "test_index": 125,
+                "label": 2,
+                "before": 1,
+                "after": 2
+              },
+              {
+                "test_index": 164,
+                "label": 1,
+                "before": 2,
+                "after": 1
+              },
+              {
+                "test_index": 170,
+                "label": 1,
+                "before": 2,
+                "after": 1
+              },
+              {
+                "test_index": 176,
+                "label": 2,
+                "before": 2,
+                "after": 1
+              }
+            ],
+            "relative_logit_change": 0.16947004199028015
+          }
+        }
+      }
+    },
+    "precheck": {
+      "gate_grad_norm": 0.00042847817530855536,
+      "readout_shift": 0.06584303081035614
+    },
+    "full_vs_prior": {
+      "cases": [],
+      "common": {
+        "epochs": 31,
+        "correct": [
+          170,
+          170
+        ]
+      }
+    }
+  },
+  "RacketSports/linoss_im": {
+    "previous": {
+      "accuracy": 0.9013157894736842,
+      "loss": 0.38165491819381714,
+      "correct": 137,
+      "n": 152
+    },
+    "arms": {
+      "prior_only": {
+        "best": {
+          "accuracy": 0.9078947368421053,
+          "loss": 0.39011460542678833,
+          "correct": 138,
+          "n": 152
+        },
+        "epoch": 31,
+        "epochs": 41,
+        "compared_to_300": [
+          {
+            "test_index": 1,
+            "label": 1,
+            "before": 0,
+            "after": 1
+          },
+          {
+            "test_index": 8,
+            "label": 1,
+            "before": 1,
+            "after": 0
+          },
+          {
+            "test_index": 21,
+            "label": 1,
+            "before": 0,
+            "after": 1
+          }
+        ],
+        "common_with_300": {
+          "epochs": 34,
+          "correct": [
+            137,
+            138
+          ]
+        },
+        "diagnostics": {
+          "gates": [],
+          "new_pairs": [],
+          "extra_mass_fraction": 0.0,
+          "without_group_prior": {
+            "measured": {
+              "accuracy": 0.9078947368421053,
+              "loss": 0.3889513611793518,
+              "correct": 138,
+              "n": 152
+            },
+            "cases": [],
+            "relative_logit_change": 0.021522141993045807
+          },
+          "without_graph_readout": {
+            "measured": {
+              "accuracy": 0.4473684210526316,
+              "loss": 1.2271898984909058,
+              "correct": 68,
+              "n": 152
+            },
+            "cases": [
+              {
+                "test_index": 2,
+                "label": 1,
+                "before": 1,
+                "after": 0
+              },
+              {
+                "test_index": 7,
+                "label": 1,
+                "before": 0,
+                "after": 1
+              },
+              {
+                "test_index": 9,
+                "label": 1,
+                "before": 1,
+                "after": 0
+              },
+              {
+                "test_index": 11,
+                "label": 1,
+                "before": 1,
+                "after": 0
+              },
+              {
+                "test_index": 12,
+                "label": 1,
+                "before": 1,
+                "after": 0
+              },
+              {
+                "test_index": 13,
+                "label": 1,
+                "before": 0,
+                "after": 1
+              },
+              {
+                "test_index": 15,
+                "label": 1,
+                "before": 1,
+                "after": 0
+              },
+              {
+                "test_index": 17,
+                "label": 1,
+                "before": 1,
+                "after": 0
+              },
+              {
+                "test_index": 19,
+                "label": 1,
+                "before": 1,
+                "after": 0
+              },
+              {
+                "test_index": 20,
+                "label": 1,
+                "before": 0,
+                "after": 1
+              },
+              {
+                "test_index": 21,
+                "label": 1,
+                "before": 1,
+                "after": 0
+              },
+              {
+                "test_index": 22,
+                "label": 1,
+                "before": 1,
+                "after": 0
+              },
+              {
+                "test_index": 23,
+                "label": 1,
+                "before": 1,
+                "after": 0
+              },
+              {
+                "test_index": 24,
+                "label": 1,
+                "before": 1,
+                "after": 0
+              },
+              {
+                "test_index": 25,
+                "label": 1,
+                "before": 1,
+                "after": 0
+              },
+              {
+                "test_index": 34,
+                "label": 1,
+                "before": 0,
+                "after": 1
+              },
+              {
+                "test_index": 41,
+                "label": 0,
+                "before": 0,
+                "after": 1
+              },
+              {
+                "test_index": 43,
+                "label": 0,
+                "before": 1,
+                "after": 0
+              },
+              {
+                "test_index": 46,
+                "label": 0,
+                "before": 0,
+                "after": 1
+              },
+              {
+                "test_index": 48,
+                "label": 0,
+                "before": 0,
+                "after": 1
+              },
+              {
+                "test_index": 50,
+                "label": 0,
+                "before": 0,
+                "after": 1
+              },
+              {
+                "test_index": 51,
+                "label": 0,
+                "before": 0,
+                "after": 1
+              },
+              {
+                "test_index": 52,
+                "label": 0,
+                "before": 0,
+                "after": 1
+              },
+              {
+                "test_index": 54,
+                "label": 0,
+                "before": 0,
+                "after": 1
+              },
+              {
+                "test_index": 55,
+                "label": 0,
+                "before": 0,
+                "after": 1
+              },
+              {
+                "test_index": 57,
+                "label": 0,
+                "before": 1,
+                "after": 0
+              },
+              {
+                "test_index": 58,
+                "label": 0,
+                "before": 0,
+                "after": 1
+              },
+              {
+                "test_index": 59,
+                "label": 0,
+                "before": 0,
+                "after": 1
+              },
+              {
+                "test_index": 60,
+                "label": 0,
+                "before": 0,
+                "after": 1
+              },
+              {
+                "test_index": 61,
+                "label": 0,
+                "before": 0,
+                "after": 1
+              },
+              {
+                "test_index": 62,
+                "label": 0,
+                "before": 0,
+                "after": 1
+              },
+              {
+                "test_index": 63,
+                "label": 0,
+                "before": 0,
+                "after": 1
+              },
+              {
+                "test_index": 64,
+                "label": 0,
+                "before": 0,
+                "after": 1
+              },
+              {
+                "test_index": 65,
+                "label": 0,
+                "before": 0,
+                "after": 1
+              },
+              {
+                "test_index": 66,
+                "label": 0,
+                "before": 0,
+                "after": 1
+              },
+              {
+                "test_index": 67,
+                "label": 0,
+                "before": 0,
+                "after": 1
+              },
+              {
+                "test_index": 68,
+                "label": 0,
+                "before": 0,
+                "after": 1
+              },
+              {
+                "test_index": 69,
+                "label": 0,
+                "before": 0,
+                "after": 1
+              },
+              {
+                "test_index": 70,
+                "label": 0,
+                "before": 0,
+                "after": 1
+              },
+              {
+                "test_index": 71,
+                "label": 0,
+                "before": 0,
+                "after": 1
+              },
+              {
+                "test_index": 72,
+                "label": 0,
+                "before": 0,
+                "after": 1
+              },
+              {
+                "test_index": 73,
+                "label": 0,
+                "before": 0,
+                "after": 1
+              },
+              {
+                "test_index": 74,
+                "label": 0,
+                "before": 0,
+                "after": 1
+              },
+              {
+                "test_index": 75,
+                "label": 0,
+                "before": 0,
+                "after": 1
+              },
+              {
+                "test_index": 76,
+                "label": 0,
+                "before": 0,
+                "after": 1
+              },
+              {
+                "test_index": 77,
+                "label": 0,
+                "before": 0,
+                "after": 1
+              },
+              {
+                "test_index": 79,
+                "label": 0,
+                "before": 0,
+                "after": 1
+              },
+              {
+                "test_index": 80,
+                "label": 0,
+                "before": 1,
+                "after": 0
+              },
+              {
+                "test_index": 81,
+                "label": 0,
+                "before": 0,
+                "after": 1
+              },
+              {
+                "test_index": 82,
+                "label": 0,
+                "before": 0,
+                "after": 1
+              },
+              {
+                "test_index": 83,
+                "label": 3,
+                "before": 3,
+                "after": 1
+              },
+              {
+                "test_index": 88,
+                "label": 3,
+                "before": 3,
+                "after": 1
+              },
+              {
+                "test_index": 90,
+                "label": 3,
+                "before": 3,
+                "after": 1
+              },
+              {
+                "test_index": 104,
+                "label": 3,
+                "before": 3,
+                "after": 1
+              },
+              {
+                "test_index": 116,
+                "label": 3,
+                "before": 3,
+                "after": 1
+              },
+              {
+                "test_index": 118,
+                "label": 2,
+                "before": 2,
+                "after": 3
+              },
+              {
+                "test_index": 120,
+                "label": 2,
+                "before": 2,
+                "after": 3
+              },
+              {
+                "test_index": 121,
+                "label": 2,
+                "before": 2,
+                "after": 3
+              },
+              {
+                "test_index": 122,
+                "label": 2,
+                "before": 2,
+                "after": 1
+              },
+              {
+                "test_index": 123,
+                "label": 2,
+                "before": 2,
+                "after": 3
+              },
+              {
+                "test_index": 124,
+                "label": 2,
+                "before": 2,
+                "after": 3
+              },
+              {
+                "test_index": 125,
+                "label": 2,
+                "before": 2,
+                "after": 3
+              },
+              {
+                "test_index": 126,
+                "label": 2,
+                "before": 2,
+                "after": 0
+              },
+              {
+                "test_index": 128,
+                "label": 2,
+                "before": 2,
+                "after": 1
+              },
+              {
+                "test_index": 129,
+                "label": 2,
+                "before": 2,
+                "after": 0
+              },
+              {
+                "test_index": 130,
+                "label": 2,
+                "before": 2,
+                "after": 1
+              },
+              {
+                "test_index": 131,
+                "label": 2,
+                "before": 2,
+                "after": 3
+              },
+              {
+                "test_index": 132,
+                "label": 2,
+                "before": 2,
+                "after": 3
+              },
+              {
+                "test_index": 133,
+                "label": 2,
+                "before": 2,
+                "after": 3
+              },
+              {
+                "test_index": 134,
+                "label": 2,
+                "before": 2,
+                "after": 0
+              },
+              {
+                "test_index": 135,
+                "label": 2,
+                "before": 2,
+                "after": 3
+              },
+              {
+                "test_index": 136,
+                "label": 2,
+                "before": 2,
+                "after": 3
+              },
+              {
+                "test_index": 137,
+                "label": 2,
+                "before": 2,
+                "after": 1
+              },
+              {
+                "test_index": 138,
+                "label": 2,
+                "before": 2,
+                "after": 3
+              },
+              {
+                "test_index": 139,
+                "label": 2,
+                "before": 2,
+                "after": 3
+              },
+              {
+                "test_index": 140,
+                "label": 2,
+                "before": 2,
+                "after": 1
+              },
+              {
+                "test_index": 141,
+                "label": 2,
+                "before": 2,
+                "after": 3
+              },
+              {
+                "test_index": 143,
+                "label": 2,
+                "before": 2,
+                "after": 1
+              },
+              {
+                "test_index": 144,
+                "label": 2,
+                "before": 2,
+                "after": 3
+              },
+              {
+                "test_index": 146,
+                "label": 2,
+                "before": 2,
+                "after": 3
+              },
+              {
+                "test_index": 147,
+                "label": 2,
+                "before": 2,
+                "after": 3
+              },
+              {
+                "test_index": 148,
+                "label": 2,
+                "before": 2,
+                "after": 3
+              },
+              {
+                "test_index": 149,
+                "label": 2,
+                "before": 2,
+                "after": 3
+              },
+              {
+                "test_index": 150,
+                "label": 2,
+                "before": 2,
+                "after": 3
+              }
+            ],
+            "relative_logit_change": 0.8041127324104309
+          }
+        }
+      }
+    },
+    "full_alias": "prior_only"
+  },
+  "RacketSports/mamba2": {
+    "previous": {
+      "accuracy": 0.9013157894736842,
+      "loss": 0.3823384642601013,
+      "correct": 137,
+      "n": 152
+    },
+    "arms": {
+      "prior_only": {
+        "best": {
+          "accuracy": 0.9013157894736842,
+          "loss": 0.37931913137435913,
+          "correct": 137,
+          "n": 152
+        },
+        "epoch": 31,
+        "epochs": 41,
+        "compared_to_300": [],
+        "common_with_300": {
+          "epochs": 41,
+          "correct": [
+            137,
+            137
+          ]
+        },
+        "diagnostics": {
+          "gates": [],
+          "new_pairs": [],
+          "extra_mass_fraction": 0.0,
+          "without_group_prior": {
+            "measured": {
+              "accuracy": 0.9013157894736842,
+              "loss": 0.3843482732772827,
+              "correct": 137,
+              "n": 152
+            },
+            "cases": [],
+            "relative_logit_change": 0.011209798976778984
+          },
+          "without_graph_readout": {
+            "measured": {
+              "accuracy": 0.8881578947368421,
+              "loss": 0.35526448488235474,
+              "correct": 135,
+              "n": 152
+            },
+            "cases": [
+              {
+                "test_index": 10,
+                "label": 1,
+                "before": 1,
+                "after": 0
+              },
+              {
+                "test_index": 14,
+                "label": 1,
+                "before": 0,
+                "after": 1
+              },
+              {
+                "test_index": 33,
+                "label": 1,
+                "before": 1,
+                "after": 0
+              },
+              {
+                "test_index": 43,
+                "label": 0,
+                "before": 1,
+                "after": 0
+              },
+              {
+                "test_index": 75,
+                "label": 0,
+                "before": 0,
+                "after": 1
+              },
+              {
+                "test_index": 134,
+                "label": 2,
+                "before": 2,
+                "after": 0
+              }
+            ],
+            "relative_logit_change": 0.3334994316101074
+          }
+        }
+      }
+    },
+    "full_alias": "prior_only"
+  }
+}
