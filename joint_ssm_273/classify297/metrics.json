@@ -1,0 +1,568 @@
+{
+  "classification": {
+    "RacketSports/linoss_im": {
+      "rows": {
+        "original": {
+          "accuracy": 0.8947368421052632,
+          "loss": 0.4101305902004242,
+          "correct": 136,
+          "n": 152
+        },
+        "compatible291": {
+          "accuracy": 0.8947368421052632,
+          "loss": 0.4101305902004242,
+          "correct": 136,
+          "n": 152
+        },
+        "selected": {
+          "accuracy": 0.8552631578947368,
+          "loss": 0.4875747263431549,
+          "correct": 130,
+          "n": 152
+        },
+        "random": {
+          "accuracy": 0.8552631578947368,
+          "loss": 0.39275121688842773,
+          "correct": 130,
+          "n": 152
+        }
+      },
+      "pairs": {
+        "original": {
+          "common_epochs": 38,
+          "common_correct": [
+            130,
+            136
+          ],
+          "changed": 12,
+          "fixed": 3,
+          "harmed": 9
+        },
+        "random": {
+          "common_epochs": 25,
+          "common_correct": [
+            129,
+            130
+          ],
+          "changed": 17,
+          "fixed": 8,
+          "harmed": 8
+        },
+        "compatible291": {
+          "common_epochs": 38,
+          "common_correct": [
+            130,
+            136
+          ],
+          "changed": 12,
+          "fixed": 3,
+          "harmed": 9
+        }
+      },
+      "historical": {
+        "accuracy": 0.8947368421052632,
+        "loss": 0.4101305902004242,
+        "correct": 136,
+        "n": 152
+      },
+      "pure": {
+        "accuracy": 0.8618421052631579,
+        "loss": 0.43447980284690857,
+        "correct": 131,
+        "n": 152
+      },
+      "references": {
+        "original": "original",
+        "compatible291": "original",
+        "selected": "selected",
+        "random": "random"
+      },
+      "original_vs_complete_common": {
+        "epochs": 38,
+        "correct": [
+          136,
+          136
+        ]
+      }
+    },
+    "RacketSports/mamba2": {
+      "rows": {
+        "original": {
+          "accuracy": 0.9342105263157895,
+          "loss": 0.31952422857284546,
+          "correct": 142,
+          "n": 152
+        },
+        "compatible291": {
+          "accuracy": 0.9342105263157895,
+          "loss": 0.31952422857284546,
+          "correct": 142,
+          "n": 152
+        },
+        "selected": {
+          "accuracy": 0.9013157894736842,
+          "loss": 0.38196417689323425,
+          "correct": 137,
+          "n": 152
+        },
+        "random": {
+          "accuracy": 0.9144736842105263,
+          "loss": 0.3232297897338867,
+          "correct": 139,
+          "n": 152
+        }
+      },
+      "pairs": {
+        "original": {
+          "common_epochs": 59,
+          "common_correct": [
+            137,
+            141
+          ],
+          "changed": 9,
+          "fixed": 2,
+          "harmed": 7
+        },
+        "random": {
+          "common_epochs": 35,
+          "common_correct": [
+            135,
+            139
+          ],
+          "changed": 6,
+          "fixed": 2,
+          "harmed": 4
+        },
+        "compatible291": {
+          "common_epochs": 59,
+          "common_correct": [
+            137,
+            141
+          ],
+          "changed": 9,
+          "fixed": 2,
+          "harmed": 7
+        }
+      },
+      "historical": {
+        "accuracy": 0.9342105263157895,
+        "loss": 0.3194606304168701,
+        "correct": 142,
+        "n": 152
+      },
+      "pure": {
+        "accuracy": 0.9078947368421053,
+        "loss": 0.33000847697257996,
+        "correct": 138,
+        "n": 152
+      },
+      "references": {
+        "original": "original",
+        "compatible291": "original",
+        "selected": "selected",
+        "random": "random"
+      },
+      "original_vs_complete_common": {
+        "epochs": 76,
+        "correct": [
+          142,
+          142
+        ]
+      }
+    },
+    "NATOPS/linoss_im": {
+      "rows": {
+        "original": {
+          "accuracy": 0.8722222222222222,
+          "loss": 0.3487609624862671,
+          "correct": 157,
+          "n": 180
+        },
+        "compatible291": {
+          "accuracy": 0.8888888888888888,
+          "loss": 0.31675928831100464,
+          "correct": 160,
+          "n": 180
+        },
+        "selected": {
+          "accuracy": 0.85,
+          "loss": 0.41586270928382874,
+          "correct": 153,
+          "n": 180
+        },
+        "random": {
+          "accuracy": 0.9,
+          "loss": 0.2875271141529083,
+          "correct": 162,
+          "n": 180
+        }
+      },
+      "pairs": {
+        "original": {
+          "common_epochs": 22,
+          "common_correct": [
+            153,
+            157
+          ],
+          "changed": 14,
+          "fixed": 5,
+          "harmed": 9
+        },
+        "random": {
+          "common_epochs": 22,
+          "common_correct": [
+            153,
+            157
+          ],
+          "changed": 17,
+          "fixed": 4,
+          "harmed": 13
+        },
+        "compatible291": {
+          "common_epochs": 22,
+          "common_correct": [
+            153,
+            157
+          ],
+          "changed": 32,
+          "fixed": 12,
+          "harmed": 19
+        }
+      },
+      "historical": {
+        "accuracy": 0.8722222222222222,
+        "loss": 0.3487609624862671,
+        "correct": 157,
+        "n": 180
+      },
+      "pure": {
+        "accuracy": 0.8833333333333333,
+        "loss": 0.5242933630943298,
+        "correct": 159,
+        "n": 180
+      },
+      "references": {
+        "original": "original",
+        "compatible291": "compatible291",
+        "selected": "selected",
+        "random": "random"
+      },
+      "original_vs_complete_common": {
+        "epochs": 27,
+        "correct": [
+          157,
+          158
+        ]
+      }
+    },
+    "NATOPS/mamba2": {
+      "rows": {
+        "original": {
+          "accuracy": 0.9333333333333333,
+          "loss": 0.20751875638961792,
+          "correct": 168,
+          "n": 180
+        },
+        "compatible291": {
+          "accuracy": 0.9555555555555556,
+          "loss": 0.16969142854213715,
+          "correct": 172,
+          "n": 180
+        },
+        "selected": {
+          "accuracy": 0.9444444444444444,
+          "loss": 0.18386434018611908,
+          "correct": 170,
+          "n": 180
+        },
+        "random": {
+          "accuracy": 0.9388888888888889,
+          "loss": 0.18861700594425201,
+          "correct": 169,
+          "n": 180
+        }
+      },
+      "pairs": {
+        "original": {
+          "common_epochs": 27,
+          "common_correct": [
+            169,
+            168
+          ],
+          "changed": 6,
+          "fixed": 4,
+          "harmed": 2
+        },
+        "random": {
+          "common_epochs": 24,
+          "common_correct": [
+            169,
+            169
+          ],
+          "changed": 3,
+          "fixed": 2,
+          "harmed": 1
+        },
+        "compatible291": {
+          "common_epochs": 33,
+          "common_correct": [
+            170,
+            172
+          ],
+          "changed": 4,
+          "fixed": 1,
+          "harmed": 3
+        }
+      },
+      "historical": {
+        "accuracy": 0.9333333333333333,
+        "loss": 0.2075188308954239,
+        "correct": 168,
+        "n": 180
+      },
+      "pure": {
+        "accuracy": 0.9722222222222222,
+        "loss": 0.10477158427238464,
+        "correct": 175,
+        "n": 180
+      },
+      "references": {
+        "original": "original",
+        "compatible291": "compatible291",
+        "selected": "selected",
+        "random": "random"
+      },
+      "original_vs_complete_common": {
+        "epochs": 27,
+        "correct": [
+          168,
+          172
+        ]
+      }
+    }
+  },
+  "graphs": {
+    "RacketSports": {
+      "eligible_combinations": 24,
+      "groups": [
+        {
+          "center": 3,
+          "edges": 6,
+          "members": 6,
+          "common_edges": 3,
+          "common_members": 6,
+          "selection": [
+            0.011395233430458451,
+            -0.0017593275397957964
+          ],
+          "audit": [
+            0.006767644633474346,
+            -0.0001839433599362117
+          ]
+        },
+        {
+          "center": 4,
+          "edges": 15,
+          "members": 6,
+          "common_edges": 15,
+          "common_members": 6,
+          "selection": [
+            0.0030784506065123507,
+            0.0030784506065123507
+          ],
+          "audit": [
+            0.0006670878389880563,
+            0.0006670878389880563
+          ]
+        }
+      ]
+    },
+    "NATOPS": {
+      "eligible_combinations": 4943,
+      "groups": [
+        {
+          "center": 10,
+          "edges": 190,
+          "members": 24,
+          "common_edges": 178,
+          "common_members": 24,
+          "selection": [
+            0.0010188559162175315,
+            0.0009028440187445197
+          ],
+          "audit": [
+            0.0009999296323049967,
+            0.0009822312319144322
+          ]
+        },
+        {
+          "center": 17,
+          "edges": 105,
+          "members": 15,
+          "common_edges": 55,
+          "common_members": 11,
+          "selection": [
+            0.002503491360860366,
+            0.0009037231635301568
+          ],
+          "audit": [
+            0.0021989689150034852,
+            0.0006955857886995487
+          ]
+        },
+        {
+          "center": 13,
+          "edges": 21,
+          "members": 19,
+          "common_edges": 21,
+          "common_members": 19,
+          "selection": [
+            0.0034896368627411745,
+            0.0034896368627411745
+          ],
+          "audit": [
+            0.0030407120355447903,
+            0.0030407120355447903
+          ]
+        }
+      ]
+    }
+  },
+  "checks": {
+    "RacketSports/linoss_im": {
+      "dense_error": 7.152557373046875e-07,
+      "original": {
+        "edge_hash": "d37fa41d2074065435e3baeb8f067099b8f9587d296ba9290ff467dc1d25ea53",
+        "route_count": 8,
+        "parameters": 101128,
+        "gradient_check": true
+      },
+      "compatible291": {
+        "edge_hash": "d37fa41d2074065435e3baeb8f067099b8f9587d296ba9290ff467dc1d25ea53",
+        "route_count": 8,
+        "parameters": 101128,
+        "gradient_check": true
+      },
+      "selected": {
+        "edge_hash": "c4d19a0dd3277e804849cbb3ad3c9ad5624a6ae0b914e43bc4b36fb1c047f120",
+        "route_count": 12,
+        "parameters": 109320,
+        "gradient_check": true
+      },
+      "random": {
+        "edge_hash": "68ba8eafba4de73b9ffe365e94f77c1a62b18467591aede3a4a20a71b97f74b2",
+        "route_count": 12,
+        "parameters": 109320,
+        "gradient_check": true
+      },
+      "state_difference": 0.7998295426368713
+    },
+    "RacketSports/mamba2": {
+      "dense_error": 9.5367431640625e-07,
+      "original": {
+        "edge_hash": "d37fa41d2074065435e3baeb8f067099b8f9587d296ba9290ff467dc1d25ea53",
+        "route_count": 8,
+        "parameters": 202400,
+        "gradient_check": true
+      },
+      "compatible291": {
+        "edge_hash": "d37fa41d2074065435e3baeb8f067099b8f9587d296ba9290ff467dc1d25ea53",
+        "route_count": 8,
+        "parameters": 202400,
+        "gradient_check": true
+      },
+      "selected": {
+        "edge_hash": "c4d19a0dd3277e804849cbb3ad3c9ad5624a6ae0b914e43bc4b36fb1c047f120",
+        "route_count": 12,
+        "parameters": 210592,
+        "gradient_check": true
+      },
+      "random": {
+        "edge_hash": "68ba8eafba4de73b9ffe365e94f77c1a62b18467591aede3a4a20a71b97f74b2",
+        "route_count": 12,
+        "parameters": 210592,
+        "gradient_check": true
+      },
+      "state_difference": 0.7910802364349365
+    },
+    "NATOPS/linoss_im": {
+      "dense_error": 7.152557373046875e-07,
+      "original": {
+        "edge_hash": "110e19322b5b995c32b98c3342c33716f8aa2560cf00d1f0bf2241f7dc57a1c0",
+        "route_count": 54,
+        "parameters": 239368,
+        "gradient_check": true
+      },
+      "compatible291": {
+        "edge_hash": "b67c3e738e7d1945fef2aac716906591d8b443fe8e898d13f55ad2c7a9a2fb13",
+        "route_count": 52,
+        "parameters": 239368,
+        "gradient_check": true
+      },
+      "selected": {
+        "edge_hash": "21a0f31c458732d365b753a3a01f1b3b9d266c759c558225f013f4ba3d97984e",
+        "route_count": 94,
+        "parameters": 304904,
+        "gradient_check": true
+      },
+      "random": {
+        "edge_hash": "f3ed08ca2d88c6f984291e5602208db15046eab7de012c4724a840ef06f24735",
+        "route_count": 94,
+        "parameters": 304904,
+        "gradient_check": true
+      },
+      "state_difference": 0.7440266013145447
+    },
+    "NATOPS/mamba2": {
+      "dense_error": 7.748603820800781e-07,
+      "original": {
+        "edge_hash": "110e19322b5b995c32b98c3342c33716f8aa2560cf00d1f0bf2241f7dc57a1c0",
+        "route_count": 54,
+        "parameters": 340640,
+        "gradient_check": true
+      },
+      "compatible291": {
+        "edge_hash": "b67c3e738e7d1945fef2aac716906591d8b443fe8e898d13f55ad2c7a9a2fb13",
+        "route_count": 52,
+        "parameters": 340640,
+        "gradient_check": true
+      },
+      "selected": {
+        "edge_hash": "21a0f31c458732d365b753a3a01f1b3b9d266c759c558225f013f4ba3d97984e",
+        "route_count": 94,
+        "parameters": 406176,
+        "gradient_check": true
+      },
+      "random": {
+        "edge_hash": "f3ed08ca2d88c6f984291e5602208db15046eab7de012c4724a840ef06f24735",
+        "route_count": 94,
+        "parameters": 406176,
+        "gradient_check": true
+      },
+      "state_difference": 0.7506735920906067
+    }
+  },
+  "plan": {
+    "classify291/README.md": "d19dafe49b16ac782617c51c61b30efb104eea45d5fff12e4e5009c96028e829",
+    "classify291/run.py": "80fe4cf25c72290b5e6bb70c247301e2581df2ef69864860144933f8087aee5a",
+    "classify291/bridge.py": "6d33f0310dfc2ce016e854cc14f1852ee62d6e4c4b85822e466813d1a98f5231",
+    "run.py": "ad1ae9e502d7027e9a16ec0bdf6e22c0662af2c4bb79ab8fc70688a5a6f9cd48",
+    "model.py": "f7c88b07abebf59dfa26a2dad0b4be5963f6fc36c07212b19b35c7494648348b",
+    "relational_scan_266.py": "68fb8e1e46ba5dfc28b93e551206d419763addf55e67a718275ceeb298f85d2a",
+    "selection.py": "f415433e6eb1bedeae462a52d7a522af5f1bf42f54313e6c82e4e53da2fd6715",
+    "helpers.py": "55915de059594662dde721e1dd05bacb60de27ac7bd9949eba1bdc2835017f76",
+    "preprocess.py": "155dbbec58192d76b74bb5de116cc669fc51cbd3a71a379b8d9dc31c1944b85d",
+    "impute288/bridge.py": "41ccef8037a5b9e4afd66eefd695978498eabefa223af007d00b46f51eff923c",
+    "impute288/affine.py": "0ec4e436175f6bc54babf0dd7a6c245e7721448c13ba61a0805393efb1a6204a",
+    "classify297/README.md": "030565637160bb4d9f6b450b02fe13aac817441c40b41b484c1790d0994bef70",
+    "classify297/bridge.py": "143a66582fbabfdddf32d352c445be24caac96750e45a33334560a2e472ef2fb",
+    "classify297/graphs.py": "59b79a6986928f4ad879dc39a809d135d53389feb6ca271fb52a90b9308c164d",
+    "classify297/run.py": "db124d6374014ed6f57874b02706c3f7528422762982e2876d80d681bd6e0b11",
+    "classify296/compare.py": "9ee0d599afe4d37fc60d293128fc2704c2ed6220307ac89a06ba7b1a18a6ef01",
+    "classify295/run.py": "307c334826a9411a43d7a13be099350ccfcfc9010e1b777f5142d88c29cb1bee",
+    "classify295/graph.py": "e2a5ca439abe7e2b20dd9826da21c99520072ebd759c7993bbd33235d875c6f2",
+    "classify295/model.py": "3bd8a3b04f90509070fe53f8f9ee63060251476c81162db45356cd86c41a6a15",
+    "RacketSports": "8f2a6216b901b54ab98fa30f307dc0c1ea9921135f4febf6f59426d3c79791bb",
+    "NATOPS": "70e5a633496a18239250556404fdfba3550ba4d39c3f2fb89f98c1169757fb1c"
+  }
+}
