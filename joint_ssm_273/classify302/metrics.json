@@ -1,0 +1,180 @@
+{
+  "NATOPS/linoss_im": {
+    "old": {
+      "accuracy": 0.9166666666666666,
+      "loss": 0.2643785774707794,
+      "correct": 165,
+      "n": 180
+    },
+    "removed": 54,
+    "global_erased": 1,
+    "initial_mass_removed": 0.12997716665267944,
+    "baseline_with_filter": {
+      "accuracy": 0.9,
+      "loss": 0.2920812666416168,
+      "correct": 162,
+      "n": 180
+    },
+    "baseline_replay_logit_delta": 0.20662464201450348,
+    "best": {
+      "accuracy": 0.9166666666666666,
+      "loss": 0.29291224479675293,
+      "correct": 165,
+      "n": 180
+    },
+    "alias": false,
+    "common": {
+      "epochs": 43,
+      "correct": [
+        165,
+        165
+      ]
+    },
+    "restore": {
+      "accuracy": 0.8777777777777778,
+      "loss": 0.3315165936946869,
+      "correct": 158,
+      "n": 180
+    },
+    "restore_logit_delta": 0.1547885537147522,
+    "best_epoch": 33,
+    "changes_counts": {
+      "changed": 8,
+      "fixed": 4,
+      "harmed": 4,
+      "wrong_to_wrong": 0
+    },
+    "restore_changes_counts": {
+      "changed": 9,
+      "fixed": 1,
+      "harmed": 8,
+      "wrong_to_wrong": 0
+    },
+    "baseline_replay_changes_counts": {
+      "changed": 7,
+      "fixed": 2,
+      "harmed": 5,
+      "wrong_to_wrong": 0
+    }
+  },
+  "NATOPS/mamba2": {
+    "old": {
+      "accuracy": 0.9444444444444444,
+      "loss": 0.14975610375404358,
+      "correct": 170,
+      "n": 180
+    },
+    "removed": 54,
+    "global_erased": 1,
+    "initial_mass_removed": 0.12997716665267944,
+    "baseline_with_filter": {
+      "accuracy": 0.9388888888888889,
+      "loss": 0.14875192940235138,
+      "correct": 169,
+      "n": 180
+    },
+    "baseline_replay_logit_delta": 0.0372769795358181,
+    "best": {
+      "accuracy": 0.9444444444444444,
+      "loss": 0.14998631179332733,
+      "correct": 170,
+      "n": 180
+    },
+    "alias": false,
+    "common": {
+      "epochs": 31,
+      "correct": [
+        170,
+        170
+      ]
+    },
+    "restore": {
+      "accuracy": 0.9388888888888889,
+      "loss": 0.1443549543619156,
+      "correct": 169,
+      "n": 180
+    },
+    "restore_logit_delta": 0.0527997650206089,
+    "best_epoch": 21,
+    "changes_counts": {
+      "changed": 2,
+      "fixed": 1,
+      "harmed": 1,
+      "wrong_to_wrong": 0
+    },
+    "restore_changes_counts": {
+      "changed": 5,
+      "fixed": 2,
+      "harmed": 3,
+      "wrong_to_wrong": 0
+    },
+    "baseline_replay_changes_counts": {
+      "changed": 3,
+      "fixed": 1,
+      "harmed": 2,
+      "wrong_to_wrong": 0
+    }
+  },
+  "RacketSports/linoss_im": {
+    "old": {
+      "accuracy": 0.9078947368421053,
+      "loss": 0.39011460542678833,
+      "correct": 138,
+      "n": 152
+    },
+    "removed": 0,
+    "global_erased": 0,
+    "initial_mass_removed": 0.0,
+    "baseline_with_filter": {
+      "accuracy": 0.9078947368421053,
+      "loss": 0.39011460542678833,
+      "correct": 138,
+      "n": 152
+    },
+    "baseline_replay_logit_delta": 0.0,
+    "best": {
+      "accuracy": 0.9078947368421053,
+      "loss": 0.39011460542678833,
+      "correct": 138,
+      "n": 152
+    },
+    "alias": true,
+    "baseline_replay_changes_counts": {
+      "changed": 0,
+      "fixed": 0,
+      "harmed": 0,
+      "wrong_to_wrong": 0
+    }
+  },
+  "RacketSports/mamba2": {
+    "old": {
+      "accuracy": 0.9013157894736842,
+      "loss": 0.37931913137435913,
+      "correct": 137,
+      "n": 152
+    },
+    "removed": 0,
+    "global_erased": 0,
+    "initial_mass_removed": 0.0,
+    "baseline_with_filter": {
+      "accuracy": 0.9013157894736842,
+      "loss": 0.37931907176971436,
+      "correct": 137,
+      "n": 152
+    },
+    "baseline_replay_logit_delta": 0.0,
+    "best": {
+      "accuracy": 0.9013157894736842,
+      "loss": 0.37931907176971436,
+      "correct": 137,
+      "n": 152
+    },
+    "alias": true,
+    "baseline_replay_changes_counts": {
+      "changed": 0,
+      "fixed": 0,
+      "harmed": 0,
+      "wrong_to_wrong": 0
+    }
+  }
+}
