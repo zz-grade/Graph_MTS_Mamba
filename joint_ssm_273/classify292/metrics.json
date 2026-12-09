@@ -1,0 +1,318 @@
+{
+  "RacketSports/linoss_im": {
+    "arms": [
+      "real291",
+      "duplicate",
+      "split"
+    ],
+    "rows": [
+      {
+        "arm": "real",
+        "best": {
+          "accuracy": 0.8947368421052632,
+          "loss": 0.4101305902004242,
+          "correct": 136,
+          "n": 152
+        },
+        "best_epoch": 28,
+        "epochs": 38,
+        "sha": "88ef39f1dce8f8249dbf8b80ab072536b148cdd2d3526d8d8b3cc92e7a03ae47",
+        "diagnostics": {
+          "off": {
+            "correct": 131,
+            "changed": 5,
+            "fixed": 5,
+            "harmed": 0
+          },
+          "sham": {
+            "correct": 131,
+            "changed": 5,
+            "fixed": 5,
+            "harmed": 0
+          }
+        }
+      },
+      {
+        "best": {
+          "accuracy": 0.8947368421052632,
+          "loss": 0.41037338972091675,
+          "correct": 136,
+          "n": 152
+        },
+        "epochs": 38,
+        "epoch": 28,
+        "sha": "a5726b6ea2c60149b381d549b636d57d99c5cd5af3a20ce1bef713c24204e701",
+        "diagnostics": {}
+      },
+      {
+        "best": {
+          "accuracy": 0.8947368421052632,
+          "loss": 0.40930837392807007,
+          "correct": 136,
+          "n": 152
+        },
+        "epochs": 38,
+        "epoch": 28,
+        "sha": "8800150530bac6826e91b4dde955e8ee9bd17b75931e952d38ebe2f89d1be8f6",
+        "diagnostics": {
+          "no_split_correct": 136,
+          "changed": 0,
+          "fixed": 0,
+          "harmed": 0,
+          "relative_logit_change": 0.0029834765009582043,
+          "role_probability_min": 0.4695209562778473,
+          "role_probability_max": 0.5341585278511047,
+          "role_probability_mean_move": 0.005504190921783447
+        }
+      }
+    ],
+    "common_epochs": 38,
+    "common_correct": [
+      136,
+      136,
+      136
+    ],
+    "split_vs_duplicate": {
+      "changed": 0,
+      "fixed": 0,
+      "harmed": 0
+    }
+  },
+  "RacketSports/mamba2": {
+    "arms": [
+      "real291",
+      "duplicate",
+      "split"
+    ],
+    "rows": [
+      {
+        "arm": "real",
+        "best": {
+          "accuracy": 0.9342105263157895,
+          "loss": 0.3194606304168701,
+          "correct": 142,
+          "n": 152
+        },
+        "best_epoch": 66,
+        "epochs": 76,
+        "sha": "e269b4d8cfe0de33f5999a719fbb28d2cd701f815f67043ce306d94c1cdac5e5",
+        "diagnostics": {
+          "off": {
+            "correct": 142,
+            "changed": 0,
+            "fixed": 0,
+            "harmed": 0
+          },
+          "sham": {
+            "correct": 137,
+            "changed": 5,
+            "fixed": 5,
+            "harmed": 0
+          }
+        }
+      },
+      {
+        "best": {
+          "accuracy": 0.9342105263157895,
+          "loss": 0.31947940587997437,
+          "correct": 142,
+          "n": 152
+        },
+        "epochs": 76,
+        "epoch": 66,
+        "sha": "9586563562235883d50c7de752765f3fb9421898d90e24c08e94f474fb6b8dba",
+        "diagnostics": {}
+      },
+      {
+        "best": {
+          "accuracy": 0.9342105263157895,
+          "loss": 0.3196043074131012,
+          "correct": 142,
+          "n": 152
+        },
+        "epochs": 76,
+        "epoch": 66,
+        "sha": "578b8cc6ad76e4639794a2dcc23748face5b0e76f182d5fb51819eb1050b1c85",
+        "diagnostics": {
+          "no_split_correct": 142,
+          "changed": 0,
+          "fixed": 0,
+          "harmed": 0,
+          "relative_logit_change": 0.00038044725079089403,
+          "role_probability_min": 0.46598055958747864,
+          "role_probability_max": 0.5339637398719788,
+          "role_probability_mean_move": 0.0028801739681512117
+        }
+      }
+    ],
+    "common_epochs": 76,
+    "common_correct": [
+      142,
+      142,
+      142
+    ],
+    "split_vs_duplicate": {
+      "changed": 0,
+      "fixed": 0,
+      "harmed": 0
+    }
+  },
+  "NATOPS/linoss_im": {
+    "arms": [
+      "real291",
+      "duplicate",
+      "split"
+    ],
+    "rows": [
+      {
+        "arm": "real",
+        "best": {
+          "accuracy": 0.8722222222222222,
+          "loss": 0.3487609624862671,
+          "correct": 157,
+          "n": 180
+        },
+        "best_epoch": 17,
+        "epochs": 27,
+        "sha": "85fc3cab26124d9652582af71e37c54bf2026f12ea395de24e4578f5ad881c4d",
+        "diagnostics": {
+          "off": {
+            "correct": 159,
+            "changed": 6,
+            "fixed": 2,
+            "harmed": 4
+          },
+          "sham": {
+            "correct": 159,
+            "changed": 6,
+            "fixed": 2,
+            "harmed": 4
+          }
+        }
+      },
+      {
+        "best": {
+          "accuracy": 0.8722222222222222,
+          "loss": 0.34875360131263733,
+          "correct": 157,
+          "n": 180
+        },
+        "epochs": 27,
+        "epoch": 17,
+        "sha": "a4b924de36714f0a3420dd559fe228bcc00fcde5fad3bc5502ff1c1e449a6cf7",
+        "diagnostics": {}
+      },
+      {
+        "best": {
+          "accuracy": 0.8722222222222222,
+          "loss": 0.3488505780696869,
+          "correct": 157,
+          "n": 180
+        },
+        "epochs": 27,
+        "epoch": 17,
+        "sha": "e9ba8c5865830e86d9ceb6cceaffc609f8df1ccad35f4e544bb004dace539444",
+        "diagnostics": {
+          "no_split_correct": 157,
+          "changed": 0,
+          "fixed": 0,
+          "harmed": 0,
+          "relative_logit_change": 0.0012030280195176601,
+          "role_probability_min": 0.44519999623298645,
+          "role_probability_max": 0.5503228902816772,
+          "role_probability_mean_move": 0.0030369518790394068
+        }
+      }
+    ],
+    "common_epochs": 27,
+    "common_correct": [
+      157,
+      157,
+      157
+    ],
+    "split_vs_duplicate": {
+      "changed": 0,
+      "fixed": 0,
+      "harmed": 0
+    }
+  },
+  "NATOPS/mamba2": {
+    "arms": [
+      "real291",
+      "duplicate",
+      "split"
+    ],
+    "rows": [
+      {
+        "arm": "real",
+        "best": {
+          "accuracy": 0.9333333333333333,
+          "loss": 0.2075188308954239,
+          "correct": 168,
+          "n": 180
+        },
+        "best_epoch": 17,
+        "epochs": 27,
+        "sha": "87417c29038793c4942666a59863e7fb0064650a30faa482c3b55a7850bb66c7",
+        "diagnostics": {
+          "off": {
+            "correct": 168,
+            "changed": 0,
+            "fixed": 0,
+            "harmed": 0
+          },
+          "sham": {
+            "correct": 168,
+            "changed": 0,
+            "fixed": 0,
+            "harmed": 0
+          }
+        }
+      },
+      {
+        "best": {
+          "accuracy": 0.9333333333333333,
+          "loss": 0.20751117169857025,
+          "correct": 168,
+          "n": 180
+        },
+        "epochs": 27,
+        "epoch": 17,
+        "sha": "7293096c443172582c197ff9246ac1047255ec11d9b62a1abc49096ea7c939e3",
+        "diagnostics": {}
+      },
+      {
+        "best": {
+          "accuracy": 0.9333333333333333,
+          "loss": 0.20733612775802612,
+          "correct": 168,
+          "n": 180
+        },
+        "epochs": 27,
+        "epoch": 17,
+        "sha": "036fc76c6ea8377b7b5598807ef26ad27f7ab9c889ac723029306f164637e9a7",
+        "diagnostics": {
+          "no_split_correct": 168,
+          "changed": 0,
+          "fixed": 0,
+          "harmed": 0,
+          "relative_logit_change": 0.00017184499301947653,
+          "role_probability_min": 0.445461630821228,
+          "role_probability_max": 0.5465322732925415,
+          "role_probability_mean_move": 0.0020532351918518543
+        }
+      }
+    ],
+    "common_epochs": 27,
+    "common_correct": [
+      168,
+      168,
+      168
+    ],
+    "split_vs_duplicate": {
+      "changed": 0,
+      "fixed": 0,
+      "harmed": 0
+    }
+  }
+}
