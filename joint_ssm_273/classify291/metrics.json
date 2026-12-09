@@ -1,0 +1,370 @@
+{
+  "RacketSports/linoss_im": {
+    "rows": {
+      "pure": {
+        "arm": "pure",
+        "best": {
+          "accuracy": 0.8618421052631579,
+          "loss": 0.43447980284690857,
+          "correct": 131,
+          "n": 152
+        },
+        "best_epoch": 47,
+        "epochs": 57,
+        "sha": "5f11a5b857bd9a5223d0e159967f4101244b4016d28bab8ee6720081171a91ce",
+        "diagnostics": {}
+      },
+      "ref": {
+        "arm": "ref",
+        "best": {
+          "accuracy": 0.8947368421052632,
+          "loss": 0.4023420810699463,
+          "correct": 136,
+          "n": 152
+        },
+        "best_epoch": 29,
+        "epochs": 39,
+        "sha": "37701a92eea23f0d10d644c5dcb06a3c1a733a8084596d731d1a481c4bde5a78",
+        "diagnostics": {}
+      },
+      "real": {
+        "arm": "real",
+        "best": {
+          "accuracy": 0.8947368421052632,
+          "loss": 0.4101305902004242,
+          "correct": 136,
+          "n": 152
+        },
+        "best_epoch": 28,
+        "epochs": 38,
+        "sha": "88ef39f1dce8f8249dbf8b80ab072536b148cdd2d3526d8d8b3cc92e7a03ae47",
+        "diagnostics": {
+          "off": {
+            "correct": 131,
+            "changed": 5,
+            "fixed": 5,
+            "harmed": 0
+          },
+          "sham": {
+            "correct": 131,
+            "changed": 5,
+            "fixed": 5,
+            "harmed": 0
+          }
+        }
+      },
+      "sham": {
+        "arm": "sham",
+        "best": {
+          "accuracy": 0.8881578947368421,
+          "loss": 0.3938851058483124,
+          "correct": 135,
+          "n": 152
+        },
+        "best_epoch": 27,
+        "epochs": 37,
+        "sha": "d7714d2097d9aa7a0635f2631857794910d22422737e556a8f684c65e3ecb543",
+        "diagnostics": {}
+      }
+    },
+    "common_epochs": 37,
+    "common_correct": {
+      "ref": 136,
+      "real": 136,
+      "sham": 135
+    },
+    "flips": {
+      "ref": {
+        "changed": 2,
+        "fixed": 1,
+        "harmed": 1
+      },
+      "sham": {
+        "changed": 3,
+        "fixed": 2,
+        "harmed": 1
+      },
+      "pure": {
+        "changed": 23,
+        "fixed": 14,
+        "harmed": 9
+      }
+    }
+  },
+  "RacketSports/mamba2": {
+    "rows": {
+      "pure": {
+        "arm": "pure",
+        "best": {
+          "accuracy": 0.9078947368421053,
+          "loss": 0.33000847697257996,
+          "correct": 138,
+          "n": 152
+        },
+        "best_epoch": 26,
+        "epochs": 36,
+        "sha": "a60d76e4ecb52d1a9fb0d59bd81ac89979e9ee06df8248da05b89ff82387a4cc",
+        "diagnostics": {}
+      },
+      "ref": {
+        "arm": "ref",
+        "best": {
+          "accuracy": 0.9210526315789473,
+          "loss": 0.31144338846206665,
+          "correct": 140,
+          "n": 152
+        },
+        "best_epoch": 31,
+        "epochs": 41,
+        "sha": "c38962f4b1d3106577d6a2510a50d10f4ccf671db322351da09c566d66e19375",
+        "diagnostics": {}
+      },
+      "real": {
+        "arm": "real",
+        "best": {
+          "accuracy": 0.9342105263157895,
+          "loss": 0.3194606304168701,
+          "correct": 142,
+          "n": 152
+        },
+        "best_epoch": 66,
+        "epochs": 76,
+        "sha": "e269b4d8cfe0de33f5999a719fbb28d2cd701f815f67043ce306d94c1cdac5e5",
+        "diagnostics": {
+          "off": {
+            "correct": 142,
+            "changed": 0,
+            "fixed": 0,
+            "harmed": 0
+          },
+          "sham": {
+            "correct": 137,
+            "changed": 5,
+            "fixed": 5,
+            "harmed": 0
+          }
+        }
+      },
+      "sham": {
+        "arm": "sham",
+        "best": {
+          "accuracy": 0.9276315789473685,
+          "loss": 0.3084457516670227,
+          "correct": 141,
+          "n": 152
+        },
+        "best_epoch": 31,
+        "epochs": 41,
+        "sha": "b123376a946bcee41752cb607194330513778092d0ffa3d8e43f91737de88467",
+        "diagnostics": {}
+      }
+    },
+    "common_epochs": 41,
+    "common_correct": {
+      "ref": 140,
+      "real": 140,
+      "sham": 141
+    },
+    "flips": {
+      "ref": {
+        "changed": 2,
+        "fixed": 2,
+        "harmed": 0
+      },
+      "sham": {
+        "changed": 3,
+        "fixed": 2,
+        "harmed": 1
+      },
+      "pure": {
+        "changed": 8,
+        "fixed": 6,
+        "harmed": 2
+      }
+    }
+  },
+  "NATOPS/linoss_im": {
+    "rows": {
+      "pure": {
+        "arm": "pure",
+        "best": {
+          "accuracy": 0.8833333333333333,
+          "loss": 0.5242933630943298,
+          "correct": 159,
+          "n": 180
+        },
+        "best_epoch": 13,
+        "epochs": 23,
+        "sha": "745158cf08c772c271595743eaf40dd3bb9fbe9f147219fed52df4dda9094fc6",
+        "diagnostics": {}
+      },
+      "ref": {
+        "arm": "ref",
+        "best": {
+          "accuracy": 0.8777777777777778,
+          "loss": 0.34757885336875916,
+          "correct": 158,
+          "n": 180
+        },
+        "best_epoch": 17,
+        "epochs": 27,
+        "sha": "91b5aef3f3a887cd0e8d005c32e2979e78c8af84c29b4f53bb57297b00366d6d",
+        "diagnostics": {}
+      },
+      "real": {
+        "arm": "real",
+        "best": {
+          "accuracy": 0.8722222222222222,
+          "loss": 0.3487609624862671,
+          "correct": 157,
+          "n": 180
+        },
+        "best_epoch": 17,
+        "epochs": 27,
+        "sha": "85fc3cab26124d9652582af71e37c54bf2026f12ea395de24e4578f5ad881c4d",
+        "diagnostics": {
+          "off": {
+            "correct": 159,
+            "changed": 6,
+            "fixed": 2,
+            "harmed": 4
+          },
+          "sham": {
+            "correct": 159,
+            "changed": 6,
+            "fixed": 2,
+            "harmed": 4
+          }
+        }
+      },
+      "sham": {
+        "arm": "sham",
+        "best": {
+          "accuracy": 0.8722222222222222,
+          "loss": 0.3465663194656372,
+          "correct": 157,
+          "n": 180
+        },
+        "best_epoch": 25,
+        "epochs": 35,
+        "sha": "a30b3ddac2451bd477ae220f124e957618dacee50f8b442ccdb55040eb0f3d50",
+        "diagnostics": {}
+      }
+    },
+    "common_epochs": 27,
+    "common_correct": {
+      "ref": 158,
+      "real": 157,
+      "sham": 157
+    },
+    "flips": {
+      "ref": {
+        "changed": 5,
+        "fixed": 2,
+        "harmed": 3
+      },
+      "sham": {
+        "changed": 14,
+        "fixed": 7,
+        "harmed": 7
+      },
+      "pure": {
+        "changed": 19,
+        "fixed": 8,
+        "harmed": 10
+      }
+    }
+  },
+  "NATOPS/mamba2": {
+    "rows": {
+      "pure": {
+        "arm": "pure",
+        "best": {
+          "accuracy": 0.9722222222222222,
+          "loss": 0.10477158427238464,
+          "correct": 175,
+          "n": 180
+        },
+        "best_epoch": 21,
+        "epochs": 31,
+        "sha": "336402abc3e434e53e8d5b0585f4019e7eece4b65c20c6a3accf3105e7a847a7",
+        "diagnostics": {}
+      },
+      "ref": {
+        "arm": "ref",
+        "best": {
+          "accuracy": 0.9333333333333333,
+          "loss": 0.20625124871730804,
+          "correct": 168,
+          "n": 180
+        },
+        "best_epoch": 17,
+        "epochs": 27,
+        "sha": "f9781ae0af0b6adabda3d4e3333f25d09f36153db9085b310eda5def5e0eed3c",
+        "diagnostics": {}
+      },
+      "real": {
+        "arm": "real",
+        "best": {
+          "accuracy": 0.9333333333333333,
+          "loss": 0.2075188308954239,
+          "correct": 168,
+          "n": 180
+        },
+        "best_epoch": 17,
+        "epochs": 27,
+        "sha": "87417c29038793c4942666a59863e7fb0064650a30faa482c3b55a7850bb66c7",
+        "diagnostics": {
+          "off": {
+            "correct": 168,
+            "changed": 0,
+            "fixed": 0,
+            "harmed": 0
+          },
+          "sham": {
+            "correct": 168,
+            "changed": 0,
+            "fixed": 0,
+            "harmed": 0
+          }
+        }
+      },
+      "sham": {
+        "arm": "sham",
+        "best": {
+          "accuracy": 0.9333333333333333,
+          "loss": 0.20795170962810516,
+          "correct": 168,
+          "n": 180
+        },
+        "best_epoch": 17,
+        "epochs": 27,
+        "sha": "06642baf084e163930c84c23bc554c4537238cdd9e1750102383613870bca085",
+        "diagnostics": {}
+      }
+    },
+    "common_epochs": 27,
+    "common_correct": {
+      "ref": 168,
+      "real": 168,
+      "sham": 168
+    },
+    "flips": {
+      "ref": {
+        "changed": 0,
+        "fixed": 0,
+        "harmed": 0
+      },
+      "sham": {
+        "changed": 0,
+        "fixed": 0,
+        "harmed": 0
+      },
+      "pure": {
+        "changed": 9,
+        "fixed": 1,
+        "harmed": 8
+      }
+    }
+  }
+}
