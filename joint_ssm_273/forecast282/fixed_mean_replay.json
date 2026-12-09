@@ -1,0 +1,129 @@
+{
+  "dataset": "ETTh2",
+  "backbone": "Mamba-2",
+  "lookback": 96,
+  "horizon": 96,
+  "seed": 2021,
+  "train_windows": 8449,
+  "validation_windows": 2785,
+  "construction": "Mean of final signed weight changes by variable, horizon and lag over every TRAIN window",
+  "validation_pure_mse": 0.6629876341895938,
+  "evidence": {
+    "validation": {
+      "closed": {
+        "mse": 0.6924545570710873,
+        "mae": 0.6337619244130194,
+        "mse_horizon_blocks": [
+          0.6085369299462323,
+          0.6644343901178007,
+          0.7363166256024515,
+          0.7605302826178648
+        ],
+        "mse_chronological_quarters": [
+          0.8573131486223691,
+          0.5875609367134357,
+          0.49058078452126525,
+          0.8341264926348206
+        ]
+      },
+      "fixed": {
+        "mse": 0.6922460897733053,
+        "mae": 0.6335331208840291,
+        "mse_horizon_blocks": [
+          0.6079238826318292,
+          0.6639153441472588,
+          0.7363600265544187,
+          0.7607851057597141
+        ],
+        "mse_chronological_quarters": [
+          0.8541454308832646,
+          0.5860648308308328,
+          0.49126108973509264,
+          0.8372803936481831
+        ]
+      },
+      "dynamic": {
+        "mse": 0.6948860392179306,
+        "mae": 0.6333871434796358,
+        "mse_horizon_blocks": [
+          0.6018629217837155,
+          0.6655999071296845,
+          0.7411477318224206,
+          0.7709335961359021
+        ],
+        "mse_chronological_quarters": [
+          0.8420725594189691,
+          0.6051152329445552,
+          0.4869853754677962,
+          0.8451595141550556
+        ]
+      }
+    },
+    "train_mean_dynamic_relative_weight_change": 0.19453420035266808,
+    "fixed_relative_weight_change": 0.005916776601225138,
+    "validation_mean_abs_prediction_change": {
+      "fixed": 0.004647098709753019,
+      "dynamic": 0.05581255618965095
+    },
+    "checkpoint_sha256": "bfea80a09695ae22aded1bf9131b029a336d894381b425d3ddb824fe639be8c7"
+  },
+  "memory": {
+    "validation": {
+      "closed": {
+        "mse": 0.699946420703393,
+        "mae": 0.6373555145470601,
+        "mse_horizon_blocks": [
+          0.6169249879955893,
+          0.6721184379919479,
+          0.7407915135318296,
+          0.7699507432942051
+        ],
+        "mse_chronological_quarters": [
+          0.8408119597768725,
+          0.580109148156286,
+          0.49340687522728294,
+          0.8852553066372209
+        ]
+      },
+      "fixed": {
+        "mse": 0.6992505170253681,
+        "mae": 0.6368579140956736,
+        "mse_horizon_blocks": [
+          0.6159528149738354,
+          0.6713732600501647,
+          0.7401424875568847,
+          0.7695335055205876
+        ],
+        "mse_chronological_quarters": [
+          0.8368258910492141,
+          0.5782355613098933,
+          0.4942049573722873,
+          0.8875379926028019
+        ]
+      },
+      "dynamic": {
+        "mse": 0.7076125538226358,
+        "mae": 0.6401679144000852,
+        "mse_horizon_blocks": [
+          0.6147318754412253,
+          0.6766918890435528,
+          0.7523517132916441,
+          0.7866747375141205
+        ],
+        "mse_chronological_quarters": [
+          0.8313282959269334,
+          0.6022144882531865,
+          0.49686145049877245,
+          0.8998682281086271
+        ]
+      }
+    },
+    "train_mean_dynamic_relative_weight_change": 0.20523344459630977,
+    "fixed_relative_weight_change": 0.006745894905179739,
+    "validation_mean_abs_prediction_change": {
+      "fixed": 0.004857177010454587,
+      "dynamic": 0.059171616236428144
+    },
+    "checkpoint_sha256": "383a7ddb644eda7267539add35830ee3095b627aba3ab2635f4451a02b5aef90"
+  }
+}
