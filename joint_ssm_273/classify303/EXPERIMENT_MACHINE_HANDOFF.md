@@ -15,3 +15,15 @@
 实验端先进行两集的 TRAIN 核验，核对 NATOPS 筛掉 54/609 处组写入、RacketSports 为零。五个新集在候选来源核实后按就绪度入队。291 的结果和其他来源的图保留原身份。
 
 [第 303 批规范](EXPERIMENT_PLAN.md) · [现有两集候选清单](../classify295/candidates.json) · [第 296 批选组入口](../classify296/compare.py)
+
+## 实验端核验进度 · 北京时间 2026-12-09 21:02
+
+两集 TRAIN 复算完成。NATOPS 共 609 处组写入，逐组移除 31、17、6 处，具体变量对与 302 记录一致；RacketSports 共 30 处，移除 0 处。两集已从同机配对初值启动独立训练，实际使用物理 GPU 1、2、3、5、6、7。以下为实验端原始 TRAIN 文件的 SHA-256，供设计端返回候选时校验。
+
+| 数据集 | 本机 TRAIN SHA-256 |
+|---|---|
+| FingerMovements | `947608221dbeea7c260a18c9c0b3d53bd8708d3d56886b40504d489355cd1f45` |
+| ArticularyWordRecognition | `40c54640f20aa094115a47ad1f4745f5adcc08a65085659a4a042aee1c32a6d5` |
+| HandMovementDirection | `aa7c172ae3e770cb2e9750d6eb1e4b0266f109e6eba1291283cd89789bd7dffe` |
+| Cricket | `8753cc5611ed194596932e8945e5c8608d31af31da837c1807603dacf5bd6057` |
+| PhonemeSpectra | `395e370dc1d2e6f34483b5fcf981b1aa9516772abfeefe5ea16c63919dffd1b7` |
