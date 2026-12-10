@@ -1,0 +1,214 @@
+{
+  "completed": 4,
+  "planned": 4,
+  "rows": [
+    {
+      "dataset": "RacketSports",
+      "backbone": "linoss_im",
+      "rank": 34,
+      "n": 152,
+      "trainable": {
+        "dense": 88588,
+        "low_rank": 78604,
+        "ref271": 78336
+      },
+      "pure": 131,
+      "ref271": 136,
+      "dense": {
+        "correct": 131,
+        "fixed": 0,
+        "harmed": 0,
+        "changed": 0
+      },
+      "low_rank": {
+        "correct": 132,
+        "fixed": 2,
+        "harmed": 1,
+        "changed": 3
+      },
+      "relative_to_dense": {
+        "correct": 132,
+        "fixed": 2,
+        "harmed": 1,
+        "changed": 3
+      },
+      "best_epoch": 7,
+      "epochs": 17,
+      "common_epochs": 11,
+      "common_correct": [
+        131,
+        132
+      ],
+      "last": {
+        "TRAIN": {
+          "accuracy": 1.0,
+          "loss": 0.014759267680346966,
+          "correct": 151,
+          "n": 151
+        },
+        "TEST": {
+          "accuracy": 0.868421052631579,
+          "loss": 0.43393152952194214,
+          "correct": 132,
+          "n": 152
+        }
+      }
+    },
+    {
+      "dataset": "RacketSports",
+      "backbone": "mamba2",
+      "rank": 34,
+      "n": 152,
+      "trainable": {
+        "dense": 88588,
+        "low_rank": 78604,
+        "ref271": 78336
+      },
+      "pure": 138,
+      "ref271": 140,
+      "dense": {
+        "correct": 138,
+        "fixed": 0,
+        "harmed": 0,
+        "changed": 0
+      },
+      "low_rank": {
+        "correct": 138,
+        "fixed": 0,
+        "harmed": 0,
+        "changed": 0
+      },
+      "relative_to_dense": {
+        "correct": 138,
+        "fixed": 0,
+        "harmed": 0,
+        "changed": 0
+      },
+      "best_epoch": 1,
+      "epochs": 11,
+      "common_epochs": 11,
+      "common_correct": [
+        138,
+        138
+      ],
+      "last": {
+        "TRAIN": {
+          "accuracy": 1.0,
+          "loss": 0.0067353746853768826,
+          "correct": 151,
+          "n": 151
+        },
+        "TEST": {
+          "accuracy": 0.9013157894736842,
+          "loss": 0.346968412399292,
+          "correct": 137,
+          "n": 152
+        }
+      }
+    },
+    {
+      "dataset": "NATOPS",
+      "backbone": "linoss_im",
+      "rank": 32,
+      "n": 180,
+      "trainable": {
+        "dense": 334413,
+        "low_rank": 211533,
+        "ref271": 209408
+      },
+      "pure": 159,
+      "ref271": 159,
+      "dense": {
+        "correct": 159,
+        "fixed": 0,
+        "harmed": 0,
+        "changed": 0
+      },
+      "low_rank": {
+        "correct": 159,
+        "fixed": 0,
+        "harmed": 0,
+        "changed": 0
+      },
+      "relative_to_dense": {
+        "correct": 159,
+        "fixed": 0,
+        "harmed": 0,
+        "changed": 0
+      },
+      "best_epoch": 1,
+      "epochs": 11,
+      "common_epochs": 11,
+      "common_correct": [
+        159,
+        159
+      ],
+      "last": {
+        "TRAIN": {
+          "accuracy": 0.9277777777777778,
+          "loss": 0.3466621935367584,
+          "correct": 167,
+          "n": 180
+        },
+        "TEST": {
+          "accuracy": 0.8444444444444444,
+          "loss": 0.4775586426258087,
+          "correct": 152,
+          "n": 180
+        }
+      }
+    },
+    {
+      "dataset": "NATOPS",
+      "backbone": "mamba2",
+      "rank": 32,
+      "n": 180,
+      "trainable": {
+        "dense": 334413,
+        "low_rank": 211533,
+        "ref271": 209408
+      },
+      "pure": 175,
+      "ref271": 176,
+      "dense": {
+        "correct": 176,
+        "fixed": 2,
+        "harmed": 1,
+        "changed": 3
+      },
+      "low_rank": {
+        "correct": 176,
+        "fixed": 2,
+        "harmed": 1,
+        "changed": 3
+      },
+      "relative_to_dense": {
+        "correct": 176,
+        "fixed": 0,
+        "harmed": 0,
+        "changed": 0
+      },
+      "best_epoch": 7,
+      "epochs": 17,
+      "common_epochs": 17,
+      "common_correct": [
+        176,
+        176
+      ],
+      "last": {
+        "TRAIN": {
+          "accuracy": 1.0,
+          "loss": 0.015526355244219303,
+          "correct": 180,
+          "n": 180
+        },
+        "TEST": {
+          "accuracy": 0.9611111111111111,
+          "loss": 0.10045405477285385,
+          "correct": 173,
+          "n": 180
+        }
+      }
+    }
+  ]
+}
