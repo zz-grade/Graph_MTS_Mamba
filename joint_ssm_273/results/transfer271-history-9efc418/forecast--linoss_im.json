@@ -1,0 +1,30 @@
+{
+  "task": "forecast",
+  "core": "linoss_im",
+  "seed": 2021,
+  "pure_sha": "f55ddecddb5e1d124f7f0e5205384d8d94894a77a756871538142a71d628a71f",
+  "old_sha": "a197dd46184857c6365ead8ec0c1f28fdd9caa2d15c768d652bfa2300f8aa170",
+  "new_sha": "9d3738042d70ccd40263c814a745b01bf81232d20e60d0cdd70b92b676e15192",
+  "parameters_added": 768,
+  "val": {
+    "pure": 0.6707494985737953,
+    "old": 0.963682621984027,
+    "new": 0.8433573779124527,
+    "old_mae": 0.72867866216973,
+    "new_mae": 0.6583828812133448,
+    "change_pct": -12.485982555527364,
+    "count": 1871520,
+    "revision_blocked": 0.7714218643050839
+  },
+  "test": {
+    "pure": 1.9700518845142847,
+    "old": 2.259539684397203,
+    "new": 1.609779228665463,
+    "old_mae": 1.173455460021604,
+    "new_mae": 1.0042941149676547,
+    "change_pct": -28.75631971496364,
+    "count": 1871520,
+    "revision_blocked": 1.821771211364448
+  },
+  "judge": "improved"
+}
