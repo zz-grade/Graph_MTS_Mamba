@@ -1,0 +1,88 @@
+{
+  "version": "train-corr-full-support-v1",
+  "reference_sha256": "deb6da6b561f1e52d16eba64574291553c467b8222983dc3897e724efe0f1b3c",
+  "generator_sha256": "79f3c8c60196e97605c1ff155b1f04a930becd46fe5490bdf9b7a86705d0fb4f",
+  "edge_policy": "full two-nearest-neighbour support; no stochastic edge opening",
+  "threshold_source": "fixed ETTh2 TRAIN reference",
+  "datasets": {
+    "ETTh2": {
+      "train_rows": 8640,
+      "variables": 7,
+      "group_sizes": [
+        6,
+        5,
+        5
+      ],
+      "covered": 7,
+      "excluded_singleton_centers": []
+    },
+    "ETTh1": {
+      "train_rows": 8640,
+      "variables": 7,
+      "group_sizes": [
+        4,
+        4,
+        4
+      ],
+      "covered": 7,
+      "excluded_singleton_centers": [],
+      "manifest_sha256": "a2492e4e00fa8e159fc57bac45f834733f6125194921af3c6d251809d1a8bee7"
+    },
+    "ETTm1": {
+      "train_rows": 34560,
+      "variables": 7,
+      "group_sizes": [
+        4,
+        4,
+        4
+      ],
+      "covered": 7,
+      "excluded_singleton_centers": [],
+      "manifest_sha256": "71ef17f8eb99908004a52796aae888267c48dec234dd0315e1b424fe683e21c6"
+    },
+    "ETTm2": {
+      "train_rows": 34560,
+      "variables": 7,
+      "group_sizes": [
+        6,
+        5,
+        5
+      ],
+      "covered": 7,
+      "excluded_singleton_centers": [],
+      "manifest_sha256": "7c1a3a0d5d40bf88d3dfe13024da0af755ae842fef1e98e4edd4bba3849df273"
+    },
+    "Weather": {
+      "train_rows": 36887,
+      "variables": 21,
+      "group_sizes": [
+        10,
+        2
+      ],
+      "covered": 12,
+      "excluded_singleton_centers": [
+        11
+      ],
+      "manifest_sha256": "22df2d246ef872c1439cb09f18d890608b500b87c948b4f84f743344702d114d"
+    },
+    "Electricity": {
+      "train_rows": 18412,
+      "variables": 321,
+      "group_sizes": [
+        196,
+        3,
+        3
+      ],
+      "covered": 202,
+      "excluded_singleton_centers": [],
+      "manifest_sha256": "cb7bbd4d7d4de8b66a94e0594000d8152805b6e1f73c94cc87322c20072a2995"
+    }
+  },
+  "reference_checks": {
+    "max_score_error": 0.0,
+    "ordered_members": true,
+    "centers": true,
+    "classes": true,
+    "backbone_edges": true
+  }
+}

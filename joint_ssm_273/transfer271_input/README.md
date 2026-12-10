@@ -26,7 +26,7 @@
 - [input271.py](input271.py) 是本次迁移适配器，包含当步关系、回归头接入、冻结训练、写回和梯度核验。
 - [src/frozen271/model271.py](src/frozen271/model271.py) 定义第 271 批关系状态、逐变量读出和写回；[src/relational_scan_266.py](src/relational_scan_266.py) 实现关系扫描。
 - [预测循环](src/forecast286/run.py)、[插补循环](src/impute287/run.py) 和[扩展维度插补](src/impute_ext.py) 记录实际评估实现。模型方案由 worker 分派。
-- 本快照随附 [ETTh2 的 TRAIN 子图清单](src/forecast282/graphs/ETTh2.json)。其他五集的 Pure 可独立运行，图方案各需要本数据集对应的 TRAIN 清单。
+- ETTh2 使用[设计端原清单](src/forecast282/graphs/ETTh2.json)。ETTh1、ETTm1、ETTm2、Weather、Electricity 使用 `train-corr-full-support-v1` 自建 TRAIN 图。该扩展在双近邻完整骨架上传播；在 ETTh2 核对了分数、骨架、中心、变量分组和最终有序成员。Weather 排除一个单变量组。见[生成脚本](build_train_graphs.py)和[逐集清单指纹](train_graph_extension_audit.json)。
 - 运行依赖项目的 Linux/CUDA 环境、与骨干匹配的 Mamba 实现和已通过指纹核验的 `raw/<数据集>.csv`。环境准备参见[主项目](../README.md)。应通过项目 GPU 排他调度绑定单张卡，先完成同一组合的 Pure，再执行两个图方案。
 
 对应 ETTh2 图分支训练记录的 SHA-256 为 `0d7eaf63d6f3f7e30b33e20dc3a728c5e04dcd98d261e273ee046577ba3bcba0`（适配器）和 `f1c8a79a08b0d7b980ad26c4a8e411653f6c096b827a05252895813e646d7eb4`（第 271 批模块）。
