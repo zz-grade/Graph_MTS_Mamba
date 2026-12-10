@@ -1,0 +1,43 @@
+{
+  "datasets": [
+    "ETTh2",
+    "ETTh1",
+    "ETTm1",
+    "ETTm2",
+    "Weather",
+    "Electricity"
+  ],
+  "cores": [
+    "lru",
+    "mamba2",
+    "mamba3",
+    "linoss_im",
+    "lrc_real"
+  ],
+  "seed": 2021,
+  "graph_mode": "frozen271",
+  "code_commit": "5c7b3797696e01db53493b633507abebd5704189",
+  "cards": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "data_sha": {
+    "ETTh2": "a3dc2c597b9218c7ce1cd55eb77b283fd459a1d09d753063f944967dd6b9218b",
+    "ETTh1": "f18de3ad269cef59bb07b5438d79bb3042d3be49bdeecf01c1cd6d29695ee066",
+    "ETTm1": "6ce1759b1a18e3328421d5d75fadcb316c449fcd7cec32820c8dafda71986c9e",
+    "ETTm2": "db973ca252c6410a30d0469b13d696cf919648d0f3fd588c60f03fdbdbadd1fd",
+    "Weather": "34ee981d07313e51da2a50bb600072c8ae4a69cb4b0651f4cb93a069d7a2ba63",
+    "Electricity": "7e45845d54c5219bad0ae6bc1b5316cf8ff9cead5d33fa998a5a51c2e4a497ad"
+  },
+  "writeback": "271_per_variable_input_embedding",
+  "parent": "same dataset/task/core best Pure by VAL MSE",
+  "stage2": "frozen entire native and task head; AdamW lr=.001 wd=.01; branch only",
+  "arms": [
+    "pure",
+    "instant",
+    "memory"
+  ],
+  "classification_module_sha": "f1c8a79a08b0d7b980ad26c4a8e411653f6c096b827a05252895813e646d7eb4"
+}

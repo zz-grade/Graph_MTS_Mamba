@@ -1,0 +1,32 @@
+{
+  "mamba2": {
+    "native_init": "1c1e3889aef82edf0a0b60a4022387eb129edfb4788aefee20f636358c155c89",
+    "graph_init": "0ef92e6dd3c02ba59d6ffde106454b4367ca4514d45677e611ef677411917771",
+    "common_epochs": 27,
+    "best_hashes_verified": true
+  },
+  "mamba3": {
+    "native_init": "7bbf69032ea675913b3af947f436ce7b4e41880e8aa657c8fb2ccfe999a84492",
+    "graph_init": "aae5e98a9d87e3f08935ca50b1b6cb1bf6f849eb4a18872dbdc9cd5f5c2e0e84",
+    "common_epochs": 28,
+    "best_hashes_verified": true
+  },
+  "lru": {
+    "native_init": "8c4501abdb5a0e22574d4d437609ff05f3c60a70ddbdd348803c5b134f2f78d0",
+    "graph_init": "e28944acff412f78a7d775ddbb3fb1a7c721771cf513f2f81959343c02a81902",
+    "common_epochs": 23,
+    "best_hashes_verified": true
+  },
+  "linoss_im": {
+    "native_init": "7c4c20897a3c4e99f825b499d6bb989989f927209b90348aa4953e564d68cf42",
+    "graph_init": "8866c6954811069ed8d8da6fea3dc58f2fab06197d6b2e77fa11fbfb506eeaee",
+    "common_epochs": 20,
+    "best_hashes_verified": true
+  },
+  "lrc_real": {
+    "native_init": "8221942a62134d6e8a322337470d2afc5545a402182fc60e3ec44a7db1ddd6aa",
+    "graph_init": "f619fbf0931b05f0ac698960b32567b7b7e14bf1d09b3721902fb37d4a806b00",
+    "common_epochs": 20,
+    "best_hashes_verified": true
+  }
+}
