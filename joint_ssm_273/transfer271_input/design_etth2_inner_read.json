@@ -1,0 +1,107 @@
+{
+  "base_commit": "8851546c63a5807f9c2cfae641f14bcf65250128",
+  "dataset": "ETTh2",
+  "task": "forecast 96 -> 96, seven variables",
+  "backbone": "LRU",
+  "seed": 2021,
+  "device": "RTX 5060 Laptop GPU",
+  "training": "frozen input embedding, backbone and forecast head in all graph arms; best VAL MSE, patience 10",
+  "metrics": {
+    "pure": {
+      "mse_val": 0.45544794177983594,
+      "mse_test": 1.6258524763308753,
+      "mae_test": 1.0248443884888845,
+      "epoch": 5,
+      "epochs": 15,
+      "sha": "b81cf23dd5a6d6f1861870088b0f5bb23ec7608b0f543ead9d3f859bb66e89c8",
+      "parent_sha": null,
+      "frozen": null
+    },
+    "memory": {
+      "mse_val": 0.6631202680338721,
+      "mse_test": 1.385526210808735,
+      "mae_test": 0.9291665884911915,
+      "epoch": 11,
+      "epochs": 21,
+      "sha": "09265864c3814fae8beabc2747983b47f09b8b1bf1b577e226803d2f62312bbf",
+      "parent_sha": "b81cf23dd5a6d6f1861870088b0f5bb23ec7608b0f543ead9d3f859bb66e89c8",
+      "frozen": "5694a2b076e343edfdd90a9803d1041c91c2c235e9e5236661f65d19d9ead34d"
+    },
+    "write_from_current": {
+      "mse_val": 0.6136223347498659,
+      "mse_test": 1.9839295223770412,
+      "mae_test": 1.1309722936105266,
+      "epoch": 24,
+      "epochs": 30,
+      "sha": "e5ad0b534919e6bd9c4d49c1d2d681b745cc65f667167458fde2ebcbf0eefb11",
+      "parent_sha": "b81cf23dd5a6d6f1861870088b0f5bb23ec7608b0f543ead9d3f859bb66e89c8",
+      "frozen": "5694a2b076e343edfdd90a9803d1041c91c2c235e9e5236661f65d19d9ead34d",
+      "replay": {
+        "val": {
+          "mse": {
+            "off": 0.4554479418657934,
+            "preliminary": 0.7423838716637128,
+            "final": 0.6136223347197033,
+            "current_source": 0.6136223347197033
+          },
+          "bad": 1230676,
+          "good": 640843,
+          "rescued": 261181,
+          "harmed": 181894,
+          "count": 1871520
+        },
+        "test": {
+          "mse": {
+            "off": 1.6258524769563516,
+            "preliminary": 1.9801790290625922,
+            "final": 1.9839295223661737,
+            "current_source": 1.9839295223661737
+          },
+          "bad": 1162633,
+          "good": 708887,
+          "rescued": 153878,
+          "harmed": 95877,
+          "count": 1871520
+        }
+      }
+    },
+    "write_from_history": {
+      "mse_val": 0.5612318459436161,
+      "mse_test": 1.7067710837290015,
+      "mae_test": 1.0152106649305368,
+      "epoch": 14,
+      "epochs": 24,
+      "sha": "4c96bc2146e1615af9e7354d1df75864beea5270f7d739c61d5f25720f0be497",
+      "parent_sha": "b81cf23dd5a6d6f1861870088b0f5bb23ec7608b0f543ead9d3f859bb66e89c8",
+      "frozen": "5694a2b076e343edfdd90a9803d1041c91c2c235e9e5236661f65d19d9ead34d",
+      "replay": {
+        "val": {
+          "mse": {
+            "off": 0.4554479418657934,
+            "preliminary": 0.6525971054415252,
+            "final": 0.5612318459547829,
+            "current_source": 0.6448552212294757
+          },
+          "bad": 1176127,
+          "good": 695393,
+          "rescued": 194928,
+          "harmed": 139486,
+          "count": 1871520
+        },
+        "test": {
+          "mse": {
+            "off": 1.6258524769563516,
+            "preliminary": 1.7007435106677582,
+            "final": 1.7067710836827525,
+            "current_source": 1.684441066846396
+          },
+          "bad": 949111,
+          "good": 922409,
+          "rescued": 114471,
+          "harmed": 120152,
+          "count": 1871520
+        }
+      }
+    }
+  }
+}

@@ -1,5 +1,6 @@
 """Run one backbone/arm in the paired 286 forecasting or 287 imputation protocol."""
 import csv
+import argparse
 import hashlib
 import json
 import os
@@ -10,10 +11,17 @@ from unittest.mock import patch
 ROOT=Path(__file__).resolve().parent
 SRC=ROOT/"src"
 sys.path[:0]=[str(SRC),str(ROOT.parent/"triplet271-1208/src/joint_ssm_273")]
-name,task,kind,arm=sys.argv[1:]
-case=ROOT/"runs"/name/task/kind/arm
+args=argparse.ArgumentParser(description=__doc__)
+for key in ("dataset","task","core","arm"):
+    args.add_argument(key)
+args.add_argument("--data-dir",type=Path,default=ROOT/"raw")
+args.add_argument("--runs-dir",type=Path,default=ROOT/"runs")
+args.add_argument("--local-device",action="store_true",help="Use the design GPU; record its identity separately.")
+options=args.parse_args()
+name,task,kind,arm=options.dataset,options.task,options.core,options.arm
+case=options.runs_dir.resolve()/name/task/kind/arm
 os.environ["ETT_RUN_DIR"]=str(case)
-os.environ["ETT_DATA_DIR"]=str(ROOT/"raw")
+os.environ["ETT_DATA_DIR"]=str(options.data_dir.resolve())
 import numpy as np
 import torch
 from torch import nn
@@ -24,10 +32,16 @@ from impute287 import run as impute
 from helpers import state_hash
 from model import Extended
 
-assert torch.cuda.device_count()==1 and "4090" in torch.cuda.get_device_name()
+assert torch.cuda.device_count()==1
+if not options.local_device:
+    assert "4090" in torch.cuda.get_device_name()
 torch.backends.cuda.matmul.allow_tf32=torch.backends.cudnn.allow_tf32=False
 torch.set_num_threads(1)
-torch.cuda.set_per_process_memory_fraction(21248*1024**2/torch.cuda.get_device_properties(0).total_memory)
+if options.local_device:
+    data.fix(case/"design_device.json",dict(gpu=torch.cuda.get_device_name(),torch=str(torch.__version__),
+                                             cuda=torch.version.cuda))
+else:
+    torch.cuda.set_per_process_memory_fraction(21248*1024**2/torch.cuda.get_device_properties(0).total_memory)
 settings=data.read(ROOT/"protocol.json")
 csv_path=data.DATA/(name+".csv")
 assert data.sha(csv_path)==settings["data_sha"][name]
@@ -98,7 +112,10 @@ if name=="ETTh2":
     assert native_hash==published, "ETTh2 native initial weights differ from the design run"
 print(name,task,kind,arm,"TRAIN starts",flush=True)
 if arm!="pure":
-    from input271 import fit
+    if arm in ("write_from_current","write_from_history","write_without_read"):
+        from inner271 import fit
+    else:
+        from input271 import fit
     assert settings["graph_mode"]=="frozen271" and settings["writeback"]=="271_per_variable_input_embedding"
     if task=="forecast":
         epoch=forecast.run_epoch

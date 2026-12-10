@@ -1,0 +1,198 @@
+{
+  "git_archived_base": "8851546c63a5807f9c2cfae641f14bcf65250128",
+  "design_base": "f44a9cf",
+  "dataset": "ETTh2",
+  "target": "forecast all 7 variables from 96 past steps for 96 future steps",
+  "backbone": "LRU",
+  "seed": 2021,
+  "training": "Same locally trained pure parent, frozen native and task head for every graph arm, three fresh graph-arm optimizations. Select own best VAL MSE then TEST.",
+  "common_training_epochs_verified": {
+    "memory_and_blocked": 11,
+    "memory_and_read": 21,
+    "blocked_and_read": 11
+  },
+  "arms": {
+    "pure": {
+      "val": 0.45544794177983594,
+      "test": 1.6258524763308753,
+      "mae": 1.0248443884888845,
+      "best": 5,
+      "epochs": 15,
+      "sha": "b81cf23dd5a6d6f1861870088b0f5bb23ec7608b0f543ead9d3f859bb66e89c8",
+      "frozen": null,
+      "parent": null
+    },
+    "memory": {
+      "val": 0.6631202680338721,
+      "test": 1.385526210808735,
+      "mae": 0.9291665884911915,
+      "best": 11,
+      "epochs": 21,
+      "sha": "09265864c3814fae8beabc2747983b47f09b8b1bf1b577e226803d2f62312bbf",
+      "frozen": "5694a2b076e343edfdd90a9803d1041c91c2c235e9e5236661f65d19d9ead34d",
+      "parent": "b81cf23dd5a6d6f1861870088b0f5bb23ec7608b0f543ead9d3f859bb66e89c8",
+      "previous_run": {
+        "weights_match": true,
+        "test": 1.385526210808735,
+        "val": 0.6631202680338721
+      }
+    },
+    "write_without_read": {
+      "val": 0.6360299933606506,
+      "test": 1.9983236848511559,
+      "mae": 1.1416092184624245,
+      "best": 1,
+      "epochs": 11,
+      "sha": "2bc2ffc1cb7246bd5ddf3e325e7181972f0e172b2509a589ffce7369dc405dc8",
+      "frozen": "5694a2b076e343edfdd90a9803d1041c91c2c235e9e5236661f65d19d9ead34d",
+      "parent": "b81cf23dd5a6d6f1861870088b0f5bb23ec7608b0f543ead9d3f859bb66e89c8",
+      "gradients": {
+        "query": null,
+        "evidence": 0.08570116013288498,
+        "revision": 1.069569706916809
+      },
+      "checks": {
+        "common": "7ce9ecd6d19efce692f5c467396fdd327c4df84ba74479538052e36df8461271",
+        "full": "fdd876f2101db635744ddccbc6d1dc1b7ca2e3cf7e77c574b1940fc5c8f752c7",
+        "zero_write_state_error": 0,
+        "active_port_output_error": 0,
+        "additional_parameters": 768,
+        "kernel": {
+          "False": {
+            "forward_max_abs": 2.384185791015625e-7,
+            "gradient_max_abs": 0.000001430511474609375
+          },
+          "True": {
+            "forward_max_abs": 4.76837158203125e-7,
+            "gradient_max_abs": 0.000001430511474609375
+          }
+        }
+      },
+      "replay": {
+        "val": {
+          "mse": {
+            "off": 0.4554479418657934,
+            "preliminary": 0.6255661642304429,
+            "final": 0.6360299933512903,
+            "current_source": 0.6360299933512903,
+            "read_blocked": 0.6360299933512903,
+            "revision_blocked": 0.6036430100359671
+          },
+          "bad": 1276562,
+          "good": 594958,
+          "rescued": 20349,
+          "harmed": 25143,
+          "count": 1871520,
+          "read_intervention": {
+            "bad": 1281356,
+            "good": 590164,
+            "rescued": 0,
+            "harmed": 0
+          }
+        },
+        "test": {
+          "mse": {
+            "off": 1.6258524769563516,
+            "preliminary": 1.9818564634621558,
+            "final": 1.998323684736611,
+            "current_source": 1.998323684736611,
+            "read_blocked": 1.998323684736611,
+            "revision_blocked": 1.9622450143867742
+          },
+          "bad": 1371816,
+          "good": 499704,
+          "rescued": 15729,
+          "harmed": 21521,
+          "count": 1871520,
+          "read_intervention": {
+            "bad": 1377608,
+            "good": 493912,
+            "rescued": 0,
+            "harmed": 0
+          }
+        }
+      }
+    },
+    "write_from_history": {
+      "val": 0.5612318459436161,
+      "test": 1.7067710837290015,
+      "mae": 1.0152106649305368,
+      "best": 14,
+      "epochs": 24,
+      "sha": "4c96bc2146e1615af9e7354d1df75864beea5270f7d739c61d5f25720f0be497",
+      "frozen": "5694a2b076e343edfdd90a9803d1041c91c2c235e9e5236661f65d19d9ead34d",
+      "parent": "b81cf23dd5a6d6f1861870088b0f5bb23ec7608b0f543ead9d3f859bb66e89c8",
+      "previous_run": {
+        "weights_match": true,
+        "test": 1.7067710837290015,
+        "val": 0.5612318459436161
+      },
+      "gradients": {
+        "query": 0.687104344367981,
+        "evidence": 0.8669605255126953,
+        "revision": 2.418879270553589
+      },
+      "checks": {
+        "common": "7ce9ecd6d19efce692f5c467396fdd327c4df84ba74479538052e36df8461271",
+        "full": "fdd876f2101db635744ddccbc6d1dc1b7ca2e3cf7e77c574b1940fc5c8f752c7",
+        "zero_write_state_error": 0,
+        "active_port_output_error": 0,
+        "additional_parameters": 768,
+        "kernel": {
+          "False": {
+            "forward_max_abs": 2.384185791015625e-7,
+            "gradient_max_abs": 0.000001430511474609375
+          },
+          "True": {
+            "forward_max_abs": 4.76837158203125e-7,
+            "gradient_max_abs": 0.000001430511474609375
+          }
+        }
+      },
+      "replay": {
+        "val": {
+          "mse": {
+            "off": 0.4554479418657934,
+            "preliminary": 0.6525971054415252,
+            "final": 0.5612318459547829,
+            "current_source": 0.6448552212294757,
+            "read_blocked": 0.6047319090540495,
+            "revision_blocked": 0.7131304616732004
+          },
+          "bad": 1176127,
+          "good": 695393,
+          "rescued": 194928,
+          "harmed": 139486,
+          "count": 1871520,
+          "read_intervention": {
+            "bad": 1157153,
+            "good": 714367,
+            "rescued": 229461,
+            "harmed": 192993
+          }
+        },
+        "test": {
+          "mse": {
+            "off": 1.6258524769563516,
+            "preliminary": 1.7007435106677582,
+            "final": 1.7067710836827525,
+            "current_source": 1.684441066846396,
+            "read_blocked": 1.4364016184571178,
+            "revision_blocked": 1.5674602523090226
+          },
+          "bad": 949111,
+          "good": 922409,
+          "rescued": 114471,
+          "harmed": 120152,
+          "count": 1871520,
+          "read_intervention": {
+            "bad": 809553,
+            "good": 1061967,
+            "rescued": 240277,
+            "harmed": 385516
+          }
+        }
+      }
+    }
+  }
+}
