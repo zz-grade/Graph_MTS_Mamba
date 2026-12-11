@@ -1,0 +1,32 @@
+{
+  "dataset": "ETTh2",
+  "graph_sha": "deb6da6b561f1e52d16eba64574291553c467b8222983dc3897e724efe0f1b3c",
+  "task": "forecast",
+  "core": "lru",
+  "seed": 2021,
+  "pure_sha": "48818d963dbcf721e66a3480db697efe075e5db40619f9dcceedb47f030d1f02",
+  "old_sha": "47954615d06a2f3be2e8da6c8899727c8391f8a3e8826b2e058cc09e31a9e126",
+  "new_sha": "bd5bbac654da7a352b5722e8b163855cd994080bcfd85ae85d9486a446cb5e3e",
+  "parameters_added": 768,
+  "val": {
+    "pure": 0.44878451585628765,
+    "old": 0.6681463831800992,
+    "new": 0.641949897296452,
+    "old_mae": 0.6100840645342527,
+    "new_mae": 0.5978836700844713,
+    "change_pct": -3.920770439400245,
+    "count": 1871520,
+    "revision_blocked": 0.5682513820885018
+  },
+  "test": {
+    "pure": 1.6478304765733163,
+    "old": 1.9129429582169193,
+    "new": 1.8139535218345086,
+    "old_mae": 1.1185193381346241,
+    "new_mae": 1.094544794237051,
+    "change_pct": -5.17471971431287,
+    "count": 1871520,
+    "revision_blocked": 1.9515440006944136
+  },
+  "judge": "improved"
+}
