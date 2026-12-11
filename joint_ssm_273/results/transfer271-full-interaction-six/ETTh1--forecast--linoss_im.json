@@ -1,0 +1,48 @@
+{
+  "dataset": "ETTh1",
+  "graph_sha": "a2492e4e00fa8e159fc57bac45f834733f6125194921af3c6d251809d1a8bee7",
+  "task": "forecast",
+  "core": "linoss_im",
+  "seed": 2021,
+  "pure_sha": "623a3ef602716dcfbeb1433e137e614dceaf732567289286040cb07039810ab0",
+  "old_sha": "4c0d38a7b8ad5362b9f1d78ce3602bce245ed89e6d74f1a5e209ed55c2de9771",
+  "new_sha": "b81f18bbfc3faf7ab38bcd14a7637db0d16efdcc1c38d1baeceeb49f215d4373",
+  "parameters_added": 768,
+  "val": {
+    "pure": 0.908363303608551,
+    "old": 0.9513466396913641,
+    "new": 0.9500779906799595,
+    "old_mae": 0.6774107107762192,
+    "new_mae": 0.6766255403504237,
+    "change_pct": -0.13335297130142587,
+    "count": 1871520,
+    "revision_blocked": 0.9536274978467117
+  },
+  "test": {
+    "pure": 0.6959825225324504,
+    "old": 0.7996600249399602,
+    "new": 0.7987727158111754,
+    "old_mae": 0.7144690942744861,
+    "new_mae": 0.7139447512305398,
+    "change_pct": -0.11096079597719966,
+    "count": 1871520,
+    "revision_blocked": 0.8106334243623282
+  },
+  "judge": "inconclusive",
+  "interaction": "e_plus_r_plus_e_times_r",
+  "additive": {
+    "sha": "44cdc7c40faf2e4d1e9e3e066fc47fa2daf8f3d4948597fcd07bdd2d41b16d94",
+    "same_full_initialization": true,
+    "val": {
+      "mse": 0.9495975267462183,
+      "mae": 0.6764980685801589,
+      "full_change_pct": 0.050596586470419425
+    },
+    "test": {
+      "mse": 0.8021908250514721,
+      "mae": 0.7161772333863871,
+      "full_change_pct": -0.42609677567396753
+    }
+  },
+  "product": null
+}
