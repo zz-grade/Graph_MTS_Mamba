@@ -1,0 +1,32 @@
+{
+  "dataset": "ETTm1",
+  "graph_sha": "71ef17f8eb99908004a52796aae888267c48dec234dd0315e1b424fe683e21c6",
+  "task": "impute",
+  "core": "linoss_im",
+  "seed": 2021,
+  "pure_sha": "63e4c2d8a89cac8a1c49f21bc3b5c505c3842d80910873cf517f33e90dbafb73",
+  "old_sha": "a7acaf11dd8fd703db683f81ba6769679d658ae83c15860b70ad3ba9a6400eae",
+  "new_sha": "c3296e728843b79e75eaaf833433ff9ce5fc58d45751340de52fce09de9164ad",
+  "parameters_added": 768,
+  "val": {
+    "pure": 0.15041961004475124,
+    "old": 0.09768845164343426,
+    "new": 0.09519122965087239,
+    "old_mae": 0.1810452085981254,
+    "new_mae": 0.1792914552303009,
+    "change_pct": -2.5563123895921747,
+    "count": 1919400,
+    "revision_blocked": 0.20538331410813446
+  },
+  "test": {
+    "pure": 0.08189037454006251,
+    "old": 0.04599086345728601,
+    "new": 0.0441140053787482,
+    "old_mae": 0.15017570501699537,
+    "new_mae": 0.14660617610810017,
+    "change_pct": -4.080936815376257,
+    "count": 1919400,
+    "revision_blocked": 0.14225246156131907
+  },
+  "judge": "improved"
+}
