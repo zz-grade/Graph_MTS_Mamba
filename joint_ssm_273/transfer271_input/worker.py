@@ -11,6 +11,8 @@ ROOT=Path(__file__).resolve().parent
 SRC=ROOT/"src"
 sys.path[:0]=[str(SRC),str(ROOT.parent/"triplet271-1208/src/joint_ssm_273")]
 name,task,kind,arm=sys.argv[1:]
+if arm=="scalar_history" and task!="forecast":
+    raise ValueError("scalar_history was implemented for forecasting")
 case=ROOT/"runs"/name/task/kind/arm
 os.environ["ETT_RUN_DIR"]=str(case)
 os.environ["ETT_DATA_DIR"]=str(ROOT/"raw")
@@ -98,7 +100,10 @@ if name=="ETTh2":
     assert native_hash==published, "ETTh2 native initial weights differ from the design run"
 print(name,task,kind,arm,"TRAIN starts",flush=True)
 if arm!="pure":
-    from input271 import fit
+    if arm=="scalar_history":
+        from scalar_history import fit
+    else:
+        from input271 import fit
     assert settings["graph_mode"]=="frozen271" and settings["writeback"]=="271_per_variable_input_embedding"
     if task=="forecast":
         epoch=forecast.run_epoch
