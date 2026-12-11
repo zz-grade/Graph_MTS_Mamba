@@ -1,0 +1,32 @@
+{
+  "dataset": "ETTm1",
+  "graph_sha": "71ef17f8eb99908004a52796aae888267c48dec234dd0315e1b424fe683e21c6",
+  "task": "impute",
+  "core": "lrc_real",
+  "seed": 2021,
+  "pure_sha": "9e458d14b298d8b4e37f54dd657b1183bfde79b19373bed6c228666fa97fed65",
+  "old_sha": "1d718fa9aa1335e18277b276072f334f7662e0a8564614f1f52e076fe2f171e2",
+  "new_sha": "b4d8738c8c49f769f7b31b1789affdbde2129a83d2833842afaa5e061b734290",
+  "parameters_added": 768,
+  "val": {
+    "pure": 0.14932793599962904,
+    "old": 0.10508429466916157,
+    "new": 0.09768383912394774,
+    "old_mae": 0.1894874274615528,
+    "new_mae": 0.1820063888709899,
+    "change_pct": -7.042399217231077,
+    "count": 1919400,
+    "revision_blocked": 0.20260077597530318
+  },
+  "test": {
+    "pure": 0.09059028346143355,
+    "old": 0.05013339850046058,
+    "new": 0.04672675708807847,
+    "old_mae": 0.1568105198195934,
+    "new_mae": 0.1502321528790285,
+    "change_pct": -6.795153558861189,
+    "count": 1919400,
+    "revision_blocked": 0.1676885100755193
+  },
+  "judge": "improved"
+}
