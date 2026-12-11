@@ -1,0 +1,32 @@
+{
+  "dataset": "ETTh1",
+  "graph_sha": "a2492e4e00fa8e159fc57bac45f834733f6125194921af3c6d251809d1a8bee7",
+  "task": "forecast",
+  "core": "mamba2",
+  "seed": 2021,
+  "pure_sha": "42889c736692d740516278d3354604505002a4200ca989e78d114d17abdbe627",
+  "old_sha": "3d59c84499f17804517767c0c1efe1f63ebcb760e5c84e821c280cb81edbbb6f",
+  "new_sha": "23919afd52b9c78fba69a19cb634adf7425a53d995857e19718cd971e465937b",
+  "parameters_added": 768,
+  "val": {
+    "pure": 1.0148586415056784,
+    "old": 1.0308677550481724,
+    "new": 1.0326705010381538,
+    "old_mae": 0.7075014580650802,
+    "new_mae": 0.7070659844115491,
+    "change_pct": 0.17487655241454902,
+    "count": 1871520,
+    "revision_blocked": 1.034813473522816
+  },
+  "test": {
+    "pure": 0.9980552653428129,
+    "old": 1.0688292375079884,
+    "new": 1.0503034545738557,
+    "old_mae": 0.8126613881775985,
+    "new_mae": 0.8032758776185555,
+    "change_pct": -1.7332780844699025,
+    "count": 1871520,
+    "revision_blocked": 1.0518318509965765
+  },
+  "judge": "inconclusive"
+}
