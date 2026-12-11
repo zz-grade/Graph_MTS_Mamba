@@ -1,0 +1,52 @@
+{
+  "dataset": "ETTh2",
+  "task": "forecast",
+  "core": "mamba2",
+  "seed": 2021,
+  "design_commit": "538f90b5634853b8f9ec18f5f4cb573bd5540ab1",
+  "graph_sha": "deb6da6b561f1e52d16eba64574291553c467b8222983dc3897e724efe0f1b3c",
+  "pure_sha": "24c3b9d5c648949a9b038a142e0156a9e561f72a0f695806e822e90033913df1",
+  "memory_sha": "9eedb891cceedfd4eeb215cbbc7454dc28b264d9b775dc5724a8fcb3b188bf58",
+  "full_sha": "be20c7a1548994df8d0ff4bf388749542e027f7406cfb67c0c7e2ba10c211141",
+  "general_sha": "ac61e810620fb9c97ea03c65fd90fbce556f7cd7c97c2f9e0e93f41d687f6e7f",
+  "best_epoch": 11,
+  "epochs": 21,
+  "val": {
+    "pure": {
+      "mse": 0.7277074619209448,
+      "mae": 0.6692495312523421
+    },
+    "memory": {
+      "mse": 0.7610845830342815,
+      "mae": 0.6875605028000924
+    },
+    "full": {
+      "mse": 0.6732784359302587,
+      "mae": 0.6464026240979898
+    },
+    "general": {
+      "mse": 0.6619904910928779,
+      "mae": 0.6339365838941879
+    },
+    "count": 1871520
+  },
+  "test": {
+    "pure": {
+      "mse": 1.9763557700881758,
+      "mae": 1.0992114206932289
+    },
+    "memory": {
+      "mse": 1.8698160193052225,
+      "mae": 1.070262672542549
+    },
+    "full": {
+      "mse": 1.2848345877600806,
+      "mae": 0.9100174589460445
+    },
+    "general": {
+      "mse": 1.5739110260235176,
+      "mae": 0.9913699051313238
+    },
+    "count": 1871520
+  }
+}
