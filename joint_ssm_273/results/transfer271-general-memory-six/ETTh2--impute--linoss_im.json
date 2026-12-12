@@ -1,0 +1,52 @@
+{
+  "dataset": "ETTh2",
+  "task": "impute",
+  "core": "linoss_im",
+  "seed": 2021,
+  "design_commit": "538f90b5634853b8f9ec18f5f4cb573bd5540ab1",
+  "graph_sha": "deb6da6b561f1e52d16eba64574291553c467b8222983dc3897e724efe0f1b3c",
+  "pure_sha": "cd6576e72f52ced182686eba6a22ac8f2a6052b100f5731ad0c0f86cec42c203",
+  "memory_sha": "3b8a9aef6c88e0c60c649fbee32b7d3c29f1a22d5df73522701bae8c0dd4a392",
+  "full_sha": "b6a7d91b48c8e57aaa5bb2ece1468de2e9c170e62e2dd622b29595f330cc8a4a",
+  "general_sha": "c22390e67012617c2dd1961a40bb37433a8bf1a536d5f129dbc7947b70bfe194",
+  "best_epoch": 12,
+  "epochs": 22,
+  "val": {
+    "pure": {
+      "mse": 0.11955950103521268,
+      "mae": 0.2419019982258328
+    },
+    "memory": {
+      "mse": 0.1095987478904445,
+      "mae": 0.23495777425868974
+    },
+    "full": {
+      "mse": 0.10643395975528722,
+      "mae": 0.23160456158247042
+    },
+    "general": {
+      "mse": 0.10886957770550072,
+      "mae": 0.2358817300925444
+    },
+    "count": 467880
+  },
+  "test": {
+    "pure": {
+      "mse": 0.2570153828800551,
+      "mae": 0.3688643167850625
+    },
+    "memory": {
+      "mse": 0.24666355515291302,
+      "mae": 0.36862435735735455
+    },
+    "full": {
+      "mse": 0.25790674933238744,
+      "mae": 0.3899361268031946
+    },
+    "general": {
+      "mse": 0.2598409125714354,
+      "mae": 0.3850491002039404
+    },
+    "count": 467880
+  }
+}
