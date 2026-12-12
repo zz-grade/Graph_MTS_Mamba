@@ -1,0 +1,1502 @@
+[
+  {
+    "core": "linoss_im",
+    "dataset": "JapaneseVowels",
+    "dense_trainable": 432736,
+    "fixed": 3,
+    "frozen271": {
+      "accuracy": 0.972972972972973,
+      "correct": 360,
+      "loss": 0.08098237961530685,
+      "n": 370
+    },
+    "groups": 8,
+    "harmed": 1,
+    "pure": {
+      "accuracy": 0.972972972972973,
+      "correct": 360,
+      "loss": 0.07970986515283585,
+      "n": 370
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9783783783783784,
+        "correct": 362,
+        "loss": 0.06916025280952454,
+        "n": 370
+      },
+      "best_epoch": 19,
+      "config": "b2c05a012d303c3b802506fe5c4bd9a67af8b9f1e6c3cfcafd845866a139b5da",
+      "data": {
+        "TEST": "41760aefffc8e4dd221ae33954ddbab2df8c15fd66ca0efe08b744e962311ac2",
+        "TRAIN": "72736f735163ce25d1dab5566a1115254601642db12c3b72b3ca5f49aafc95be"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 29,
+      "frozen_state": "dff316a39aee30600c80dc882c5a9989e38af6d11194e98866642b1ddbc6b976",
+      "graph": "b8aaf894ab214ddd0eb3dba0c813276c149f9d8e2b2ac1789afe97b117055909",
+      "initial": "18c16c62c9d61975047451040c9a708ea7bc3f339ea563b3e7adc73c3a3f51a3",
+      "kind": "linoss_im",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 210664,
+      "parent_best_epoch": 66,
+      "parent_checkpoint": "2ca346eac5bb8ee2c2b73bbd0c4559cc7b73489d8fcaf732196052c56eee3a46",
+      "protocol": "303-271matched-r32-27",
+      "seed": 0,
+      "sha256": "f0a308dd5a0921fef0daf4e2afaf6632841a718f30df80fc1e74afe5659bcd24",
+      "source": "231de696ea0a434933c9f1638a56936662c9c88b1c47b1ac6751b03a6429b819",
+      "trainable": 186976,
+      "training_flow": 0,
+      "whole_init": "e7a630ead9c482c8ea449b897d1ae6c6c317c722c4ee76f87dcc2817a6cb7085"
+    },
+    "seed": 0
+  },
+  {
+    "core": "lrc_real",
+    "dataset": "JapaneseVowels",
+    "dense_trainable": 432736,
+    "fixed": 0,
+    "frozen271": {
+      "accuracy": 0.9432432432432433,
+      "correct": 349,
+      "loss": 0.26106277108192444,
+      "n": 370
+    },
+    "groups": 8,
+    "harmed": 0,
+    "pure": {
+      "accuracy": 0.9432432432432433,
+      "correct": 349,
+      "loss": 0.26179662346839905,
+      "n": 370
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9432432432432433,
+        "correct": 349,
+        "loss": 0.26125189661979675,
+        "n": 370
+      },
+      "best_epoch": 3,
+      "config": "141de58fef011c5ae1a8e4e4965e0bfae3b6967a4cebb3ef1e0f5b345d72f1aa",
+      "data": {
+        "TEST": "41760aefffc8e4dd221ae33954ddbab2df8c15fd66ca0efe08b744e962311ac2",
+        "TRAIN": "72736f735163ce25d1dab5566a1115254601642db12c3b72b3ca5f49aafc95be"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 13,
+      "frozen_state": "28ca8533903074be9939a73e2a58f8b743fe724ecca81553accb22762ae4afb7",
+      "graph": "b8aaf894ab214ddd0eb3dba0c813276c149f9d8e2b2ac1789afe97b117055909",
+      "initial": "e0497350c4e99d22683cd57501d5d232c283d2faadc3f90db845047e57f7e6ef",
+      "kind": "lrc_real",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 228072,
+      "parent_best_epoch": 46,
+      "parent_checkpoint": "16fc59bc6ecf10bd97efdf2bfd657e652da8d9f8fba87143862b87c652b189ac",
+      "protocol": "303-271matched-r32-27",
+      "seed": 0,
+      "sha256": "079643b9de5844267c2a6e8511ec91e23a25404e1acd13938a3a382b8b7bdde6",
+      "source": "d3c404174864b299c5579f96c59069bd47d97a60e2a2dbf9237517f5e3f3940c",
+      "trainable": 186976,
+      "training_flow": 0,
+      "whole_init": "b70fc215be0466caacc43d8b8e6216ddacb9c0fe140eaac44140da808a65dd22"
+    },
+    "seed": 0
+  },
+  {
+    "core": "lru",
+    "dataset": "JapaneseVowels",
+    "dense_trainable": 432736,
+    "fixed": 0,
+    "frozen271": {
+      "accuracy": 0.9891891891891892,
+      "correct": 366,
+      "loss": 0.0415768101811409,
+      "n": 370
+    },
+    "groups": 8,
+    "harmed": 0,
+    "pure": {
+      "accuracy": 0.9891891891891892,
+      "correct": 366,
+      "loss": 0.04127351567149162,
+      "n": 370
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9891891891891892,
+        "correct": 366,
+        "loss": 0.04130622372031212,
+        "n": 370
+      },
+      "best_epoch": 1,
+      "config": "867e513c48a3bf6e75f474ed82f57896ce4896adebcfee625543fc2390426330",
+      "data": {
+        "TEST": "41760aefffc8e4dd221ae33954ddbab2df8c15fd66ca0efe08b744e962311ac2",
+        "TRAIN": "72736f735163ce25d1dab5566a1115254601642db12c3b72b3ca5f49aafc95be"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 11,
+      "frozen_state": "91e92e79cc23e271b9bbc317ce78a7272715f7d2049ac7f3d69904935323a42c",
+      "graph": "b8aaf894ab214ddd0eb3dba0c813276c149f9d8e2b2ac1789afe97b117055909",
+      "initial": "9f555355d9b7ea1c25d913322787a24b7e5d03a3efa8abcb60f3288a72b476c7",
+      "kind": "lru",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 260072,
+      "parent_best_epoch": 84,
+      "parent_checkpoint": "533862a55e03bc776b78b67cf4e5b4bf5f5da3739393a56488512686991df06b",
+      "protocol": "303-271matched-r32-27",
+      "seed": 0,
+      "sha256": "369f4d5e65ea835feaf5f98da298cd21eb5f353fbb5a8c1623128a127bad43b9",
+      "source": "a36d2d039837fc8e7b4c559c159c1a85c7e60f60c0d0ebd33d10557bcb351b98",
+      "trainable": 186976,
+      "training_flow": 0,
+      "whole_init": "688d8359536ca7a6ac7adaf8cf1ba0aebbd5638b6938411a3fa476e8be94dfe6"
+    },
+    "seed": 0
+  },
+  {
+    "core": "mamba2",
+    "dataset": "JapaneseVowels",
+    "dense_trainable": 432736,
+    "fixed": 0,
+    "frozen271": {
+      "accuracy": 0.981081081081081,
+      "correct": 363,
+      "loss": 0.07215235382318497,
+      "n": 370
+    },
+    "groups": 8,
+    "harmed": 0,
+    "pure": {
+      "accuracy": 0.981081081081081,
+      "correct": 363,
+      "loss": 0.06912710517644882,
+      "n": 370
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.981081081081081,
+        "correct": 363,
+        "loss": 0.06912057846784592,
+        "n": 370
+      },
+      "best_epoch": 1,
+      "config": "57c4764c2aae61a52dd6e90de38e1980d943617f0f00a0c996c9f42071a8b771",
+      "data": {
+        "TEST": "41760aefffc8e4dd221ae33954ddbab2df8c15fd66ca0efe08b744e962311ac2",
+        "TRAIN": "72736f735163ce25d1dab5566a1115254601642db12c3b72b3ca5f49aafc95be"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 11,
+      "frozen_state": "5cf38130a033a8f4c8ebbc6f608ec2be8412bbb41b0166af4679d3e235a6b149",
+      "graph": "b8aaf894ab214ddd0eb3dba0c813276c149f9d8e2b2ac1789afe97b117055909",
+      "initial": "cc8985b7c6ae930d16b87923906729aa9245f6830fcf7bd79659e295a2638a55",
+      "kind": "mamba2",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 311936,
+      "parent_best_epoch": 17,
+      "parent_checkpoint": "8f870ca75fd13efd9f04cdebc2001973f9e0f7edcb973094b6dc2bc33ca11b9b",
+      "protocol": "303-271matched-r32-27",
+      "seed": 0,
+      "sha256": "ea14739695e74199f14b4ef28093290d0dd6da770859110c80eaabf87616cfd0",
+      "source": "3ba961b1ca98db493089baff73bdeedece39969715e1a70c761819804352fde4",
+      "trainable": 186976,
+      "training_flow": 0,
+      "whole_init": "34daf7b2b0a9d689e3c6dbd96c11b5d9c48dd21eabc73d5f4a67e3860306c890"
+    },
+    "seed": 0
+  },
+  {
+    "core": "mamba3",
+    "dataset": "JapaneseVowels",
+    "dense_trainable": 432736,
+    "fixed": 0,
+    "frozen271": {
+      "accuracy": 0.9594594594594594,
+      "correct": 355,
+      "loss": 0.1368449628353119,
+      "n": 370
+    },
+    "groups": 8,
+    "harmed": 0,
+    "pure": {
+      "accuracy": 0.9594594594594594,
+      "correct": 355,
+      "loss": 0.1357479840517044,
+      "n": 370
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9594594594594594,
+        "correct": 355,
+        "loss": 0.13592632114887238,
+        "n": 370
+      },
+      "best_epoch": 1,
+      "config": "39cace8132b9bacaddb97e01acdd12a0d4d887141f128709de48c6ea8e9e2ed1",
+      "data": {
+        "TEST": "41760aefffc8e4dd221ae33954ddbab2df8c15fd66ca0efe08b744e962311ac2",
+        "TRAIN": "72736f735163ce25d1dab5566a1115254601642db12c3b72b3ca5f49aafc95be"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 11,
+      "frozen_state": "6293017f9135f7f58a5f538645eef9ec7cf440a54b20e0457974c2eddbbb0b72",
+      "graph": "b8aaf894ab214ddd0eb3dba0c813276c149f9d8e2b2ac1789afe97b117055909",
+      "initial": "581564b3394e23f17d62432f43b275badd75de395e532f83e26e49abfa7772a7",
+      "kind": "mamba3",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 315000,
+      "parent_best_epoch": 28,
+      "parent_checkpoint": "1e9a01236b2797accff98c18478888d09ef802a14080ac0f72f30b4ea0d93ffd",
+      "protocol": "303-271matched-r32-27",
+      "seed": 0,
+      "sha256": "9ee2a870c01ef13170c899242b69fbff8ff0b724ef11be83672409ead0d78b73",
+      "source": "69701a852647cab1c231b71814e83bd793d7f8acff68fd99d1a0ba7f2e54b3c7",
+      "trainable": 186976,
+      "training_flow": 0,
+      "whole_init": "eccb444c95267dc0278cb6f3f4243f2ff5631fa7663c6114fb92e5107dfa56c8"
+    },
+    "seed": 0
+  },
+  {
+    "core": "linoss_im",
+    "dataset": "JapaneseVowels",
+    "dense_trainable": 432736,
+    "fixed": 0,
+    "frozen271": {
+      "accuracy": 0.9675675675675676,
+      "correct": 358,
+      "loss": 0.128889799118042,
+      "n": 370
+    },
+    "groups": 8,
+    "harmed": 0,
+    "pure": {
+      "accuracy": 0.9675675675675676,
+      "correct": 358,
+      "loss": 0.13017354905605316,
+      "n": 370
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9675675675675676,
+        "correct": 358,
+        "loss": 0.12913255393505096,
+        "n": 370
+      },
+      "best_epoch": 2,
+      "config": "6a1899e20e89a298fed661521531ffc4076fb4cdc7c1377def74354dc79f35d1",
+      "data": {
+        "TEST": "41760aefffc8e4dd221ae33954ddbab2df8c15fd66ca0efe08b744e962311ac2",
+        "TRAIN": "72736f735163ce25d1dab5566a1115254601642db12c3b72b3ca5f49aafc95be"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 12,
+      "frozen_state": "bcd0b38f05c0685b2e2b8b2e704fd43fecbf29220cc8d7c4d78b316f0dc943c0",
+      "graph": "b8aaf894ab214ddd0eb3dba0c813276c149f9d8e2b2ac1789afe97b117055909",
+      "initial": "438174ce35093308df5f9350194187e82e3f7485a9002a7b218b12cee5fd142a",
+      "kind": "linoss_im",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 210664,
+      "parent_best_epoch": 39,
+      "parent_checkpoint": "29ae0a01603f12c61590a5f090ff6cb8d35585b5f37e40078d3eb426ecfe39e6",
+      "protocol": "303-271matched-r32-27",
+      "seed": 1,
+      "sha256": "67d678a841757272280a5eeccf802e36d6970eb70b5e4bc188cc2150c4dde205",
+      "source": "0b6987cfcd22a976f5c6222cc82e4945f1f062aaa1ab4c9c1cd3e23b425d08d6",
+      "trainable": 186976,
+      "training_flow": 1,
+      "whole_init": "b3ce6c4a9bbf576ebcfc8adec7283c9e8f61503a8330685697b8ce831e61b628"
+    },
+    "seed": 1
+  },
+  {
+    "core": "lrc_real",
+    "dataset": "JapaneseVowels",
+    "dense_trainable": 432736,
+    "fixed": 7,
+    "frozen271": {
+      "accuracy": 0.9432432432432433,
+      "correct": 349,
+      "loss": 0.2719980776309967,
+      "n": 370
+    },
+    "groups": 8,
+    "harmed": 7,
+    "pure": {
+      "accuracy": 0.9405405405405406,
+      "correct": 348,
+      "loss": 0.2992308735847473,
+      "n": 370
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9432432432432433,
+        "correct": 349,
+        "loss": 0.2943917512893677,
+        "n": 370
+      },
+      "best_epoch": 3,
+      "config": "c0dddd748c8affc39ed0c31bc00ec9fd6abda325b74557a713d105a6b7e7d5e7",
+      "data": {
+        "TEST": "41760aefffc8e4dd221ae33954ddbab2df8c15fd66ca0efe08b744e962311ac2",
+        "TRAIN": "72736f735163ce25d1dab5566a1115254601642db12c3b72b3ca5f49aafc95be"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 13,
+      "frozen_state": "84c216655b31ef3ff89ba4aabe80654f1fca7336351d13e3360993e29ef18434",
+      "graph": "b8aaf894ab214ddd0eb3dba0c813276c149f9d8e2b2ac1789afe97b117055909",
+      "initial": "8b18c63d48ccb3a15dfc97b3c234cc5dec988ee2bfc41319d3d9864c3a43a4bc",
+      "kind": "lrc_real",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 228072,
+      "parent_best_epoch": 37,
+      "parent_checkpoint": "50678da81f8aa7c9a962a3daef99201074595bcf745e4dd59b9b8e4ffca00925",
+      "protocol": "303-271matched-r32-27",
+      "seed": 1,
+      "sha256": "9b3f8331e769dbd43228f6f1aaa019721b9d9199b4d84f979dcc8f700d548366",
+      "source": "5ca1f4a4467340254be76713dab45c3aef9b7258f45b5d6c325eb0597693ac3a",
+      "trainable": 186976,
+      "training_flow": 1,
+      "whole_init": "f2e739a3d1b96aa560e1adc225df7095e958ef1d268a711c76068232c75be960"
+    },
+    "seed": 1
+  },
+  {
+    "core": "lru",
+    "dataset": "JapaneseVowels",
+    "dense_trainable": 432736,
+    "fixed": 2,
+    "frozen271": {
+      "accuracy": 0.981081081081081,
+      "correct": 363,
+      "loss": 0.08818589895963669,
+      "n": 370
+    },
+    "groups": 8,
+    "harmed": 2,
+    "pure": {
+      "accuracy": 0.981081081081081,
+      "correct": 363,
+      "loss": 0.0883878841996193,
+      "n": 370
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.981081081081081,
+        "correct": 363,
+        "loss": 0.08573634177446365,
+        "n": 370
+      },
+      "best_epoch": 9,
+      "config": "92953de8300445717ecc828d89bc5469510a883f0aeb76507189835f4f1dac6d",
+      "data": {
+        "TEST": "41760aefffc8e4dd221ae33954ddbab2df8c15fd66ca0efe08b744e962311ac2",
+        "TRAIN": "72736f735163ce25d1dab5566a1115254601642db12c3b72b3ca5f49aafc95be"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 19,
+      "frozen_state": "dcfd3370bf51d9975339c35c75ecacfb149182288e2464d20456c36e11808842",
+      "graph": "b8aaf894ab214ddd0eb3dba0c813276c149f9d8e2b2ac1789afe97b117055909",
+      "initial": "8a381d7d7c378452cf217bc09deb73dd0d72088c384bda0676b53ad2bd426acf",
+      "kind": "lru",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 260072,
+      "parent_best_epoch": 23,
+      "parent_checkpoint": "300d10fb363b0b1358b60ce57f4b3f245b977841f0bea3ec4d8287a50081ea46",
+      "protocol": "303-271matched-r32-27",
+      "seed": 1,
+      "sha256": "7deb1a6dc23619bce0cd4fd952afc8047aab6fd111a74caef1abd31ad771e16b",
+      "source": "7e655aea4cdfff0ad6a0be563bf8d4a0f8fa37fb82130f718d8bcca72e63dad2",
+      "trainable": 186976,
+      "training_flow": 1,
+      "whole_init": "ce64d8d658eaacee7f2ae038bf6cfd290e14373e5d8b7ef33e0c67b4a0975b12"
+    },
+    "seed": 1
+  },
+  {
+    "core": "mamba2",
+    "dataset": "JapaneseVowels",
+    "dense_trainable": 432736,
+    "fixed": 2,
+    "frozen271": {
+      "accuracy": 0.972972972972973,
+      "correct": 360,
+      "loss": 0.07786509394645691,
+      "n": 370
+    },
+    "groups": 8,
+    "harmed": 1,
+    "pure": {
+      "accuracy": 0.972972972972973,
+      "correct": 360,
+      "loss": 0.07623213529586792,
+      "n": 370
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9756756756756757,
+        "correct": 361,
+        "loss": 0.07987985759973526,
+        "n": 370
+      },
+      "best_epoch": 8,
+      "config": "cb5ef7c23760aaeebe602407d2753872151c3627de86b03f70a557a1e2d157a4",
+      "data": {
+        "TEST": "41760aefffc8e4dd221ae33954ddbab2df8c15fd66ca0efe08b744e962311ac2",
+        "TRAIN": "72736f735163ce25d1dab5566a1115254601642db12c3b72b3ca5f49aafc95be"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 18,
+      "frozen_state": "befc1a8878dbd218fede6d0c984e7ffb78e3fddb7587de2d411f040442160c0c",
+      "graph": "b8aaf894ab214ddd0eb3dba0c813276c149f9d8e2b2ac1789afe97b117055909",
+      "initial": "baa085482618c88cd57b938397dfd51b1f81ce4973b236c5d71dd35a40905de6",
+      "kind": "mamba2",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 311936,
+      "parent_best_epoch": 45,
+      "parent_checkpoint": "856400bd403e2a8955b47534e7d74721d112949793df1ebd94f8b19aaa04b73a",
+      "protocol": "303-271matched-r32-27",
+      "seed": 1,
+      "sha256": "abd95e795af5f24f43a40158c0f3e2d78ac1affe8998be76d09ba2284fc29af1",
+      "source": "361581b55f079361f058be9018e04f150661cce9f4c087375a8744bdc2e926b3",
+      "trainable": 186976,
+      "training_flow": 1,
+      "whole_init": "34f45a2e872564720c65269ce9fca1570d150c1f4e70603d6730689cee33efcb"
+    },
+    "seed": 1
+  },
+  {
+    "core": "mamba3",
+    "dataset": "JapaneseVowels",
+    "dense_trainable": 432736,
+    "fixed": 1,
+    "frozen271": {
+      "accuracy": 0.9756756756756757,
+      "correct": 361,
+      "loss": 0.07715707272291183,
+      "n": 370
+    },
+    "groups": 8,
+    "harmed": 1,
+    "pure": {
+      "accuracy": 0.9756756756756757,
+      "correct": 361,
+      "loss": 0.07759813219308853,
+      "n": 370
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9756756756756757,
+        "correct": 361,
+        "loss": 0.07760535925626755,
+        "n": 370
+      },
+      "best_epoch": 1,
+      "config": "67c3a6d3104ccd8dcd1f99e6bb8be1ee666c11c74208d52f769b24c5a202fa0a",
+      "data": {
+        "TEST": "41760aefffc8e4dd221ae33954ddbab2df8c15fd66ca0efe08b744e962311ac2",
+        "TRAIN": "72736f735163ce25d1dab5566a1115254601642db12c3b72b3ca5f49aafc95be"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 11,
+      "frozen_state": "0c6b02c52d02da5c69b8e1d286d28d7f8efe1b310cc6f4c25088baf41261aceb",
+      "graph": "b8aaf894ab214ddd0eb3dba0c813276c149f9d8e2b2ac1789afe97b117055909",
+      "initial": "e677eee1c9b8162e0b806646c23c01e833a0e29cf1502447a52abfe9e539abab",
+      "kind": "mamba3",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 315000,
+      "parent_best_epoch": 29,
+      "parent_checkpoint": "6f2cc519522047857174a62533925d96a6e55fae98cd0b0852704d2ead2cdbd5",
+      "protocol": "303-271matched-r32-27",
+      "seed": 1,
+      "sha256": "81d52855b4685e9bed9c09ad15b2f714a8e679fa18aeba71c71fb138db7d3d23",
+      "source": "9de6f74ffb0a4a829550ef3513205fc640d508e38e9b1a38c38e12e349dc4f51",
+      "trainable": 186976,
+      "training_flow": 1,
+      "whole_init": "c9fdbfef5156527b68febd96dfd0fd5c26e230bf2ddd0694812408a3cb44f63f"
+    },
+    "seed": 1
+  },
+  {
+    "core": "linoss_im",
+    "dataset": "JapaneseVowels",
+    "dense_trainable": 432736,
+    "fixed": 3,
+    "frozen271": {
+      "accuracy": 0.972972972972973,
+      "correct": 360,
+      "loss": 0.07156269997358322,
+      "n": 370
+    },
+    "groups": 8,
+    "harmed": 1,
+    "pure": {
+      "accuracy": 0.9783783783783784,
+      "correct": 362,
+      "loss": 0.07121212780475616,
+      "n": 370
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9783783783783784,
+        "correct": 362,
+        "loss": 0.07084760814905167,
+        "n": 370
+      },
+      "best_epoch": 6,
+      "config": "a88a001ee26b4802426097d728bac5d7db63894e5a3bb43d74d643ca63a807f4",
+      "data": {
+        "TEST": "41760aefffc8e4dd221ae33954ddbab2df8c15fd66ca0efe08b744e962311ac2",
+        "TRAIN": "72736f735163ce25d1dab5566a1115254601642db12c3b72b3ca5f49aafc95be"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 16,
+      "frozen_state": "884a9e3d276cf8a63e5aabcb13c7d0abe647e2c8431a41ebb56cb9aac1d476f4",
+      "graph": "b8aaf894ab214ddd0eb3dba0c813276c149f9d8e2b2ac1789afe97b117055909",
+      "initial": "ea13715b46a97b517faa4e674fb4f1caf5b9fca17c5a4c5ff62419615a025d43",
+      "kind": "linoss_im",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 210664,
+      "parent_best_epoch": 70,
+      "parent_checkpoint": "7abe35b44708a686736e8151b7e2e2bd10c439707e6d62743e6e95aa403bb50a",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2,
+      "sha256": "5cc0be224d8efe17b6cb087c0433aa17102ff4d204077f66298eda77f6fc8b47",
+      "source": "15356ca3ac1033a6884696818069bd933fc4db788f3aa658dc60ae98d3871c94",
+      "trainable": 186976,
+      "training_flow": 2,
+      "whole_init": "022b3ba217de63478b7364a6cc05968b2c372c8ff4faa12833553cccd0957a27"
+    },
+    "seed": 2
+  },
+  {
+    "core": "lrc_real",
+    "dataset": "JapaneseVowels",
+    "dense_trainable": 432736,
+    "fixed": 1,
+    "frozen271": {
+      "accuracy": 0.9513513513513514,
+      "correct": 352,
+      "loss": 0.2300206422805786,
+      "n": 370
+    },
+    "groups": 8,
+    "harmed": 2,
+    "pure": {
+      "accuracy": 0.9486486486486486,
+      "correct": 351,
+      "loss": 0.2503676116466522,
+      "n": 370
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9486486486486486,
+        "correct": 351,
+        "loss": 0.24492891132831573,
+        "n": 370
+      },
+      "best_epoch": 8,
+      "config": "bfc05e8836d8ebdd2d0dfd1ec4304dbc48d30be1a84ee1df393656a2e56318ec",
+      "data": {
+        "TEST": "41760aefffc8e4dd221ae33954ddbab2df8c15fd66ca0efe08b744e962311ac2",
+        "TRAIN": "72736f735163ce25d1dab5566a1115254601642db12c3b72b3ca5f49aafc95be"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 18,
+      "frozen_state": "a773e02c57ecc8fcd11c4fd3247e0257db114ef261673a46d37b3cb7d196473f",
+      "graph": "b8aaf894ab214ddd0eb3dba0c813276c149f9d8e2b2ac1789afe97b117055909",
+      "initial": "371c950d9c5af74ed7cc46898aedd7ecc45fed76254ab7acf3aa651494a84128",
+      "kind": "lrc_real",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 228072,
+      "parent_best_epoch": 41,
+      "parent_checkpoint": "aa153060394dfe16a3e92b03fb81dc8706afa6e0828027d528c07526cf3891ee",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2,
+      "sha256": "f9c6136f7045e9bd6bd1bc6d564f6e9fa8f3b0be431b5eb0645aa8e9ae26e068",
+      "source": "2c0c316c2e3fe28e78b3d3673a157c9c2809b116ac06d0584b5325759e12c8f0",
+      "trainable": 186976,
+      "training_flow": 2,
+      "whole_init": "9079b559ca19fb07a1272009648b1bb44e6a51234e13d9c0fd047eccf69f57ab"
+    },
+    "seed": 2
+  },
+  {
+    "core": "lru",
+    "dataset": "JapaneseVowels",
+    "dense_trainable": 432736,
+    "fixed": 0,
+    "frozen271": {
+      "accuracy": 0.9702702702702702,
+      "correct": 359,
+      "loss": 0.10699456185102463,
+      "n": 370
+    },
+    "groups": 8,
+    "harmed": 0,
+    "pure": {
+      "accuracy": 0.9702702702702702,
+      "correct": 359,
+      "loss": 0.10549887269735336,
+      "n": 370
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9702702702702702,
+        "correct": 359,
+        "loss": 0.10561718791723251,
+        "n": 370
+      },
+      "best_epoch": 1,
+      "config": "d72d7542b5840f99cf17af6418480eeed442c3e56457b8315d013a12639c4f7c",
+      "data": {
+        "TEST": "41760aefffc8e4dd221ae33954ddbab2df8c15fd66ca0efe08b744e962311ac2",
+        "TRAIN": "72736f735163ce25d1dab5566a1115254601642db12c3b72b3ca5f49aafc95be"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 11,
+      "frozen_state": "ebd515250d31fe332e9fba91b83ab4daf8f195c90fb7e1c0c0160e128dab2337",
+      "graph": "b8aaf894ab214ddd0eb3dba0c813276c149f9d8e2b2ac1789afe97b117055909",
+      "initial": "a1ce76218ff7b03ba8e696c2136a15ad9d701fd5cb4f66d3907d1bd945a55dae",
+      "kind": "lru",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 260072,
+      "parent_best_epoch": 40,
+      "parent_checkpoint": "f03888aa9c9e60cf0c20b88acc681b0b0d03f64435c901c94c720297e8afe2c9",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2,
+      "sha256": "7bc977977b74e4bd253679143572039028ba5017128c0d7fb3b638b39bb6525d",
+      "source": "3bed8b12ac5ada17087d3e502145ec62a1b3c0716174be23f068cf1d30c4b351",
+      "trainable": 186976,
+      "training_flow": 2,
+      "whole_init": "d76230378c1684522af8fc867b3c171d32104861d5ad5a59c5de621a4a95447a"
+    },
+    "seed": 2
+  },
+  {
+    "core": "mamba2",
+    "dataset": "JapaneseVowels",
+    "dense_trainable": 432736,
+    "fixed": 1,
+    "frozen271": {
+      "accuracy": 0.9783783783783784,
+      "correct": 362,
+      "loss": 0.05105032026767731,
+      "n": 370
+    },
+    "groups": 8,
+    "harmed": 0,
+    "pure": {
+      "accuracy": 0.981081081081081,
+      "correct": 363,
+      "loss": 0.04975265637040138,
+      "n": 370
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.981081081081081,
+        "correct": 363,
+        "loss": 0.04987439885735512,
+        "n": 370
+      },
+      "best_epoch": 1,
+      "config": "83a754e3bf64da07e270cd1e06f0dd4e981d7b045d6397b6713f64ca77de301a",
+      "data": {
+        "TEST": "41760aefffc8e4dd221ae33954ddbab2df8c15fd66ca0efe08b744e962311ac2",
+        "TRAIN": "72736f735163ce25d1dab5566a1115254601642db12c3b72b3ca5f49aafc95be"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 11,
+      "frozen_state": "1e3a641f8ed588dcb11a4d0076c704a72d3bbf1cdf7cae347c906ba32bf5f6a6",
+      "graph": "b8aaf894ab214ddd0eb3dba0c813276c149f9d8e2b2ac1789afe97b117055909",
+      "initial": "679aea60bed4c5f39cd09104e0430495591ab2d4bae4a829e82be1b66003903f",
+      "kind": "mamba2",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 311936,
+      "parent_best_epoch": 75,
+      "parent_checkpoint": "8bdd5cb36d5bbfd689f227d8ed61cec6f832d45998df4dcde148a5f3ef33012d",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2,
+      "sha256": "2e67aad1e5295f7af2e8ce11c0a7bc6d736e3d0567dcc66032c62650dfbb8e4f",
+      "source": "894b13e1bb933a7eb35ae46238b35f0cb7417d9cd61712570ba8703875d99a30",
+      "trainable": 186976,
+      "training_flow": 2,
+      "whole_init": "8a763422b158337a1387a1de80e976fca35795dd0c81ea8513b361bb46d1d1e4"
+    },
+    "seed": 2
+  },
+  {
+    "core": "mamba3",
+    "dataset": "JapaneseVowels",
+    "dense_trainable": 432736,
+    "fixed": 0,
+    "frozen271": {
+      "accuracy": 0.972972972972973,
+      "correct": 360,
+      "loss": 0.09259193390607834,
+      "n": 370
+    },
+    "groups": 8,
+    "harmed": 0,
+    "pure": {
+      "accuracy": 0.972972972972973,
+      "correct": 360,
+      "loss": 0.09171917289495468,
+      "n": 370
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.972972972972973,
+        "correct": 360,
+        "loss": 0.09182386845350266,
+        "n": 370
+      },
+      "best_epoch": 1,
+      "config": "063d8b0f82aca90d8708dfd842febfc5990cc0ebf39058a613e780cb80d41360",
+      "data": {
+        "TEST": "41760aefffc8e4dd221ae33954ddbab2df8c15fd66ca0efe08b744e962311ac2",
+        "TRAIN": "72736f735163ce25d1dab5566a1115254601642db12c3b72b3ca5f49aafc95be"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 11,
+      "frozen_state": "f9c09dfb7f7eb0573a855e287a1b292ffef2bb0917ec5070d460fb9cdca4ab95",
+      "graph": "b8aaf894ab214ddd0eb3dba0c813276c149f9d8e2b2ac1789afe97b117055909",
+      "initial": "ddeeb87d8a0591b68f9105f83dd1b2308a55503933fb19127e0cc8db21fd5f6f",
+      "kind": "mamba3",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 315000,
+      "parent_best_epoch": 28,
+      "parent_checkpoint": "17379a0a4f4b92d9a410de8bdbdb8937731a406f0348f1a74c254ef9d7da3e73",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2,
+      "sha256": "a09c67d244d9650bf5c310c75cb67c85ea13b8b78565eb0324484e8bbac6517f",
+      "source": "5dad744ad61f541cf3b3ecb5fde05484bc1515383892c5eb946ea9bcf6ef7494",
+      "trainable": 186976,
+      "training_flow": 2,
+      "whole_init": "d5565f5add726058308a1217a2ecf73ae6ab676c255ea79e79f7454ce82eb4f3"
+    },
+    "seed": 2
+  },
+  {
+    "core": "linoss_im",
+    "dataset": "JapaneseVowels",
+    "dense_trainable": 432736,
+    "fixed": 1,
+    "frozen271": {
+      "accuracy": 0.972972972972973,
+      "correct": 360,
+      "loss": 0.09491201490163803,
+      "n": 370
+    },
+    "groups": 8,
+    "harmed": 0,
+    "pure": {
+      "accuracy": 0.972972972972973,
+      "correct": 360,
+      "loss": 0.09414681047201157,
+      "n": 370
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9756756756756757,
+        "correct": 361,
+        "loss": 0.0952349528670311,
+        "n": 370
+      },
+      "best_epoch": 9,
+      "config": "cd38dceb986eec7ea224651ffedd5d573730f95cd5d596b36855d1faca77a865",
+      "data": {
+        "TEST": "41760aefffc8e4dd221ae33954ddbab2df8c15fd66ca0efe08b744e962311ac2",
+        "TRAIN": "72736f735163ce25d1dab5566a1115254601642db12c3b72b3ca5f49aafc95be"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 19,
+      "frozen_state": "7d784f4042d1ad3bdc582b430a32286a7429245a64629b1feee527d74b93a7eb",
+      "graph": "b8aaf894ab214ddd0eb3dba0c813276c149f9d8e2b2ac1789afe97b117055909",
+      "initial": "d4880bc6b047780892f4fdaa25173027e9d30076adfa6f607a7e5326a48b6ac3",
+      "kind": "linoss_im",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 210664,
+      "parent_best_epoch": 100,
+      "parent_checkpoint": "89d085fdefdb9043da22810a515521fdbb2eab475483abf07219b59fa94ac26d",
+      "protocol": "303-271matched-r32-27",
+      "seed": 42,
+      "sha256": "4ec156f8e99fbd0fa053fb217fac43f2eb624be3e73654fded43181e4d5169a7",
+      "source": "c2d41abc93d059f67e522c0c8d36c2c6c76d833ec28b46945e5fe372b7d76313",
+      "trainable": 186976,
+      "training_flow": 42,
+      "whole_init": "7f4ab1d6de88f4a941f72aac6b86a1a899e770498633e454ade77c8ad48aef48"
+    },
+    "seed": 42
+  },
+  {
+    "core": "lrc_real",
+    "dataset": "JapaneseVowels",
+    "dense_trainable": 432736,
+    "fixed": 3,
+    "frozen271": {
+      "accuracy": 0.9540540540540541,
+      "correct": 353,
+      "loss": 0.211131289601326,
+      "n": 370
+    },
+    "groups": 8,
+    "harmed": 1,
+    "pure": {
+      "accuracy": 0.9540540540540541,
+      "correct": 353,
+      "loss": 0.2179434895515442,
+      "n": 370
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9594594594594594,
+        "correct": 355,
+        "loss": 0.21255604922771454,
+        "n": 370
+      },
+      "best_epoch": 4,
+      "config": "42b0730ad57d56400b8d3ba13a1a89b54f67a8113e7030de989d56e15d4845fa",
+      "data": {
+        "TEST": "41760aefffc8e4dd221ae33954ddbab2df8c15fd66ca0efe08b744e962311ac2",
+        "TRAIN": "72736f735163ce25d1dab5566a1115254601642db12c3b72b3ca5f49aafc95be"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 14,
+      "frozen_state": "0154c1f201d1c127236fecda9279097d6ee0d7c0adc7ce4fb01f2c5717bd395b",
+      "graph": "b8aaf894ab214ddd0eb3dba0c813276c149f9d8e2b2ac1789afe97b117055909",
+      "initial": "2ce11091195b1cde550c9d9f82b6d2a9ae21ea8f0a1b9faa7a029fa8ccbe9bf9",
+      "kind": "lrc_real",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 228072,
+      "parent_best_epoch": 44,
+      "parent_checkpoint": "6b55dd586e59402a42067b83b451c2e1c9284fda319ac6e806f243bff5563c5b",
+      "protocol": "303-271matched-r32-27",
+      "seed": 42,
+      "sha256": "dfa5581ff3dfc78fb504526c66239fccbf35a5c1e446fec4fb00efbb1045f0fb",
+      "source": "81ef79bf3e9b28e2c222134d5a9e61adb4fa2c29da8f36d3cbb87011289ab667",
+      "trainable": 186976,
+      "training_flow": 42,
+      "whole_init": "83d6878bd8a3cc3602ff23962cf3a29bf90871f7b6e4f7e236c355caff0a1022"
+    },
+    "seed": 42
+  },
+  {
+    "core": "lru",
+    "dataset": "JapaneseVowels",
+    "dense_trainable": 432736,
+    "fixed": 2,
+    "frozen271": {
+      "accuracy": 0.9918918918918919,
+      "correct": 367,
+      "loss": 0.024261802434921265,
+      "n": 370
+    },
+    "groups": 8,
+    "harmed": 1,
+    "pure": {
+      "accuracy": 0.9864864864864865,
+      "correct": 365,
+      "loss": 0.038774583488702774,
+      "n": 370
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9945945945945946,
+        "correct": 368,
+        "loss": 0.030885135754942894,
+        "n": 370
+      },
+      "best_epoch": 19,
+      "config": "b24552e93e5c3949c23df4aa99742c65bdce9926b27f7ca95136f8a0a7132503",
+      "data": {
+        "TEST": "41760aefffc8e4dd221ae33954ddbab2df8c15fd66ca0efe08b744e962311ac2",
+        "TRAIN": "72736f735163ce25d1dab5566a1115254601642db12c3b72b3ca5f49aafc95be"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 29,
+      "frozen_state": "42a8514f09c18f9a46a07781b08ce9145ea0c222ed444cba8331b3d19c521b5f",
+      "graph": "b8aaf894ab214ddd0eb3dba0c813276c149f9d8e2b2ac1789afe97b117055909",
+      "initial": "c87b018cba95d0ee7cb52a6a135c43e63010420f23aab0e0410fe1dd7e482d5c",
+      "kind": "lru",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 260072,
+      "parent_best_epoch": 85,
+      "parent_checkpoint": "37a8e8abc1eb65187f9170811bad3da62edf16a131c43dcd94166cea7b211ef1",
+      "protocol": "303-271matched-r32-27",
+      "seed": 42,
+      "sha256": "bc17028c6980c7aedadedc49357d00b846eaab43a1d61971073bd55ab7d87d79",
+      "source": "57b6d9de4b64977579149c6cec63ef7ed7a5ad5f355e505e80b6e641e7b59f4c",
+      "trainable": 186976,
+      "training_flow": 42,
+      "whole_init": "27f69094f55efa73f5d2e0b518da74022186e3af2058b6775eb2584623d0ec8a"
+    },
+    "seed": 42
+  },
+  {
+    "core": "mamba2",
+    "dataset": "JapaneseVowels",
+    "dense_trainable": 432736,
+    "fixed": 1,
+    "frozen271": {
+      "accuracy": 0.9837837837837838,
+      "correct": 364,
+      "loss": 0.06579555571079254,
+      "n": 370
+    },
+    "groups": 8,
+    "harmed": 1,
+    "pure": {
+      "accuracy": 0.981081081081081,
+      "correct": 363,
+      "loss": 0.06191727891564369,
+      "n": 370
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9837837837837838,
+        "correct": 364,
+        "loss": 0.07155708223581314,
+        "n": 370
+      },
+      "best_epoch": 8,
+      "config": "6a95edbb3788103251272b235a68814b3b72f0bd967dd8310098cba73d95711e",
+      "data": {
+        "TEST": "41760aefffc8e4dd221ae33954ddbab2df8c15fd66ca0efe08b744e962311ac2",
+        "TRAIN": "72736f735163ce25d1dab5566a1115254601642db12c3b72b3ca5f49aafc95be"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 18,
+      "frozen_state": "dcba041c20ada84779716c9a399a42ae1555aef553ae82f6b4465b53afae8dc1",
+      "graph": "b8aaf894ab214ddd0eb3dba0c813276c149f9d8e2b2ac1789afe97b117055909",
+      "initial": "2611a64c360b879b3fc21dd87553d93ab9b8113f955d0bf22891f2d895958259",
+      "kind": "mamba2",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 311936,
+      "parent_best_epoch": 30,
+      "parent_checkpoint": "b33e1dce862915a9c4ec04c918e42d5b7cd311c5140b6a3437a8e85f5789b6ff",
+      "protocol": "303-271matched-r32-27",
+      "seed": 42,
+      "sha256": "44c916977d8fb13c87a4d2c22490004392a2e33043afaf32ea05ebc7332337be",
+      "source": "577df34a415c867fda182f9237468b8796350e08cb58ac4304b8124a1beda883",
+      "trainable": 186976,
+      "training_flow": 42,
+      "whole_init": "885000643bbc0d5c3261fb351c5327113718ef87b01dd08c3a73f3df0c5935a6"
+    },
+    "seed": 42
+  },
+  {
+    "core": "mamba3",
+    "dataset": "JapaneseVowels",
+    "dense_trainable": 432736,
+    "fixed": 0,
+    "frozen271": {
+      "accuracy": 0.9783783783783784,
+      "correct": 362,
+      "loss": 0.08315182477235794,
+      "n": 370
+    },
+    "groups": 8,
+    "harmed": 1,
+    "pure": {
+      "accuracy": 0.9756756756756757,
+      "correct": 361,
+      "loss": 0.07448103278875351,
+      "n": 370
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9756756756756757,
+        "correct": 361,
+        "loss": 0.07451870292425156,
+        "n": 370
+      },
+      "best_epoch": 1,
+      "config": "d08434210eb6af0d077e9b1b89662e4b7a5134d9429f3c8a4ad4028c5c952295",
+      "data": {
+        "TEST": "41760aefffc8e4dd221ae33954ddbab2df8c15fd66ca0efe08b744e962311ac2",
+        "TRAIN": "72736f735163ce25d1dab5566a1115254601642db12c3b72b3ca5f49aafc95be"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 11,
+      "frozen_state": "d3f3492c87548bc31102c789d385b9ff9377499bf13281769e23edb808c40c12",
+      "graph": "b8aaf894ab214ddd0eb3dba0c813276c149f9d8e2b2ac1789afe97b117055909",
+      "initial": "6e7f87af60e99db70a85f8901d882f557920f69ab348e204aab2d8c560c5addf",
+      "kind": "mamba3",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 315000,
+      "parent_best_epoch": 29,
+      "parent_checkpoint": "b3510ff723bccecd3a8fd5b38e41b0665914a80bc567c6b99e35d7c05ebb29e3",
+      "protocol": "303-271matched-r32-27",
+      "seed": 42,
+      "sha256": "dde6c6fd4292b444201e5fb77d166a18e1075e03f1fb570988529aefdfc9a190",
+      "source": "25529803956371da177e577f9b6cabc503b4dc4dbafb1f27f771bd4e3a1f76d2",
+      "trainable": 186976,
+      "training_flow": 42,
+      "whole_init": "3f733108a5fb70d065748460166e01ff6b27470f6412c7da11f8cc274b0f5bfc"
+    },
+    "seed": 42
+  },
+  {
+    "core": "linoss_im",
+    "dataset": "JapaneseVowels",
+    "dense_trainable": 432736,
+    "fixed": 0,
+    "frozen271": {
+      "accuracy": 0.9756756756756757,
+      "correct": 361,
+      "loss": 0.06914020329713821,
+      "n": 370
+    },
+    "groups": 8,
+    "harmed": 0,
+    "pure": {
+      "accuracy": 0.9756756756756757,
+      "correct": 361,
+      "loss": 0.06854546815156937,
+      "n": 370
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9756756756756757,
+        "correct": 361,
+        "loss": 0.06861016899347305,
+        "n": 370
+      },
+      "best_epoch": 1,
+      "config": "f9493e996ffbb9e87037ec0fabec75c50336a86b7d4636cdf5cb54043bb0c231",
+      "data": {
+        "TEST": "41760aefffc8e4dd221ae33954ddbab2df8c15fd66ca0efe08b744e962311ac2",
+        "TRAIN": "72736f735163ce25d1dab5566a1115254601642db12c3b72b3ca5f49aafc95be"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 11,
+      "frozen_state": "6cf817f7d71a48828de2dbeefc76b8d9c3e5532888ebf33b92fd858e7dd21ee3",
+      "graph": "b8aaf894ab214ddd0eb3dba0c813276c149f9d8e2b2ac1789afe97b117055909",
+      "initial": "e581d459c21a37ba6609766c4932f4674983c63c4a83b02f7320771adf8d274d",
+      "kind": "linoss_im",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 210664,
+      "parent_best_epoch": 54,
+      "parent_checkpoint": "b00b4ef685e1af366baf09eec8b7ec90db252d735b0cdbc151bf72d8135c2696",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2021,
+      "sha256": "5335e6cc237b830d87e2c8bcca8d90c19f0e14c8b6b7a17caf8c7669be5599a3",
+      "source": "8c33b8ce6aa267a0ad85038fe6d4be988d66e068e34b3bb802cb2377f53392be",
+      "trainable": 186976,
+      "training_flow": 2021,
+      "whole_init": "1664a0ed28aa117f742284d86e42a8fa59086ab9c2cea61db0c711cccc3478bc"
+    },
+    "seed": 2021
+  },
+  {
+    "core": "lrc_real",
+    "dataset": "JapaneseVowels",
+    "dense_trainable": 432736,
+    "fixed": 1,
+    "frozen271": {
+      "accuracy": 0.9513513513513514,
+      "correct": 352,
+      "loss": 0.1931448131799698,
+      "n": 370
+    },
+    "groups": 8,
+    "harmed": 0,
+    "pure": {
+      "accuracy": 0.9513513513513514,
+      "correct": 352,
+      "loss": 0.19330322742462158,
+      "n": 370
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9540540540540541,
+        "correct": 353,
+        "loss": 0.19334040582180023,
+        "n": 370
+      },
+      "best_epoch": 3,
+      "config": "cdf02abd698d9cd4d9947b767296a826b6658dfbcf6271ad5606e1f40f9e7464",
+      "data": {
+        "TEST": "41760aefffc8e4dd221ae33954ddbab2df8c15fd66ca0efe08b744e962311ac2",
+        "TRAIN": "72736f735163ce25d1dab5566a1115254601642db12c3b72b3ca5f49aafc95be"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 13,
+      "frozen_state": "d1d1d7f17fc666a02c032b5895831ed018c3d545d645aaf50ae41a2d00363bd9",
+      "graph": "b8aaf894ab214ddd0eb3dba0c813276c149f9d8e2b2ac1789afe97b117055909",
+      "initial": "3a808a66afa6d18f5c059cd60b6dc9f0f05236de2c7d65e6464deae15051ff6a",
+      "kind": "lrc_real",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 228072,
+      "parent_best_epoch": 57,
+      "parent_checkpoint": "0db90a5676fb3a768d38d087fd7c6a8451726036481088e6d4e5363d6b5d59fd",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2021,
+      "sha256": "8ce2f9001ae24f32f419aa21c3af6d68227598cf7909f6537849efaef7dc327d",
+      "source": "b5bb5e88e00c78b25b44fdbf7a6c40b5e652e6c9565fe2f8588652e15d13c7fc",
+      "trainable": 186976,
+      "training_flow": 2021,
+      "whole_init": "3ce3c5fa1b121bc264abd12758ac760b57e637ffe51baf7922f72f23abcf0849"
+    },
+    "seed": 2021
+  },
+  {
+    "core": "lru",
+    "dataset": "JapaneseVowels",
+    "dense_trainable": 432736,
+    "fixed": 0,
+    "frozen271": {
+      "accuracy": 0.9918918918918919,
+      "correct": 367,
+      "loss": 0.04092630371451378,
+      "n": 370
+    },
+    "groups": 8,
+    "harmed": 0,
+    "pure": {
+      "accuracy": 0.9918918918918919,
+      "correct": 367,
+      "loss": 0.040645647794008255,
+      "n": 370
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9918918918918919,
+        "correct": 367,
+        "loss": 0.040704309940338135,
+        "n": 370
+      },
+      "best_epoch": 1,
+      "config": "92d0f6d29ddbecadd14db789617faf51a5966c91251fe52e2783b4885ffb2da0",
+      "data": {
+        "TEST": "41760aefffc8e4dd221ae33954ddbab2df8c15fd66ca0efe08b744e962311ac2",
+        "TRAIN": "72736f735163ce25d1dab5566a1115254601642db12c3b72b3ca5f49aafc95be"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 11,
+      "frozen_state": "d1d872757df0c30d61105587a0a908fbef001e32126bc510e1e9e7c7a1cdf520",
+      "graph": "b8aaf894ab214ddd0eb3dba0c813276c149f9d8e2b2ac1789afe97b117055909",
+      "initial": "7059775737c0b986baf6336ee1a6bd01e06439e987bd30bbd6155c38003faf14",
+      "kind": "lru",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 260072,
+      "parent_best_epoch": 62,
+      "parent_checkpoint": "e3544e894b1eee3c63ba4e6e56522571fe527a2636db8e5d6da113bc6b8f0885",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2021,
+      "sha256": "658e3506beee20acc4e443140129cf693a0bd8c5c460e57dda729eb6f89d40ce",
+      "source": "559a646d499d06c82a98aaa039ad790b44552aad91461ace388252dca7f0f106",
+      "trainable": 186976,
+      "training_flow": 2021,
+      "whole_init": "765341fc4a6bdae005e6e22478040a74b5ba8a304597ce9c5f59d247ea9d8fc4"
+    },
+    "seed": 2021
+  },
+  {
+    "core": "mamba2",
+    "dataset": "JapaneseVowels",
+    "dense_trainable": 432736,
+    "fixed": 1,
+    "frozen271": {
+      "accuracy": 0.9837837837837838,
+      "correct": 364,
+      "loss": 0.06214432790875435,
+      "n": 370
+    },
+    "groups": 8,
+    "harmed": 1,
+    "pure": {
+      "accuracy": 0.9837837837837838,
+      "correct": 364,
+      "loss": 0.061504464596509933,
+      "n": 370
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9837837837837838,
+        "correct": 364,
+        "loss": 0.058053553104400635,
+        "n": 370
+      },
+      "best_epoch": 11,
+      "config": "bd4592af678a1c7f1bc20d05de9a19b5633649067897876004829407b741a65a",
+      "data": {
+        "TEST": "41760aefffc8e4dd221ae33954ddbab2df8c15fd66ca0efe08b744e962311ac2",
+        "TRAIN": "72736f735163ce25d1dab5566a1115254601642db12c3b72b3ca5f49aafc95be"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 21,
+      "frozen_state": "11c5c2ae81c3c031ee82c547aa5c073052510ad239ad29b592cddc7db15abad3",
+      "graph": "b8aaf894ab214ddd0eb3dba0c813276c149f9d8e2b2ac1789afe97b117055909",
+      "initial": "f05d5502a36eccbad0993d023f163b220911407cf1fedfc8a7b788b6c29abd39",
+      "kind": "mamba2",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 311936,
+      "parent_best_epoch": 24,
+      "parent_checkpoint": "36d58d03e64217c712649d776a690dce86f49cb0f2a3983c3c8130af9e233f82",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2021,
+      "sha256": "ba7fc2449244512f98bb9932e5dea57ef19c1ffd214f2c9d788cb565f875d1ae",
+      "source": "349d221cdec804fd7738eb0a7118a399efd0549c2e7afd2e60efc238843bf0ec",
+      "trainable": 186976,
+      "training_flow": 2021,
+      "whole_init": "a49c391b5f0f1359c1325266bcce3b2fdddbf83d0efe94876d4dd8a2746445d8"
+    },
+    "seed": 2021
+  },
+  {
+    "core": "mamba3",
+    "dataset": "JapaneseVowels",
+    "dense_trainable": 432736,
+    "fixed": 0,
+    "frozen271": {
+      "accuracy": 0.9756756756756757,
+      "correct": 361,
+      "loss": 0.11356395483016968,
+      "n": 370
+    },
+    "groups": 8,
+    "harmed": 0,
+    "pure": {
+      "accuracy": 0.9756756756756757,
+      "correct": 361,
+      "loss": 0.11239693313837051,
+      "n": 370
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9756756756756757,
+        "correct": 361,
+        "loss": 0.11272122710943222,
+        "n": 370
+      },
+      "best_epoch": 1,
+      "config": "0b69802b56ef6a9b9fe9db5cc1de74b1a0da9a3c6caf475694d23dc355e620e2",
+      "data": {
+        "TEST": "41760aefffc8e4dd221ae33954ddbab2df8c15fd66ca0efe08b744e962311ac2",
+        "TRAIN": "72736f735163ce25d1dab5566a1115254601642db12c3b72b3ca5f49aafc95be"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 11,
+      "frozen_state": "2eea01e672c27bd2a1d0e7eec3fe9a5248852ef152347a4e8c75950144d1ba01",
+      "graph": "b8aaf894ab214ddd0eb3dba0c813276c149f9d8e2b2ac1789afe97b117055909",
+      "initial": "6a58849f950192b6c3d96d6a4551ef139def7da8dfc54f27d0060462a95d38d3",
+      "kind": "mamba3",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 315000,
+      "parent_best_epoch": 40,
+      "parent_checkpoint": "37341307990069a473ea6d3b783506ddc8b6cecf4a78299994928c09c914b571",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2021,
+      "sha256": "4b3ef8b1e781337484d84dad3813a0cccb9a43a4d5e985c132ca0c757813957d",
+      "source": "9ffed5f921ccd580fa13e98e7a8b0bc983f53bc9c78c81abd68fd9be59e578fb",
+      "trainable": 186976,
+      "training_flow": 2021,
+      "whole_init": "598e15fcd239bcbc765f016979d10ff484e4fb35f1dee12ab2bc2f9e0c6274b0"
+    },
+    "seed": 2021
+  }
+]

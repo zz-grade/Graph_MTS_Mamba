@@ -1,0 +1,827 @@
+[
+  {
+    "arm": "interaction8",
+    "baseline": "63f444d1229beed64597dc11dfffd40ec3b205846a75124b8298927dd79bb158",
+    "best_epoch": 2,
+    "core": "linoss_im",
+    "dataset": "Epilepsy",
+    "epochs": 12,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.8768115942028986,
+      "correct": 121,
+      "loss": 0.4746731221675873,
+      "n": 138
+    },
+    "full_sha": "3d89605fa8c501f831238f272bb0f9752c5dfdb5dc5bfc96199bc1f7c049db1f",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.8768115942028986,
+      "correct": 121,
+      "loss": 0.4746769666671753,
+      "n": 138
+    },
+    "original_sha": "2be32c12e49a57d44df9fc4af8224bb98cb5843dfd43389a3c64af451c8eb4af",
+    "pure": {
+      "accuracy": 0.8768115942028986,
+      "correct": 121,
+      "loss": 0.4760039746761322,
+      "n": 138
+    },
+    "pure_sha": "48bb7d3293076ae9546779c7988c6b66fbf3cf236916fe5f377a98837b1ea89f",
+    "seed": 0
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "bb42768d3bb1c33ab8d18657f99c845cdee4e5d37587e4add3b59fe001675fb9",
+    "best_epoch": 16,
+    "core": "lrc_real",
+    "dataset": "Epilepsy",
+    "epochs": 26,
+    "fixed": 5,
+    "full": {
+      "accuracy": 0.5797101449275363,
+      "correct": 80,
+      "loss": 1.1936264038085938,
+      "n": 138
+    },
+    "full_sha": "a7eb084f04956364012278184ef2e7b8c0bbbba0126fb5352f737c2270bb7e53",
+    "harmed": 3,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.5652173913043478,
+      "correct": 78,
+      "loss": 1.292453408241272,
+      "n": 138
+    },
+    "original_sha": "2542b1d565b2c72292ff7673ad62f6fec43745dead7a4c4977ce145f9b5da510",
+    "pure": {
+      "accuracy": 0.4855072463768116,
+      "correct": 67,
+      "loss": 1.3730717897415161,
+      "n": 138
+    },
+    "pure_sha": "c01b63b6fa9001a20fe63dc111e06f43bed226717b18a04cb49fb02a66229d18",
+    "seed": 0
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "51d973233909a986a12232e311721f6288e6e4be138f0f63a8a59a91da1521a8",
+    "best_epoch": 7,
+    "core": "lru",
+    "dataset": "Epilepsy",
+    "epochs": 17,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.9710144927536232,
+      "correct": 134,
+      "loss": 0.13689179718494415,
+      "n": 138
+    },
+    "full_sha": "a8c1cae0b2c7a697f5879983c8b1251e2827b1b1f290dc98810776f52a99a70e",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9710144927536232,
+      "correct": 134,
+      "loss": 0.1370140165090561,
+      "n": 138
+    },
+    "original_sha": "7b14ba3e1237bc414d1a70b9a956e7b8f2a895888f5111545f325da4432d13bf",
+    "pure": {
+      "accuracy": 0.9710144927536232,
+      "correct": 134,
+      "loss": 0.14631201326847076,
+      "n": 138
+    },
+    "pure_sha": "94420546b3b39541430168ff3bfae02a5fa1226c24d7082a473446365041aaad",
+    "seed": 0
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "5bc71982051035eea12e933d26912b367e579beaefa8220ccd9eac2465c695ce",
+    "best_epoch": 37,
+    "core": "mamba2",
+    "dataset": "Epilepsy",
+    "epochs": 47,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.9710144927536232,
+      "correct": 134,
+      "loss": 0.12844493985176086,
+      "n": 138
+    },
+    "full_sha": "3f78fe6ec62348ff8a4717d14d6310ff96cc6a26efb9dbcccae5bb6f82bfc20e",
+    "harmed": 1,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9782608695652174,
+      "correct": 135,
+      "loss": 0.10777965933084488,
+      "n": 138
+    },
+    "original_sha": "f99492c73e5add2b035b796f3cb0ce8e96044634780a2244a705524e51f47d63",
+    "pure": {
+      "accuracy": 0.9637681159420289,
+      "correct": 133,
+      "loss": 0.17485958337783813,
+      "n": 138
+    },
+    "pure_sha": "f62e43c80b188ec0df339f03b13fe60c14ac71a17d4c6e21768211d5a1024111",
+    "seed": 0
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "523bec15bdd3f7816c8056938291719f3f3c32e482a68117f945b741c0114b84",
+    "best_epoch": 1,
+    "core": "mamba3",
+    "dataset": "Epilepsy",
+    "epochs": 11,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.9420289855072463,
+      "correct": 130,
+      "loss": 0.22380201518535614,
+      "n": 138
+    },
+    "full_sha": "6871474ceb8faa28d1a95225358c4016d0db37d29d12205f942fd2051a329cbd",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9420289855072463,
+      "correct": 130,
+      "loss": 0.22380049526691437,
+      "n": 138
+    },
+    "original_sha": "07eb1ec14512385876e1a00687034d0efa87317003504ec47a317952382492a6",
+    "pure": {
+      "accuracy": 0.9420289855072463,
+      "correct": 130,
+      "loss": 0.22368274629116058,
+      "n": 138
+    },
+    "pure_sha": "839da5ac0eb238da94aa80b679448fa0f89a8b5c4a6f34441660b31198f8efb4",
+    "seed": 0
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "8afed3499aa493be9ed24d239a4e1a19c713cf6c90435d0a4c8336aad8039730",
+    "best_epoch": 50,
+    "core": "linoss_im",
+    "dataset": "Epilepsy",
+    "epochs": 60,
+    "fixed": 11,
+    "full": {
+      "accuracy": 0.9202898550724637,
+      "correct": 127,
+      "loss": 0.240789994597435,
+      "n": 138
+    },
+    "full_sha": "3577753f8af342f1407dffb678cf780857d3673c755dfae7347fea69880c947d",
+    "harmed": 4,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.8695652173913043,
+      "correct": 120,
+      "loss": 0.48821312189102173,
+      "n": 138
+    },
+    "original_sha": "c80c34305c42537b389487e7fb94b378119bb82ab2c7e7d70ada60e2fb823000",
+    "pure": {
+      "accuracy": 0.855072463768116,
+      "correct": 118,
+      "loss": 0.5568952560424805,
+      "n": 138
+    },
+    "pure_sha": "eddddf0e6a8c7620fc217cb4899a58ac17d900c47f1f5e86488070d7887340f0",
+    "seed": 1
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "2fe006cdd028d683b25bc962eb41303f29120093455844ad0caa494a851e14a1",
+    "best_epoch": 49,
+    "core": "lrc_real",
+    "dataset": "Epilepsy",
+    "epochs": 59,
+    "fixed": 3,
+    "full": {
+      "accuracy": 0.8260869565217391,
+      "correct": 114,
+      "loss": 0.5377559065818787,
+      "n": 138
+    },
+    "full_sha": "ac9f132aa4fe8af97de091f70195d35c7a6d243e893bfbd0e4003d6e167c0c4d",
+    "harmed": 6,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.8478260869565217,
+      "correct": 117,
+      "loss": 0.508308470249176,
+      "n": 138
+    },
+    "original_sha": "8caad1bcfb84ead15133ef113380a384df9b14d95d0a2949aabe288cb5a8d404",
+    "pure": {
+      "accuracy": 0.6811594202898551,
+      "correct": 94,
+      "loss": 0.8254950046539307,
+      "n": 138
+    },
+    "pure_sha": "80e2682603995a178b5efdef81bdc008f339549392707e43eea1fbc1a8cc7046",
+    "seed": 1
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "31c979c6615937885527400cf5604b65d8d3ab65fa94d9895184a38de88067d9",
+    "best_epoch": 17,
+    "core": "lru",
+    "dataset": "Epilepsy",
+    "epochs": 27,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.9637681159420289,
+      "correct": 133,
+      "loss": 0.1762637495994568,
+      "n": 138
+    },
+    "full_sha": "9579cd777581c4bb74c152322bf40de9f2bd547bc2ecc0ca76d08cfd124ab2b7",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9637681159420289,
+      "correct": 133,
+      "loss": 0.18254008889198303,
+      "n": 138
+    },
+    "original_sha": "429fa685226cb7d905d6035d05f1e1b22d9b10dea42265ad5da8992161a03028",
+    "pure": {
+      "accuracy": 0.9565217391304348,
+      "correct": 132,
+      "loss": 0.20778483152389526,
+      "n": 138
+    },
+    "pure_sha": "11c0fb940735f969f15c530f071c2e6258321c97826c5ade2209d4d160ba5fbb",
+    "seed": 1
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "cc3ea3ca40a570a1a5ac0ff87e5a083b431e3cda53f13904cbf1d4f92a456ccb",
+    "best_epoch": 10,
+    "core": "mamba2",
+    "dataset": "Epilepsy",
+    "epochs": 20,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.9710144927536232,
+      "correct": 134,
+      "loss": 0.15701088309288025,
+      "n": 138
+    },
+    "full_sha": "7a0d4e3c9cf71e494951db5beaf17ad4e9416167a2c48d7924ff628db33cb7d9",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9710144927536232,
+      "correct": 134,
+      "loss": 0.15720632672309875,
+      "n": 138
+    },
+    "original_sha": "52d06ced2789f59885173a09acb0ddf52f0c47db8b89e8402838b2f24e5ffe9e",
+    "pure": {
+      "accuracy": 0.9710144927536232,
+      "correct": 134,
+      "loss": 0.16128702461719513,
+      "n": 138
+    },
+    "pure_sha": "6843cc458b708a4d510e488f27f8f8b44fd56056007c0583d25dd5ba1136bb8c",
+    "seed": 1
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "5d4c1d088f9f57c6e553b49f4531f1c9cf3ddbb5451660192484c8fd258f8098",
+    "best_epoch": 1,
+    "core": "mamba3",
+    "dataset": "Epilepsy",
+    "epochs": 11,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.9347826086956522,
+      "correct": 129,
+      "loss": 0.25514888763427734,
+      "n": 138
+    },
+    "full_sha": "f2a1627fdaf2ba6c29d63cc8e63e81fe358ec696ead0c7ed44651aa8346a6f2d",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9347826086956522,
+      "correct": 129,
+      "loss": 0.2551479935646057,
+      "n": 138
+    },
+    "original_sha": "9f1236d417c2e03f494791820eb13bb8b90e12802bf0a8f3b154792b0d1e4fd6",
+    "pure": {
+      "accuracy": 0.9347826086956522,
+      "correct": 129,
+      "loss": 0.25486981868743896,
+      "n": 138
+    },
+    "pure_sha": "84fbece8180cec4853117b4da45d9e338b3854d5da8dad600d8bd6427e244272",
+    "seed": 1
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "2bd4d81d9fe63bdc96977f8b068699ff120265e96cbeb747b66fbacd7c319a93",
+    "best_epoch": 53,
+    "core": "linoss_im",
+    "dataset": "Epilepsy",
+    "epochs": 63,
+    "fixed": 6,
+    "full": {
+      "accuracy": 0.9565217391304348,
+      "correct": 132,
+      "loss": 0.14634346961975098,
+      "n": 138
+    },
+    "full_sha": "e63c3e09b279fa208ab6925ec5d16e595fe3786dc2aea869d204bb1b8ae14933",
+    "harmed": 1,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9202898550724637,
+      "correct": 127,
+      "loss": 0.24289359152317047,
+      "n": 138
+    },
+    "original_sha": "3aaa1d3ceb3dbcefae05a39de7f83e2d3f24925161e81cd3c60289fea8d59149",
+    "pure": {
+      "accuracy": 0.8985507246376812,
+      "correct": 124,
+      "loss": 0.34465184807777405,
+      "n": 138
+    },
+    "pure_sha": "5769a72849a0696e8119a2d5486bdad03c9cb9c009d81677f5686e7f909f5de4",
+    "seed": 2
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "5c53d89dd2d788fbce414e8abc27c579e20183a16d7bbf51879fd2856c928019",
+    "best_epoch": 6,
+    "core": "lrc_real",
+    "dataset": "Epilepsy",
+    "epochs": 16,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.5942028985507246,
+      "correct": 82,
+      "loss": 1.3300474882125854,
+      "n": 138
+    },
+    "full_sha": "e6f62bc1917d7920cd6acd476ff690c0522a8c7c073e914ffa64616db9912769",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.5942028985507246,
+      "correct": 82,
+      "loss": 1.3299691677093506,
+      "n": 138
+    },
+    "original_sha": "a6df7b271878786d3e4e669e3ebf9451581795b660a671d64f8706c3fda7a0e5",
+    "pure": {
+      "accuracy": 0.5507246376811594,
+      "correct": 76,
+      "loss": 1.3325074911117554,
+      "n": 138
+    },
+    "pure_sha": "3bbdab0e52e9f77827c093f2dc077e91d9846465e7708f36d05522a1bff12d2a",
+    "seed": 2
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "0cf550ab4da759022521f7023ed606061b33eab113a3c986c7d4e16b5c6995ff",
+    "best_epoch": 48,
+    "core": "lru",
+    "dataset": "Epilepsy",
+    "epochs": 58,
+    "fixed": 2,
+    "full": {
+      "accuracy": 0.9637681159420289,
+      "correct": 133,
+      "loss": 0.13674673438072205,
+      "n": 138
+    },
+    "full_sha": "3916c93f46ace58cf77e89484bdb288401cef1cc36d317e08cfab62487889a20",
+    "harmed": 2,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9637681159420289,
+      "correct": 133,
+      "loss": 0.1815447062253952,
+      "n": 138
+    },
+    "original_sha": "6f9e10714d24a1286ec046cc92281aa8f1e9516f40aadf196190d7d1b8645c48",
+    "pure": {
+      "accuracy": 0.9492753623188406,
+      "correct": 131,
+      "loss": 0.24348381161689758,
+      "n": 138
+    },
+    "pure_sha": "1b6edfa2ffad3bc2d95d72caaea7d19e8f45aee880bb20d52d9282e7712d0657",
+    "seed": 2
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "7478169ee32b190016a32ff3f217666b5f3196d81fc1462898a8c29f031154eb",
+    "best_epoch": 72,
+    "core": "mamba2",
+    "dataset": "Epilepsy",
+    "epochs": 82,
+    "fixed": 4,
+    "full": {
+      "accuracy": 0.9782608695652174,
+      "correct": 135,
+      "loss": 0.07506224513053894,
+      "n": 138
+    },
+    "full_sha": "36f1394650a73372c5828a2fb5432d068ea99da1b1f86eecfe7d95a19950eded",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9492753623188406,
+      "correct": 131,
+      "loss": 0.2099555879831314,
+      "n": 138
+    },
+    "original_sha": "7da7f58be83198e1ffd95d38dbcaa0641a2a639d80c3f0ceeca99ff858bd6d7f",
+    "pure": {
+      "accuracy": 0.9492753623188406,
+      "correct": 131,
+      "loss": 0.21275675296783447,
+      "n": 138
+    },
+    "pure_sha": "9139605bcfaf0ab7d13e34c79e1fe4a70ae3b79f57b3db14729476ff5254375e",
+    "seed": 2
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "4ffd8053792ac53f9e2d2f9feb51b79dde2d1c36b44aeef1829e2f5d56f92475",
+    "best_epoch": 37,
+    "core": "mamba3",
+    "dataset": "Epilepsy",
+    "epochs": 47,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.9492753623188406,
+      "correct": 131,
+      "loss": 0.1496165543794632,
+      "n": 138
+    },
+    "full_sha": "6685e629ad9b359807d21c4f4f9df2b4be983d94501d4bd30c0ba72e39f50186",
+    "harmed": 1,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9565217391304348,
+      "correct": 132,
+      "loss": 0.16508136689662933,
+      "n": 138
+    },
+    "original_sha": "804d0e90cca63be3259f4353794fd310767491a051102b3b7baf6c3431310b11",
+    "pure": {
+      "accuracy": 0.9492753623188406,
+      "correct": 131,
+      "loss": 0.2240799516439438,
+      "n": 138
+    },
+    "pure_sha": "d374827a09f76f241ea1219dd2abadf30968931d90a57c80883c98701dd9d28f",
+    "seed": 2
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "f6ea839d860dbb6f6a0cab31795d81fcd3d3745ee7e0194106c58bff12a90bb4",
+    "best_epoch": 32,
+    "core": "linoss_im",
+    "dataset": "Epilepsy",
+    "epochs": 42,
+    "fixed": 1,
+    "full": {
+      "accuracy": 0.9637681159420289,
+      "correct": 133,
+      "loss": 0.17952316999435425,
+      "n": 138
+    },
+    "full_sha": "d804320b73776316cb3c7d842ad02bcfad996f193539d3e2c78d833185fd76f6",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9565217391304348,
+      "correct": 132,
+      "loss": 0.19038653373718262,
+      "n": 138
+    },
+    "original_sha": "ea8321d95249f79ad166462f6267a981e26cb9518f3bf5014e247ff7f1d6e943",
+    "pure": {
+      "accuracy": 0.8985507246376812,
+      "correct": 124,
+      "loss": 0.3411610424518585,
+      "n": 138
+    },
+    "pure_sha": "c1da61ed6cd31627d3928fdf1ac47d2deb24de85894e5228791a32b85aab9a18",
+    "seed": 42
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "d88813cc164dd6181c1d7fe08aea72c978068770b30a26139498487a81337c51",
+    "best_epoch": 39,
+    "core": "lrc_real",
+    "dataset": "Epilepsy",
+    "epochs": 49,
+    "fixed": 4,
+    "full": {
+      "accuracy": 0.7898550724637681,
+      "correct": 109,
+      "loss": 0.5841782093048096,
+      "n": 138
+    },
+    "full_sha": "059d407e580c5f3a5e9dd9967b0610715bf671f1989acc62bd9f044089c57ac9",
+    "harmed": 12,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.8478260869565217,
+      "correct": 117,
+      "loss": 0.44844886660575867,
+      "n": 138
+    },
+    "original_sha": "78d6ac4e8ace445749812897a51a12f8ec0b30e1cb8591d4515cb76aff2ecd88",
+    "pure": {
+      "accuracy": 0.5797101449275363,
+      "correct": 80,
+      "loss": 0.9115622043609619,
+      "n": 138
+    },
+    "pure_sha": "2cb63865fd3ec8b8f977458d825368503d535c5b292f146f4ec91fed63eff9cb",
+    "seed": 42
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "3522295bdc5cea3f9bf5bf87695dbde3956e8c10dffe307392e240919e650f72",
+    "best_epoch": 1,
+    "core": "lru",
+    "dataset": "Epilepsy",
+    "epochs": 11,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.9782608695652174,
+      "correct": 135,
+      "loss": 0.12605954706668854,
+      "n": 138
+    },
+    "full_sha": "f3d089a8e24a1e8856ccdd8d52616da718bfd9d388bb76e631cb56cdbb67cd77",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9782608695652174,
+      "correct": 135,
+      "loss": 0.12605948746204376,
+      "n": 138
+    },
+    "original_sha": "35c4360f7323d5867c71602826b3ceeb8d74cf74890e593970753e267127573b",
+    "pure": {
+      "accuracy": 0.9782608695652174,
+      "correct": 135,
+      "loss": 0.12600655853748322,
+      "n": 138
+    },
+    "pure_sha": "a8a7ad0d0a05ee8757fc787f63a7906d517bcbb1240e7ec65b9a91e03ff319d8",
+    "seed": 42
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "9bb321abef7c1488c51c9bd3684d7e331ff688710573d30cacf06b683b899fd8",
+    "best_epoch": 55,
+    "core": "mamba2",
+    "dataset": "Epilepsy",
+    "epochs": 65,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.9782608695652174,
+      "correct": 135,
+      "loss": 0.0747842788696289,
+      "n": 138
+    },
+    "full_sha": "f2a9f326b8f8eedda6e17530dadfba763cb3496a27538a637560f514d309f310",
+    "harmed": 1,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9855072463768116,
+      "correct": 136,
+      "loss": 0.0633007362484932,
+      "n": 138
+    },
+    "original_sha": "58db40a6d8d7d637e50050d347223d8bc30f582085858b0e63eb283ddfaa0421",
+    "pure": {
+      "accuracy": 0.9492753623188406,
+      "correct": 131,
+      "loss": 0.19790536165237427,
+      "n": 138
+    },
+    "pure_sha": "8130e695a42f681ff6c5f417b68678359a010ff0d17bf1780accee5a1b7f0682",
+    "seed": 42
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "57a78635b77f3d74bd8d5b499e40c4e2af06aaa7a2bbc0d7144883cff4592ef1",
+    "best_epoch": 63,
+    "core": "mamba3",
+    "dataset": "Epilepsy",
+    "epochs": 73,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.9710144927536232,
+      "correct": 134,
+      "loss": 0.07900883257389069,
+      "n": 138
+    },
+    "full_sha": "3050fe66ce68e0cb59572c715d70368277bc1cba7a585be7a7d95378fc6928af",
+    "harmed": 1,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9782608695652174,
+      "correct": 135,
+      "loss": 0.08828721940517426,
+      "n": 138
+    },
+    "original_sha": "e9ee7dfa58330e54d0a188f0c90d0ff59528e45850c44fa49404af42b0fb3d55",
+    "pure": {
+      "accuracy": 0.9347826086956522,
+      "correct": 129,
+      "loss": 0.2515494227409363,
+      "n": 138
+    },
+    "pure_sha": "d577aab2aa380784b2fd60ba5aa1353386b2d7086742ab96b0f72dcd8cf36854",
+    "seed": 42
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "4098b682ec5ad5c6b85a349d8f39f10aaad77ba3f3ed4b21d3772075346e0b49",
+    "best_epoch": 54,
+    "core": "linoss_im",
+    "dataset": "Epilepsy",
+    "epochs": 64,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.9710144927536232,
+      "correct": 134,
+      "loss": 0.1692402958869934,
+      "n": 138
+    },
+    "full_sha": "ca72a19654ec2707d03b176b05f170e2a1adba7e30100d73f655f71cb41251a5",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9710144927536232,
+      "correct": 134,
+      "loss": 0.1425568014383316,
+      "n": 138
+    },
+    "original_sha": "feb9874dfaae1e2c78d6adf295baa615b4afa943aa7eef3066baa1f81d201ad0",
+    "pure": {
+      "accuracy": 0.8913043478260869,
+      "correct": 123,
+      "loss": 0.39264965057373047,
+      "n": 138
+    },
+    "pure_sha": "bd3bd8461a443c5b957a85e7a7e7c4c216578139d494c4cd0e0aad87952be349",
+    "seed": 2021
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "8b6b7bc7ee32b79df9c9e3d0143a81c9ca5bdd1d480dd14f99dc068bb9dcf430",
+    "best_epoch": 40,
+    "core": "lrc_real",
+    "dataset": "Epilepsy",
+    "epochs": 50,
+    "fixed": 33,
+    "full": {
+      "accuracy": 0.8333333333333334,
+      "correct": 115,
+      "loss": 0.5377588868141174,
+      "n": 138
+    },
+    "full_sha": "746a9cb6a92eb769b06b31fad8a17a213819ec5023e841adc17864cdea37630e",
+    "harmed": 3,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.6159420289855072,
+      "correct": 85,
+      "loss": 0.8250516653060913,
+      "n": 138
+    },
+    "original_sha": "61d8edf5c5cba6d95d1e95b35e0d99ebc4b266664ec62748a5afbaddd5fdae76",
+    "pure": {
+      "accuracy": 0.6159420289855072,
+      "correct": 85,
+      "loss": 0.8285167813301086,
+      "n": 138
+    },
+    "pure_sha": "eba1dc9c3132598e810eb99d7c9f6aa2916cc0d7ca99832d720c0d541107a080",
+    "seed": 2021
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "5c33a843569a39bb96ad0476833eb3cb47b1bb1e606588052e5f7a422a91c921",
+    "best_epoch": 5,
+    "core": "lru",
+    "dataset": "Epilepsy",
+    "epochs": 15,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.9565217391304348,
+      "correct": 132,
+      "loss": 0.19073587656021118,
+      "n": 138
+    },
+    "full_sha": "a2b91515016b385db86a0d4e06687ab1bcf5aae476bfe1d596dcddb4f485a65e",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9565217391304348,
+      "correct": 132,
+      "loss": 0.19085653126239777,
+      "n": 138
+    },
+    "original_sha": "342280f021d5378d4ab0c402fb5bf27dfc0b37f0a522a846350086d60f2bf9fc",
+    "pure": {
+      "accuracy": 0.9565217391304348,
+      "correct": 132,
+      "loss": 0.19479136168956757,
+      "n": 138
+    },
+    "pure_sha": "8ff8edd56a51c0a531f3b79fb1a89fc3f9176080f27841080638cd8856623b7a",
+    "seed": 2021
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "475586b96d7261cb4130159207b4fd59bfdbd2738a85e6050dbb69e62bdeaf6c",
+    "best_epoch": 96,
+    "core": "mamba2",
+    "dataset": "Epilepsy",
+    "epochs": 100,
+    "fixed": 1,
+    "full": {
+      "accuracy": 0.9855072463768116,
+      "correct": 136,
+      "loss": 0.043946102261543274,
+      "n": 138
+    },
+    "full_sha": "a20dd2366261e0015f80ed4030e9ab78d044d1249858f1e1e53dcc4c5248b7d5",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9782608695652174,
+      "correct": 135,
+      "loss": 0.09490182995796204,
+      "n": 138
+    },
+    "original_sha": "7286af8e1b05d590ad0261ef05db42cae766f471694d06ccde34f679e2af5415",
+    "pure": {
+      "accuracy": 0.9492753623188406,
+      "correct": 131,
+      "loss": 0.1820043921470642,
+      "n": 138
+    },
+    "pure_sha": "28e88704690f0e809bfb19bb05a87ae07a139204e885312b34d449709cd7c30c",
+    "seed": 2021
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "ca04ec0307410d59e2c1dda83d4668c73a487cc443602b287ea469267ef8a47e",
+    "best_epoch": 1,
+    "core": "mamba3",
+    "dataset": "Epilepsy",
+    "epochs": 11,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.9420289855072463,
+      "correct": 130,
+      "loss": 0.30597612261772156,
+      "n": 138
+    },
+    "full_sha": "64f678b2b46a6a98e2c730b708de2c75944d1c457c37d0c74f49f3ce81f294c6",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9420289855072463,
+      "correct": 130,
+      "loss": 0.30597835779190063,
+      "n": 138
+    },
+    "original_sha": "904d489d1259440db003c5db42a83da595fc79a8ef2a67978691a5736d87e2df",
+    "pure": {
+      "accuracy": 0.9420289855072463,
+      "correct": 130,
+      "loss": 0.30596256256103516,
+      "n": 138
+    },
+    "pure_sha": "0c2990ac3efb4ec5a4dfa4b82ad67e3abb44725d55d7885723600f9630ad1fef",
+    "seed": 2021
+  }
+]

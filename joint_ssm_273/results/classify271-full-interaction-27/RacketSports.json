@@ -1,0 +1,827 @@
+[
+  {
+    "arm": "interaction8",
+    "baseline": "796a549640112c9bcd95c059e41670cf1e58fe74e4f150050b37b3b825cbf8fc",
+    "best_epoch": 15,
+    "core": "linoss_im",
+    "dataset": "RacketSports",
+    "epochs": 25,
+    "fixed": 6,
+    "full": {
+      "accuracy": 0.8947368421052632,
+      "correct": 136,
+      "loss": 0.2994838058948517,
+      "n": 152
+    },
+    "full_sha": "ddb2fe5c1dcbcbc2ab462a217edeee5de716196f395b69fa787a027dce19d0bb",
+    "harmed": 5,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.8881578947368421,
+      "correct": 135,
+      "loss": 0.3051281273365021,
+      "n": 152
+    },
+    "original_sha": "23372a85432914e346d40916d390f61f54ad068cebdf81d1619dd646671432e5",
+    "pure": {
+      "accuracy": 0.8092105263157895,
+      "correct": 123,
+      "loss": 0.4042343497276306,
+      "n": 152
+    },
+    "pure_sha": "eb1470b45f2ca7374a682bb60b7f4b031ea4306da48d5df8d992a5b80e703d2e",
+    "seed": 0
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "83e01d717e50bfb625fa48bc5b0115fa6a73078a77a7fbe1f45e83f8984d79a9",
+    "best_epoch": 8,
+    "core": "lrc_real",
+    "dataset": "RacketSports",
+    "epochs": 18,
+    "fixed": 11,
+    "full": {
+      "accuracy": 0.6842105263157895,
+      "correct": 104,
+      "loss": 1.3460313081741333,
+      "n": 152
+    },
+    "full_sha": "4e5502f51fa076f3c854d89b777a67576d591c3768310a73989e8a9442b9db36",
+    "harmed": 36,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.8486842105263158,
+      "correct": 129,
+      "loss": 0.8400934934616089,
+      "n": 152
+    },
+    "original_sha": "15f7b9436f4a51bcfddc38efb48a268c85b615725439f9a5c13416a14d4f6e0f",
+    "pure": {
+      "accuracy": 0.4605263157894737,
+      "correct": 70,
+      "loss": 1.3774696588516235,
+      "n": 152
+    },
+    "pure_sha": "729707275e591f8182bba444b9054264d2dce91accbd0bd075ba4f43dcf7216c",
+    "seed": 0
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "81a7b7a5012041a2326d084fd93b2dbb542c27c31c7ccc902faf3ae0ede9dd6e",
+    "best_epoch": 17,
+    "core": "lru",
+    "dataset": "RacketSports",
+    "epochs": 27,
+    "fixed": 3,
+    "full": {
+      "accuracy": 0.868421052631579,
+      "correct": 132,
+      "loss": 0.41625672578811646,
+      "n": 152
+    },
+    "full_sha": "5e01634403480b1c7e07e77e28bd7f6c0b91ee3c2e8a999a378f4e7c1386cf9e",
+    "harmed": 9,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9078947368421053,
+      "correct": 138,
+      "loss": 0.30855032801628113,
+      "n": 152
+    },
+    "original_sha": "f17edbbcda751d40968744adf86055d44b37ed3b4720234ad03297abcbb1bc7a",
+    "pure": {
+      "accuracy": 0.8421052631578947,
+      "correct": 128,
+      "loss": 0.360446035861969,
+      "n": 152
+    },
+    "pure_sha": "ec650d03c64ab1d625b6545ba4fec67c0237fb88d6f6ee87caf75f8275ea9e84",
+    "seed": 0
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "ff7b2854ff4b28b6d35e1376066a1d0e16a372ebf2d680baa494e2baacad8190",
+    "best_epoch": 1,
+    "core": "mamba2",
+    "dataset": "RacketSports",
+    "epochs": 11,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.881578947368421,
+      "correct": 134,
+      "loss": 0.6582267880439758,
+      "n": 152
+    },
+    "full_sha": "71e20db991a1f5e4f2899477965547ec63d6e27a7fd2e0827c0ac9e5924b425b",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.881578947368421,
+      "correct": 134,
+      "loss": 0.6582132577896118,
+      "n": 152
+    },
+    "original_sha": "a744ea9b38f584f5ac7ed142d555fe0d34a69747e8fe871301db4fa9ff11ab4b",
+    "pure": {
+      "accuracy": 0.8881578947368421,
+      "correct": 135,
+      "loss": 0.6576591730117798,
+      "n": 152
+    },
+    "pure_sha": "435726703662c58113e5f8c860e0d481bf9bb5541b291a6fc085ca6aa2218597",
+    "seed": 0
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "db3c18c24ce8d4af974826649fa0251688fea7ae99ae82b09fdebde8fdad09a2",
+    "best_epoch": 13,
+    "core": "mamba3",
+    "dataset": "RacketSports",
+    "epochs": 23,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.8947368421052632,
+      "correct": 136,
+      "loss": 0.3363950550556183,
+      "n": 152
+    },
+    "full_sha": "c08fa3057fb176c6c73021d9a806006ec05292725814717aff5ff94576f6cf1b",
+    "harmed": 3,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9144736842105263,
+      "correct": 139,
+      "loss": 0.3066684603691101,
+      "n": 152
+    },
+    "original_sha": "8e3a482359e9f9ea60809e358be175bc4da2f7b105274cd5d91420491d1888de",
+    "pure": {
+      "accuracy": 0.8881578947368421,
+      "correct": 135,
+      "loss": 0.3614603281021118,
+      "n": 152
+    },
+    "pure_sha": "519790b0bbb37743c6a091500b941bd4948589444ad064045c3dcca89e291b88",
+    "seed": 0
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "98c8a04214f1b71eff94772b881f81645fdbe54dc88c18ed01c29da87e018c89",
+    "best_epoch": 19,
+    "core": "linoss_im",
+    "dataset": "RacketSports",
+    "epochs": 29,
+    "fixed": 5,
+    "full": {
+      "accuracy": 0.8618421052631579,
+      "correct": 131,
+      "loss": 0.40232449769973755,
+      "n": 152
+    },
+    "full_sha": "6c2a5a1ee3fc9574c3e549903c030df31e7fb5042042be510b8a1a976164b578",
+    "harmed": 9,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.8881578947368421,
+      "correct": 135,
+      "loss": 0.33288583159446716,
+      "n": 152
+    },
+    "original_sha": "f80ee966856f53fc3fab1d01f8f32e96f64cef86e5bbbf3ff4aaeec62245df5a",
+    "pure": {
+      "accuracy": 0.8552631578947368,
+      "correct": 130,
+      "loss": 0.3979082405567169,
+      "n": 152
+    },
+    "pure_sha": "95e8ae0b08496d789306512fd4b40b74902e2fe28ece547de580d0669ba05b90",
+    "seed": 1
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "725d0ab037bd465cf0b8db0b6f1245fe5923172fae7a65831bac7bca86224323",
+    "best_epoch": 27,
+    "core": "lrc_real",
+    "dataset": "RacketSports",
+    "epochs": 37,
+    "fixed": 7,
+    "full": {
+      "accuracy": 0.8026315789473685,
+      "correct": 122,
+      "loss": 0.6242038607597351,
+      "n": 152
+    },
+    "full_sha": "40c065e4709bed1aa64132a093693c2c5573d93b1ff70505bc1c7f65d6faf818",
+    "harmed": 16,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.8618421052631579,
+      "correct": 131,
+      "loss": 0.3752627670764923,
+      "n": 152
+    },
+    "original_sha": "223859cbd29183836cffd26f113e4ea17f200698007ed9814e9e3396db227ed2",
+    "pure": {
+      "accuracy": 0.5526315789473685,
+      "correct": 84,
+      "loss": 0.8957107663154602,
+      "n": 152
+    },
+    "pure_sha": "7c5170bfa53a800a0de16a023f5ef8ec1c63ae556e040520be3c8774d385acd0",
+    "seed": 1
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "7ba31ad068375d65749b44b6d77958c3ef1665fe8a75e4fd335e3d2bf5c98fdb",
+    "best_epoch": 18,
+    "core": "lru",
+    "dataset": "RacketSports",
+    "epochs": 28,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.9144736842105263,
+      "correct": 139,
+      "loss": 0.28827333450317383,
+      "n": 152
+    },
+    "full_sha": "911b98d7fe5b5bfe749ad5fec591791f8aff13988a11894bf32d1b67382952d9",
+    "harmed": 2,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9276315789473685,
+      "correct": 141,
+      "loss": 0.24953797459602356,
+      "n": 152
+    },
+    "original_sha": "89ad13fbf82df2eefa41f356fe05bca91ebbfe1cb579dbeab5dbf839f2bb8485",
+    "pure": {
+      "accuracy": 0.9013157894736842,
+      "correct": 137,
+      "loss": 0.35112881660461426,
+      "n": 152
+    },
+    "pure_sha": "c5f0ff4ac28b85e9fdaeb5668574999a09a467390d85294862b788f3a7b7a800",
+    "seed": 1
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "ae0b6bc87b762b54538617dd116f3f10ca3060470a6987f6c8773c5d1552f995",
+    "best_epoch": 1,
+    "core": "mamba2",
+    "dataset": "RacketSports",
+    "epochs": 11,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.9210526315789473,
+      "correct": 140,
+      "loss": 0.38493725657463074,
+      "n": 152
+    },
+    "full_sha": "718bca67679c3353fbd286bf27bab76c1e529f6243bace841ed8c02ec9c28178",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9210526315789473,
+      "correct": 140,
+      "loss": 0.38433876633644104,
+      "n": 152
+    },
+    "original_sha": "8b278951ef6409828fbd1a3f8cefd3a3e4a7838bda0e3e89f084e840a5e81815",
+    "pure": {
+      "accuracy": 0.9210526315789473,
+      "correct": 140,
+      "loss": 0.3851245045661926,
+      "n": 152
+    },
+    "pure_sha": "4daf33b5d2ff6a055215bb376d37a0d63b62bbdd21597f4883a1e08a3c7d733f",
+    "seed": 1
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "d1f401683cc0c0cde91ef8ebb1668f9942d5aca08fe12b18a2895e87777003d3",
+    "best_epoch": 2,
+    "core": "mamba3",
+    "dataset": "RacketSports",
+    "epochs": 12,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.8421052631578947,
+      "correct": 128,
+      "loss": 0.3975732922554016,
+      "n": 152
+    },
+    "full_sha": "64770ce89d3cc8b1d61c09c254dad9bb8f4007efad5ba4af84238d548c0b3824",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.8421052631578947,
+      "correct": 128,
+      "loss": 0.3976019322872162,
+      "n": 152
+    },
+    "original_sha": "973b3aaa756f4f2dc28490d70cf11cfea25a816971081cd08522c72c9f4c8c1c",
+    "pure": {
+      "accuracy": 0.8421052631578947,
+      "correct": 128,
+      "loss": 0.39808255434036255,
+      "n": 152
+    },
+    "pure_sha": "d05caddb50ea2fccd0cc50f74d32c1c30c5f276c0a384de4d64af9ae712f2180",
+    "seed": 1
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "3083abb92e6819c3e5747641f8463e775330a24d68f7975b93f6d8251ba81b05",
+    "best_epoch": 7,
+    "core": "linoss_im",
+    "dataset": "RacketSports",
+    "epochs": 17,
+    "fixed": 4,
+    "full": {
+      "accuracy": 0.881578947368421,
+      "correct": 134,
+      "loss": 0.306458055973053,
+      "n": 152
+    },
+    "full_sha": "1d65a8f34afb4a1d27154fd87a4b99f61f23b291b8ef60f1bfc6e4fe317b2b98",
+    "harmed": 10,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9210526315789473,
+      "correct": 140,
+      "loss": 0.2514534294605255,
+      "n": 152
+    },
+    "original_sha": "1a413e32fce47721d2c41777c79ceb2c57c9be2cb5578a145fbbdc018de0d9de",
+    "pure": {
+      "accuracy": 0.8223684210526315,
+      "correct": 125,
+      "loss": 0.3854461908340454,
+      "n": 152
+    },
+    "pure_sha": "29748c6901e7123bd4871e026bc03ad5274dcc66fda2b24f0608e869a16a3c1c",
+    "seed": 2
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "c810dac0be1e1ae7fef48967e77600773ac6ebe95f4635fb9a464ce2c9c7e673",
+    "best_epoch": 9,
+    "core": "lrc_real",
+    "dataset": "RacketSports",
+    "epochs": 19,
+    "fixed": 7,
+    "full": {
+      "accuracy": 0.6381578947368421,
+      "correct": 97,
+      "loss": 1.2535152435302734,
+      "n": 152
+    },
+    "full_sha": "7f49e17099729bbb52201587ad5c011a2e4a5157bb96ba61d876c73d3f318c1f",
+    "harmed": 47,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9013157894736842,
+      "correct": 137,
+      "loss": 0.649499773979187,
+      "n": 152
+    },
+    "original_sha": "36b866ba633314058e6f2e6bf2ff8db652be2443705dc159dad05f342882fe29",
+    "pure": {
+      "accuracy": 0.34868421052631576,
+      "correct": 53,
+      "loss": 1.3876712322235107,
+      "n": 152
+    },
+    "pure_sha": "e496b47031a4ade0e5ed193fdebb2e98fdb0832a8e9a1d7339d84280100ec84a",
+    "seed": 2
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "b5e961991da92e55c86c53f6631697055908bfb0c1ac6bfe392055966c0ec3f2",
+    "best_epoch": 2,
+    "core": "lru",
+    "dataset": "RacketSports",
+    "epochs": 12,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.868421052631579,
+      "correct": 132,
+      "loss": 0.3899351954460144,
+      "n": 152
+    },
+    "full_sha": "bddc8c950131714b1c6746f55754863d4d6265257ae3ad6a6aa02d8949a8247c",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.868421052631579,
+      "correct": 132,
+      "loss": 0.3897404074668884,
+      "n": 152
+    },
+    "original_sha": "d33281fbfc2dac4a68ec4fd9acc8bb54859db4d12aba9cee55a07422af69ff2c",
+    "pure": {
+      "accuracy": 0.8618421052631579,
+      "correct": 131,
+      "loss": 0.3905004858970642,
+      "n": 152
+    },
+    "pure_sha": "eaf92718d83981bb4b64e9f78d5077c60d15ba3ffdf2f7b4f8c8f6023b81ddb3",
+    "seed": 2
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "f41bab44d7fbee04bf03f1abcdf56f261ff3b2907755bf956725963f3cb81e90",
+    "best_epoch": 3,
+    "core": "mamba2",
+    "dataset": "RacketSports",
+    "epochs": 13,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.9144736842105263,
+      "correct": 139,
+      "loss": 0.3406585454940796,
+      "n": 152
+    },
+    "full_sha": "86253cadd2f290fc02950a82aa946336e77cc054d39f6da9ffadd3dd616a658d",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9144736842105263,
+      "correct": 139,
+      "loss": 0.34050166606903076,
+      "n": 152
+    },
+    "original_sha": "5fad8e452809ff045992f54ed9909d20e016f1013221d71a429bf1d9eaf09b78",
+    "pure": {
+      "accuracy": 0.9144736842105263,
+      "correct": 139,
+      "loss": 0.3433912992477417,
+      "n": 152
+    },
+    "pure_sha": "bb64ad4b928427a3853dd12e16ec07e2b6797baab82b8b049b6e871f469e9f94",
+    "seed": 2
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "7ae020903189bc71cc0a34f2782f8fab1bc14a9ffaa9ffb6c59adac802652d9e",
+    "best_epoch": 1,
+    "core": "mamba3",
+    "dataset": "RacketSports",
+    "epochs": 11,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.868421052631579,
+      "correct": 132,
+      "loss": 0.6405190825462341,
+      "n": 152
+    },
+    "full_sha": "7e991700eb347dfbd3a6458db6867017815dd2525b37c34e99a19155e8f4e055",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.868421052631579,
+      "correct": 132,
+      "loss": 0.6405190229415894,
+      "n": 152
+    },
+    "original_sha": "0cbc601a88a27f8febaa4a867d596e967fd2ce7db2f713a2753e5618dde50cb2",
+    "pure": {
+      "accuracy": 0.868421052631579,
+      "correct": 132,
+      "loss": 0.6400398015975952,
+      "n": 152
+    },
+    "pure_sha": "a33394ebf83c25e492093bb041855b8d7b2418d8ce524f2477cf0ad962d81ccf",
+    "seed": 2
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "643d3a63803a8e2f021a17299c5d54cf244e4f7cfad52cd4a3f2707c54589327",
+    "best_epoch": 7,
+    "core": "linoss_im",
+    "dataset": "RacketSports",
+    "epochs": 17,
+    "fixed": 6,
+    "full": {
+      "accuracy": 0.8486842105263158,
+      "correct": 129,
+      "loss": 0.34422439336776733,
+      "n": 152
+    },
+    "full_sha": "65e5b7678490b0b4257da86aac141a45a820bb60d63a5c25a0bc79199112b5c9",
+    "harmed": 6,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.8486842105263158,
+      "correct": 129,
+      "loss": 0.39582130312919617,
+      "n": 152
+    },
+    "original_sha": "34710514c3de9baf3c4d849c4a583b62e078c77ad90a53bc4769deabd76f57b4",
+    "pure": {
+      "accuracy": 0.8092105263157895,
+      "correct": 123,
+      "loss": 0.40481504797935486,
+      "n": 152
+    },
+    "pure_sha": "4b4ca53ef08e2456a2f9044446f58bb0843e98d63efe46ae257535c78468894e",
+    "seed": 42
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "ee02f37260a243b058636d4ad61453667e99762e6176002319487ad47277e360",
+    "best_epoch": 35,
+    "core": "lrc_real",
+    "dataset": "RacketSports",
+    "epochs": 45,
+    "fixed": 13,
+    "full": {
+      "accuracy": 0.8355263157894737,
+      "correct": 127,
+      "loss": 0.4419454038143158,
+      "n": 152
+    },
+    "full_sha": "b223df6a5abc9291a6a991de209daf8a9087c7829f8e6d73f9ffcbf72bc0039e",
+    "harmed": 6,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.7894736842105263,
+      "correct": 120,
+      "loss": 0.39172691106796265,
+      "n": 152
+    },
+    "original_sha": "d686a8c0b9f3bb39b1908068b999cbdfc5be3b12a1cbcf4e4309d456c577ab57",
+    "pure": {
+      "accuracy": 0.7763157894736842,
+      "correct": 118,
+      "loss": 0.4050646424293518,
+      "n": 152
+    },
+    "pure_sha": "8ba9b51b8f3ab1386db72769c1a244474e8f16a6ebd33eef85e0787a0a900ba1",
+    "seed": 42
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "7a1b1ebf6e439bfade7b3e0b176e698dc9e723475a57a131512046e03862d3a1",
+    "best_epoch": 19,
+    "core": "lru",
+    "dataset": "RacketSports",
+    "epochs": 29,
+    "fixed": 5,
+    "full": {
+      "accuracy": 0.881578947368421,
+      "correct": 134,
+      "loss": 0.4457938075065613,
+      "n": 152
+    },
+    "full_sha": "5ed7a2991b71dba96d88691c454d52ecbef5ec2c80e04cc9cca79a3697dc8a4e",
+    "harmed": 5,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.881578947368421,
+      "correct": 134,
+      "loss": 0.42328882217407227,
+      "n": 152
+    },
+    "original_sha": "95c4c35e824edd6ed04e3db0e264c298318ea09473449c65d553d36a522ab541",
+    "pure": {
+      "accuracy": 0.875,
+      "correct": 133,
+      "loss": 0.44254070520401,
+      "n": 152
+    },
+    "pure_sha": "d3f85dd62390cbc786003877cfb7e431248a7ebeef72751822a778646776f836",
+    "seed": 42
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "9f0bd0b3ddd22f39ff0375a11dcfae9b9c46707cfc85c613cca4eace772bc510",
+    "best_epoch": 7,
+    "core": "mamba2",
+    "dataset": "RacketSports",
+    "epochs": 17,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.8947368421052632,
+      "correct": 136,
+      "loss": 0.3796600103378296,
+      "n": 152
+    },
+    "full_sha": "412addf0a713df6658ac0c9e3c40ccfe5650047a9e1141f506290a5089699cfc",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.8947368421052632,
+      "correct": 136,
+      "loss": 0.38139140605926514,
+      "n": 152
+    },
+    "original_sha": "81f15bc14a3c61f5a67549e1aca7bfcafe460121f4d67a5d1db30740fa6f817a",
+    "pure": {
+      "accuracy": 0.8947368421052632,
+      "correct": 136,
+      "loss": 0.39094892144203186,
+      "n": 152
+    },
+    "pure_sha": "84c314c289d24b19c589895ff78e5d6ce2167bdcb040a8733f69580144188fc2",
+    "seed": 42
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "ecd5186ff01605bac865ebe7d6580d72a49445edd636358011d69906e11b53c6",
+    "best_epoch": 3,
+    "core": "mamba3",
+    "dataset": "RacketSports",
+    "epochs": 13,
+    "fixed": 2,
+    "full": {
+      "accuracy": 0.8618421052631579,
+      "correct": 131,
+      "loss": 0.5654412508010864,
+      "n": 152
+    },
+    "full_sha": "6f30b587dc34bf3fe49cb21a55b2fec7ab457cd0d1f879479f9a605b85c8acb6",
+    "harmed": 6,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.8881578947368421,
+      "correct": 135,
+      "loss": 0.4304696023464203,
+      "n": 152
+    },
+    "original_sha": "e0825d27bce6a4610a78dda6519b541589553a7032d88724e7ced0d491448059",
+    "pure": {
+      "accuracy": 0.8618421052631579,
+      "correct": 131,
+      "loss": 0.5664914846420288,
+      "n": 152
+    },
+    "pure_sha": "5b7230c1d6f56da7a721aff3899a03218787cd61666283bc4d3215785764ee34",
+    "seed": 42
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "f10cc58f153aeacd7e3be7a38ae2fb2f9963bcc5535391323464a08c9d226c02",
+    "best_epoch": 10,
+    "core": "linoss_im",
+    "dataset": "RacketSports",
+    "epochs": 20,
+    "fixed": 2,
+    "full": {
+      "accuracy": 0.868421052631579,
+      "correct": 132,
+      "loss": 0.41352710127830505,
+      "n": 152
+    },
+    "full_sha": "48ddfd85988815019580497c76ef6c006f1b38dee5961d8f5040a43fc97d1d57",
+    "harmed": 6,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.8947368421052632,
+      "correct": 136,
+      "loss": 0.4131599962711334,
+      "n": 152
+    },
+    "original_sha": "d78f3c50eefe51bb5fcc3bef245761844b8891a43e026883bb460f3eda73c24b",
+    "pure": {
+      "accuracy": 0.8618421052631579,
+      "correct": 131,
+      "loss": 0.4344797730445862,
+      "n": 152
+    },
+    "pure_sha": "815330497d08baf0b578c7e9bc407bdd77a1b8c0ccd7c6308ca564900b561023",
+    "seed": 2021
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "7cad6817f940314b65c3fb6c2f2d1ca10045bfba6fd2c6ac0f0d7d11a63e4d84",
+    "best_epoch": 29,
+    "core": "lrc_real",
+    "dataset": "RacketSports",
+    "epochs": 39,
+    "fixed": 6,
+    "full": {
+      "accuracy": 0.8223684210526315,
+      "correct": 125,
+      "loss": 0.430172860622406,
+      "n": 152
+    },
+    "full_sha": "4ab49bce3f723857525e42938b61a297f1cc646bb0904ecb2525db9ca9009e41",
+    "harmed": 17,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.8947368421052632,
+      "correct": 136,
+      "loss": 0.39842355251312256,
+      "n": 152
+    },
+    "original_sha": "c36dda021d827bba2f0361aae8a04dec799d9e81e5328e8bb8bd115ae3918f2a",
+    "pure": {
+      "accuracy": 0.7171052631578947,
+      "correct": 109,
+      "loss": 0.5889312028884888,
+      "n": 152
+    },
+    "pure_sha": "65e63f6fe0b3cbb9dc655d502b79720efb61738179da3b8efaec3be7ba97ea81",
+    "seed": 2021
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "c56630ea8dbffb39913f5ca965897fc434ae02f359f95b13850cf9da06094782",
+    "best_epoch": 10,
+    "core": "lru",
+    "dataset": "RacketSports",
+    "epochs": 20,
+    "fixed": 5,
+    "full": {
+      "accuracy": 0.8947368421052632,
+      "correct": 136,
+      "loss": 0.2902422547340393,
+      "n": 152
+    },
+    "full_sha": "3f4730ef3268846a0a7e377c2cb08bd9c34d514a6eac8d09f34b19ac21a569c9",
+    "harmed": 7,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9078947368421053,
+      "correct": 138,
+      "loss": 0.30172061920166016,
+      "n": 152
+    },
+    "original_sha": "f7894f567479172842da0a76c1f52118949a7ec7e1f3c9b17e2249ccd270c84a",
+    "pure": {
+      "accuracy": 0.881578947368421,
+      "correct": 134,
+      "loss": 0.3148312568664551,
+      "n": 152
+    },
+    "pure_sha": "141c9c59027b83d2314f22ba246b140fb42621910a95018ef315c1c1f4be14fc",
+    "seed": 2021
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "42d49a162f0d2761262f8358b08405668e2715f23cf7c7e4270a27a76936441f",
+    "best_epoch": 20,
+    "core": "mamba2",
+    "dataset": "RacketSports",
+    "epochs": 30,
+    "fixed": 2,
+    "full": {
+      "accuracy": 0.9210526315789473,
+      "correct": 140,
+      "loss": 0.27185696363449097,
+      "n": 152
+    },
+    "full_sha": "660586eaf521cf74435175d3302139eab453891b0caaa020528877b527c9e693",
+    "harmed": 2,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9210526315789473,
+      "correct": 140,
+      "loss": 0.2892066240310669,
+      "n": 152
+    },
+    "original_sha": "34678a1d057bae45b22d2b75f534ca331c819855c728fd4981e7ce92459ed532",
+    "pure": {
+      "accuracy": 0.9078947368421053,
+      "correct": 138,
+      "loss": 0.33002105355262756,
+      "n": 152
+    },
+    "pure_sha": "4585beb95bafd517a35bb29efe87dbdac54485f9a2ec52dd2c796bf07abb4688",
+    "seed": 2021
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "82985bdf052e56f972e4dcf1ef27bf6718a671fe5b71ba8743e6c4d991a8c112",
+    "best_epoch": 17,
+    "core": "mamba3",
+    "dataset": "RacketSports",
+    "epochs": 27,
+    "fixed": 1,
+    "full": {
+      "accuracy": 0.8881578947368421,
+      "correct": 135,
+      "loss": 0.29695504903793335,
+      "n": 152
+    },
+    "full_sha": "8853f904905a673d1869ae5e5f12a47b5f2f156087850cee4dd912562ddea17a",
+    "harmed": 3,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9013157894736842,
+      "correct": 137,
+      "loss": 0.30005890130996704,
+      "n": 152
+    },
+    "original_sha": "0081d4e3730877ab4d74fff6c2997eb2a7de00455e502fe7a32fdecb21ad6d4d",
+    "pure": {
+      "accuracy": 0.8618421052631579,
+      "correct": 131,
+      "loss": 0.36227044463157654,
+      "n": 152
+    },
+    "pure_sha": "715361e4988ea2676d8b918112a089ccbe01cdc40a18062466ec6d39898dbba3",
+    "seed": 2021
+  }
+]

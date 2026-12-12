@@ -1,0 +1,827 @@
+[
+  {
+    "arm": "interaction8",
+    "baseline": "64b76f81e3a7d043da6238f9b3cf4fcdedd41b90d6e1c8ae93bc7612d5834b5f",
+    "best_epoch": 36,
+    "core": "linoss_im",
+    "dataset": "AtrialFibrillation",
+    "epochs": 46,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.4,
+      "correct": 6,
+      "loss": 1.10725736618042,
+      "n": 15
+    },
+    "full_sha": "d2ed1c7cc77cd2ad049bfb7894696fabde0517ae4b57712f5a86b7b179c341ff",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.4,
+      "correct": 6,
+      "loss": 1.1073689460754395,
+      "n": 15
+    },
+    "original_sha": "8035e11bd14219b3ceb779ca80163ab93c599c5c064574fd0ec54caa0bb10052",
+    "pure": {
+      "accuracy": 0.26666666666666666,
+      "correct": 4,
+      "loss": 1.1443686485290527,
+      "n": 15
+    },
+    "pure_sha": "cea3f3359739a94e28363a7302256c37eaf483a235ad922f76c4ae95b184046a",
+    "seed": 0
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "9a1b59ad5fc87c49489af230558590d89db4717bb8b4233337d4082ea6677aa2",
+    "best_epoch": 75,
+    "core": "lrc_real",
+    "dataset": "AtrialFibrillation",
+    "epochs": 85,
+    "fixed": 1,
+    "full": {
+      "accuracy": 0.3333333333333333,
+      "correct": 5,
+      "loss": 1.0936552286148071,
+      "n": 15
+    },
+    "full_sha": "b3af312ab3fb5274ecb5cb63e848d91e7ca3bbd558c500b12253fb553e0a82c1",
+    "harmed": 2,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.4,
+      "correct": 6,
+      "loss": 1.0906132459640503,
+      "n": 15
+    },
+    "original_sha": "46ceea13de1e165f136ae220324ac2f9504d79003c91a2ca01b7f58ebd3cbc62",
+    "pure": {
+      "accuracy": 0.3333333333333333,
+      "correct": 5,
+      "loss": 1.0995115041732788,
+      "n": 15
+    },
+    "pure_sha": "804e3ddc1bf610a71887314f483dda50876a2fe02da148942b5c4344db7a800e",
+    "seed": 0
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "b4c6e9a904d50c79abb0d55f72d46e40aba9095805e52ba5bcd2a7d2ec97d37b",
+    "best_epoch": 40,
+    "core": "lru",
+    "dataset": "AtrialFibrillation",
+    "epochs": 50,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.4666666666666667,
+      "correct": 7,
+      "loss": 1.0885212421417236,
+      "n": 15
+    },
+    "full_sha": "670064da39fbe66206a8ec4412018a0097e44fd3e5b3d02014b4ef912b4c8bbb",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.4666666666666667,
+      "correct": 7,
+      "loss": 1.0885981321334839,
+      "n": 15
+    },
+    "original_sha": "8f497fb2a7099491f8ae132d857ad5a438f11df8240ab3a4386d528e31727ab9",
+    "pure": {
+      "accuracy": 0.4,
+      "correct": 6,
+      "loss": 1.1483867168426514,
+      "n": 15
+    },
+    "pure_sha": "bf39977f7b8892766c7a34f213241e1a70b24385b62389f212ba978a304e071b",
+    "seed": 0
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "028190eff390ba192d6315f5b6d548a0e61c629d68b124f31b47f66ebb85a2e6",
+    "best_epoch": 40,
+    "core": "mamba2",
+    "dataset": "AtrialFibrillation",
+    "epochs": 50,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.4666666666666667,
+      "correct": 7,
+      "loss": 1.1236270666122437,
+      "n": 15
+    },
+    "full_sha": "dcfa411a1c545343dedcef9cca8069b77f09c6166ee5d7fca7bd07a0f18c4053",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.4666666666666667,
+      "correct": 7,
+      "loss": 1.1209073066711426,
+      "n": 15
+    },
+    "original_sha": "2ae169723c4a758d7f469b88c5eae4cd22befad1b4d69ae3f2613c94952e32b6",
+    "pure": {
+      "accuracy": 0.3333333333333333,
+      "correct": 5,
+      "loss": 1.1642413139343262,
+      "n": 15
+    },
+    "pure_sha": "f0f941fe03952f0ba6f82ea660f102e0264360911d6cfdf7b940b62d382a186b",
+    "seed": 0
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "3b308f0e9c2466131bc1fdfdf3417700a65ae95bb3aaa30090450c0140befda0",
+    "best_epoch": 4,
+    "core": "mamba3",
+    "dataset": "AtrialFibrillation",
+    "epochs": 14,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.4666666666666667,
+      "correct": 7,
+      "loss": 1.0677857398986816,
+      "n": 15
+    },
+    "full_sha": "87a0402b187f82dd4cf6c0997c9486477b8589c627e7b67a1fa49fe2c7db1418",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.4666666666666667,
+      "correct": 7,
+      "loss": 1.0677863359451294,
+      "n": 15
+    },
+    "original_sha": "8077eea954061648781318177a6dcfd4f8985effd04802e541a74d10ca80303b",
+    "pure": {
+      "accuracy": 0.4666666666666667,
+      "correct": 7,
+      "loss": 1.067775845527649,
+      "n": 15
+    },
+    "pure_sha": "6056c648174563c1db78e1dfc4580068a85c895797e22f4772066d6845faeee0",
+    "seed": 0
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "ee0b4b806b12203eefbb4cf247246063a53b05f29f699c9ba0df6187e5f1c0c4",
+    "best_epoch": 34,
+    "core": "linoss_im",
+    "dataset": "AtrialFibrillation",
+    "epochs": 44,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.4,
+      "correct": 6,
+      "loss": 1.0910265445709229,
+      "n": 15
+    },
+    "full_sha": "495937f2cfbcc15b14e78236832cef909ce48467d9cf6bc9199f7b4cdc2b0beb",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.4,
+      "correct": 6,
+      "loss": 1.0903714895248413,
+      "n": 15
+    },
+    "original_sha": "d3805ac9582e7e58c3b0d0a8003ffd9910d40615659355faff845a5e344b3197",
+    "pure": {
+      "accuracy": 0.3333333333333333,
+      "correct": 5,
+      "loss": 1.108980655670166,
+      "n": 15
+    },
+    "pure_sha": "30f8e673c71880448c77103a6601f9459d58e81ce23dee2ac09e902ecdd7f6d4",
+    "seed": 1
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "22da8c875999a42b312b008e73ebe637bfa66ebbffcfec0fade496719a92cc4d",
+    "best_epoch": 78,
+    "core": "lrc_real",
+    "dataset": "AtrialFibrillation",
+    "epochs": 88,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.4,
+      "correct": 6,
+      "loss": 1.0961346626281738,
+      "n": 15
+    },
+    "full_sha": "22c93a5ba4d3badaefa569af98f5d7ac91268985ab68329883669f40ed400579",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.4,
+      "correct": 6,
+      "loss": 1.096245527267456,
+      "n": 15
+    },
+    "original_sha": "0ca186a33e769585cf8978bddca42c2ef891279c569ff54938c7ac39f561bb5f",
+    "pure": {
+      "accuracy": 0.3333333333333333,
+      "correct": 5,
+      "loss": 1.0993272066116333,
+      "n": 15
+    },
+    "pure_sha": "e4fb677779b9e0028f34bcca801577a612e5df5c207201d3b33919988e24bc51",
+    "seed": 1
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "0e3684e07977e091fd904d4c5854e3662d28534d8dc71ebb582fe6618dd5afa8",
+    "best_epoch": 49,
+    "core": "lru",
+    "dataset": "AtrialFibrillation",
+    "epochs": 59,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.4,
+      "correct": 6,
+      "loss": 1.084087610244751,
+      "n": 15
+    },
+    "full_sha": "f3f9ac09f6909d889dc6c1dcfeb2ad041fdb55cf544da2aedce23be87b1bc882",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.4,
+      "correct": 6,
+      "loss": 1.082112193107605,
+      "n": 15
+    },
+    "original_sha": "015af537b45a3fe759b88e622dbf8cebe374340cc81d001dcc262b5b6956fbaa",
+    "pure": {
+      "accuracy": 0.3333333333333333,
+      "correct": 5,
+      "loss": 1.1400760412216187,
+      "n": 15
+    },
+    "pure_sha": "f244cfa1881fabd2bdc9fcc439a174a1a8bbbe0a0b29091bc07e56cae20b1586",
+    "seed": 1
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "32a279ebd2e0c6cdadaa227bfdc74119228e0791945045f7ce615502126214f6",
+    "best_epoch": 24,
+    "core": "mamba2",
+    "dataset": "AtrialFibrillation",
+    "epochs": 34,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.4666666666666667,
+      "correct": 7,
+      "loss": 1.0620414018630981,
+      "n": 15
+    },
+    "full_sha": "edae34b070d57f95f497b518d9afe4159b123ac99c075cdfac63a0bd23982597",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.4666666666666667,
+      "correct": 7,
+      "loss": 1.0621775388717651,
+      "n": 15
+    },
+    "original_sha": "b074a629e842712dcd55c2ededb53e1443bb209ba11c422d33f3386b25f8c854",
+    "pure": {
+      "accuracy": 0.4,
+      "correct": 6,
+      "loss": 1.0817192792892456,
+      "n": 15
+    },
+    "pure_sha": "04626172c08a585f7eb78a340c0ebe6c69e6317d443b2b3995d68f1a8795d11e",
+    "seed": 1
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "0dabc4fe8d42280fa90bbd3359b83874d610111b94261de2df428f8a4ad237a0",
+    "best_epoch": 49,
+    "core": "mamba3",
+    "dataset": "AtrialFibrillation",
+    "epochs": 59,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.7333333333333333,
+      "correct": 11,
+      "loss": 1.0181019306182861,
+      "n": 15
+    },
+    "full_sha": "605be42102b8f1c8a45b3bc976b27ded8edd09e0bfb03d648919bf0d8e2dd928",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.7333333333333333,
+      "correct": 11,
+      "loss": 1.017695665359497,
+      "n": 15
+    },
+    "original_sha": "b47fcf09dffb57ff1a959cc220984be2d54d7d40839c783885d6c26ad3ed7c65",
+    "pure": {
+      "accuracy": 0.6,
+      "correct": 9,
+      "loss": 1.0456079244613647,
+      "n": 15
+    },
+    "pure_sha": "58716c58db36f4342432ccdc048590f27bb068beb985b2dda22366b2a351c05d",
+    "seed": 1
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "84831f48cdf0c9b620a5421a9ef8e20e3d37ca6040fa987f3e8b75cdf6498ee6",
+    "best_epoch": 41,
+    "core": "linoss_im",
+    "dataset": "AtrialFibrillation",
+    "epochs": 51,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.4666666666666667,
+      "correct": 7,
+      "loss": 1.1313029527664185,
+      "n": 15
+    },
+    "full_sha": "329589ea19e6fc85290dfbd08dd74034a06a4695ef7a6737e9f669debb14d867",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.4666666666666667,
+      "correct": 7,
+      "loss": 1.131301760673523,
+      "n": 15
+    },
+    "original_sha": "7ac6a2fbdf2c49e565c3b3abc79250fa5c987781a4448b9e027d7b995dfa5f6b",
+    "pure": {
+      "accuracy": 0.4666666666666667,
+      "correct": 7,
+      "loss": 1.1492514610290527,
+      "n": 15
+    },
+    "pure_sha": "9422777e15afea16340880b3a375cc2c6a3b6e5b8950c5fe6fad72ed1d7b7290",
+    "seed": 2
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "7f0287d8590cc5e3c34a57ddf4d3877dac2a0ef943c3239b6c0bff521b327c7a",
+    "best_epoch": 76,
+    "core": "lrc_real",
+    "dataset": "AtrialFibrillation",
+    "epochs": 86,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.3333333333333333,
+      "correct": 5,
+      "loss": 1.0988272428512573,
+      "n": 15
+    },
+    "full_sha": "a8bbefc718051e05cf590a2c41211b75c724ec3aa125c333dd210a0006f32a59",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.3333333333333333,
+      "correct": 5,
+      "loss": 1.0990679264068604,
+      "n": 15
+    },
+    "original_sha": "c0098c659aaaab6fff8789594d95de10bdabc5636d7a73c5745cfe88b9f54e94",
+    "pure": {
+      "accuracy": 0.3333333333333333,
+      "correct": 5,
+      "loss": 1.1030274629592896,
+      "n": 15
+    },
+    "pure_sha": "93dc6749cc10bbb56888f72f047d8c19e8e73bc6fea56b556e31d6638e4ac848",
+    "seed": 2
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "4e92eca65b26f4305be7016efb4afc4e984650d2196c21ccf3beed9ed02e713c",
+    "best_epoch": 34,
+    "core": "lru",
+    "dataset": "AtrialFibrillation",
+    "epochs": 44,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.4666666666666667,
+      "correct": 7,
+      "loss": 1.124049425125122,
+      "n": 15
+    },
+    "full_sha": "a00183bf9f193fa30c0902eec588512fcbe9127a2f0207365192766c5de77195",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.4666666666666667,
+      "correct": 7,
+      "loss": 1.12362539768219,
+      "n": 15
+    },
+    "original_sha": "f5f56eb07c28aa9b1d1ca5f71945dc4ff77baa2a08781eacb02e30ec47c4cc4b",
+    "pure": {
+      "accuracy": 0.4666666666666667,
+      "correct": 7,
+      "loss": 1.139434814453125,
+      "n": 15
+    },
+    "pure_sha": "b1420f402778d28b8ac152967aa9ca56f64b658bc4c707206e62c801f77e6e79",
+    "seed": 2
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "dceb80ac57bf0090ae788d360bd07d62a65c99a1594d2a9f49d2b5598f6251ee",
+    "best_epoch": 21,
+    "core": "mamba2",
+    "dataset": "AtrialFibrillation",
+    "epochs": 31,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.4,
+      "correct": 6,
+      "loss": 1.1838632822036743,
+      "n": 15
+    },
+    "full_sha": "f75715875f32b4f3fa3524f5d2688f1ac74deff7b1126775cbe577e3037aa1a3",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.4,
+      "correct": 6,
+      "loss": 1.1838523149490356,
+      "n": 15
+    },
+    "original_sha": "a3ce0556e4d6b02682214b39aa8a30ace1fedd55d96e299e15aa2e67771f39b6",
+    "pure": {
+      "accuracy": 0.3333333333333333,
+      "correct": 5,
+      "loss": 1.1943238973617554,
+      "n": 15
+    },
+    "pure_sha": "457731903354666b89225056a196e2d54966e8b350ef392b98d573a34a038191",
+    "seed": 2
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "79e1c92bab9447035442b60b0f4f65228687424ee038d5671cf4faf785c82a7e",
+    "best_epoch": 29,
+    "core": "mamba3",
+    "dataset": "AtrialFibrillation",
+    "epochs": 39,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.5333333333333333,
+      "correct": 8,
+      "loss": 1.1447917222976685,
+      "n": 15
+    },
+    "full_sha": "e87063704ed0f7883e0def10b0a61076cd7ab82e79e50dfa0cb9b8f18c6fadc2",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.5333333333333333,
+      "correct": 8,
+      "loss": 1.1450742483139038,
+      "n": 15
+    },
+    "original_sha": "3b4699953ad10c2ca241c2627526ae4c07ea731dfca208f8ca3e08228733611c",
+    "pure": {
+      "accuracy": 0.4666666666666667,
+      "correct": 7,
+      "loss": 1.1553610563278198,
+      "n": 15
+    },
+    "pure_sha": "9b595e25ba0294262221998eacc655fb9db75bac8d57c4d632cc8bf8aa5c25d3",
+    "seed": 2
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "0597adbccaa550447e4311c92bbe0d064eff5127b53583e4760926d284bb4e4e",
+    "best_epoch": 5,
+    "core": "linoss_im",
+    "dataset": "AtrialFibrillation",
+    "epochs": 15,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.3333333333333333,
+      "correct": 5,
+      "loss": 1.1360639333724976,
+      "n": 15
+    },
+    "full_sha": "d2a92db960e45460473d272766afab5f759c9fd8ae071b1d84a777471e5421e3",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.3333333333333333,
+      "correct": 5,
+      "loss": 1.1360639333724976,
+      "n": 15
+    },
+    "original_sha": "93117d087d4597884fdec934e5e527f475e5848008ae2c5c4b414aaf0813aaca",
+    "pure": {
+      "accuracy": 0.3333333333333333,
+      "correct": 5,
+      "loss": 1.1362113952636719,
+      "n": 15
+    },
+    "pure_sha": "a4795f842222102089bd78f365e849c64c5f1bc29eb0c124b5f12bc1db47c393",
+    "seed": 42
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "122d780e9e1a3f05b03138bead11c713d24b2940034b96e7f0e2c67f99f86d48",
+    "best_epoch": 54,
+    "core": "lrc_real",
+    "dataset": "AtrialFibrillation",
+    "epochs": 64,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.4,
+      "correct": 6,
+      "loss": 1.097720742225647,
+      "n": 15
+    },
+    "full_sha": "7d389df3fb01e7011347f59a20e4faf6c4b28f339a437cbc1dd685228a2926f4",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.4,
+      "correct": 6,
+      "loss": 1.097731351852417,
+      "n": 15
+    },
+    "original_sha": "ffa72f5d1f9c422aef85a5f693c907bc4377b7b6dadc4ca30e1e4c6daa475dd0",
+    "pure": {
+      "accuracy": 0.3333333333333333,
+      "correct": 5,
+      "loss": 1.0984028577804565,
+      "n": 15
+    },
+    "pure_sha": "b4e0f6c656e49ef8953567416d886ff721d04ab858a39927ab122185bf2d10fd",
+    "seed": 42
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "18e41f7a7f27ff7d58240bb114f9e6116e1beb5deb05be4ad6b933734ba73b1f",
+    "best_epoch": 39,
+    "core": "lru",
+    "dataset": "AtrialFibrillation",
+    "epochs": 49,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.3333333333333333,
+      "correct": 5,
+      "loss": 1.1100423336029053,
+      "n": 15
+    },
+    "full_sha": "1c8cfec6c4befe73331cf2dcd52c160ecef251e0eec9e140de9478551e1a0d86",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.3333333333333333,
+      "correct": 5,
+      "loss": 1.1099234819412231,
+      "n": 15
+    },
+    "original_sha": "b727c86958234fe46ca13907f7e460d12d00b5a968efeeb8c0437b935dad49c2",
+    "pure": {
+      "accuracy": 0.3333333333333333,
+      "correct": 5,
+      "loss": 1.1444495916366577,
+      "n": 15
+    },
+    "pure_sha": "53b604424eb9a36c844e78d87369816e63f15f21a331feb24725cbd2cfc59dc3",
+    "seed": 42
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "aa59f546e937729b129fc3b8ffd32b5535d673bc2ddc4ef43144caca18f87af2",
+    "best_epoch": 40,
+    "core": "mamba2",
+    "dataset": "AtrialFibrillation",
+    "epochs": 50,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.3333333333333333,
+      "correct": 5,
+      "loss": 1.1214200258255005,
+      "n": 15
+    },
+    "full_sha": "1fef87f0bf796203fc93c66a644e91bf37241171c4a1a564382292e566d0ebfe",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.3333333333333333,
+      "correct": 5,
+      "loss": 1.1213523149490356,
+      "n": 15
+    },
+    "original_sha": "231c9daa75ee52d966d9a6a19e8e93c7a630258f94324f659b24d00316267d4a",
+    "pure": {
+      "accuracy": 0.26666666666666666,
+      "correct": 4,
+      "loss": 1.148181438446045,
+      "n": 15
+    },
+    "pure_sha": "b4fcf5de8e57abf646839b7f1f99bfef2f97c8e38e1121aa26ef9da0d45c4ede",
+    "seed": 42
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "54fb98deb844d7be02cb5c5b857a0e74f2fff0e529f0e78add28be796bdb7179",
+    "best_epoch": 36,
+    "core": "mamba3",
+    "dataset": "AtrialFibrillation",
+    "epochs": 46,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.6,
+      "correct": 9,
+      "loss": 1.0617907047271729,
+      "n": 15
+    },
+    "full_sha": "f9d6113d1c37fef81c09029ddc20e219b72bb8d5b8cfd74a06c969a31efd7540",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.6,
+      "correct": 9,
+      "loss": 1.062036395072937,
+      "n": 15
+    },
+    "original_sha": "004ec76a051ec0c55af44eacc55ce60b6ffe02a16c44b44df6385f52030649af",
+    "pure": {
+      "accuracy": 0.3333333333333333,
+      "correct": 5,
+      "loss": 1.0924410820007324,
+      "n": 15
+    },
+    "pure_sha": "cbb6bca19dca7097ffc879f4a27383870de45f4be36e880f19a9eca172f3a55d",
+    "seed": 42
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "e6dd12ac542f17317f303ba170e28fb9a7f964d9aa549e5660dd75909462a663",
+    "best_epoch": 22,
+    "core": "linoss_im",
+    "dataset": "AtrialFibrillation",
+    "epochs": 32,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.4,
+      "correct": 6,
+      "loss": 1.1044259071350098,
+      "n": 15
+    },
+    "full_sha": "fe424daa89007cc5437d01243c2f05b76d77d2d42313cb0ae947505c978f0a33",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.4,
+      "correct": 6,
+      "loss": 1.1044158935546875,
+      "n": 15
+    },
+    "original_sha": "f2ca356789b44f6322f307348346d6c264036ba6fb58a495bf87dbe743dcdffa",
+    "pure": {
+      "accuracy": 0.4,
+      "correct": 6,
+      "loss": 1.1100751161575317,
+      "n": 15
+    },
+    "pure_sha": "b09f1613f9777cbed628f0a3173f61a097fe4eec684d041daad96d21853c8aa0",
+    "seed": 2021
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "5ea0f7503df3b532a1b7740ea1a91d6c7dcbda3d7c953fde7c3970c0606ab510",
+    "best_epoch": 86,
+    "core": "lrc_real",
+    "dataset": "AtrialFibrillation",
+    "epochs": 96,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.5333333333333333,
+      "correct": 8,
+      "loss": 1.0932508707046509,
+      "n": 15
+    },
+    "full_sha": "72a781e56b424ad8ca93604840d3b4f1d3ab857e6ee6e9a0e02040ea7e69987a",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.5333333333333333,
+      "correct": 8,
+      "loss": 1.0874865055084229,
+      "n": 15
+    },
+    "original_sha": "d5c9b7f2c5322959edd8e2314c920d9bd0beca9a6c3c70afb29297fe3a73985c",
+    "pure": {
+      "accuracy": 0.3333333333333333,
+      "correct": 5,
+      "loss": 1.1005364656448364,
+      "n": 15
+    },
+    "pure_sha": "124b15865b6e1eb3e7e04966099c77a044dc5cd067c71e23302b5bad6472a6e0",
+    "seed": 2021
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "8b53a1a8783e695034e4aba996e009290ae0d2615bb2554e5954139d958da841",
+    "best_epoch": 37,
+    "core": "lru",
+    "dataset": "AtrialFibrillation",
+    "epochs": 47,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.4,
+      "correct": 6,
+      "loss": 1.1091302633285522,
+      "n": 15
+    },
+    "full_sha": "1bce58784b220437f83c19440f88c60345bdf74c43dc6ff23a87ee66cd240d88",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.4,
+      "correct": 6,
+      "loss": 1.1086252927780151,
+      "n": 15
+    },
+    "original_sha": "0abcdad9e3f77e44080c506ed23b1197ec903a89f64d93f7dcd10b6a8f8358e5",
+    "pure": {
+      "accuracy": 0.26666666666666666,
+      "correct": 4,
+      "loss": 1.1393380165100098,
+      "n": 15
+    },
+    "pure_sha": "ca9806c9120efd8b9540c14cd549b7537093a1e8cf1e997b806eface131e06b3",
+    "seed": 2021
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "f581c5c8ecc3abf54775e357b50beb50e5e0d133c3f9524061bf4d075966d5a1",
+    "best_epoch": 9,
+    "core": "mamba2",
+    "dataset": "AtrialFibrillation",
+    "epochs": 19,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.4,
+      "correct": 6,
+      "loss": 1.0910007953643799,
+      "n": 15
+    },
+    "full_sha": "5bd378a2587e84e537202641c5c6c106a30ff48f9c6018808aba0613af1f43d1",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.4,
+      "correct": 6,
+      "loss": 1.0910013914108276,
+      "n": 15
+    },
+    "original_sha": "9f316046fbf8074383c89cb831d61d8dba2904a8cfb4ac741e847141c0c64e7d",
+    "pure": {
+      "accuracy": 0.4,
+      "correct": 6,
+      "loss": 1.0915637016296387,
+      "n": 15
+    },
+    "pure_sha": "b881f13c1d585522ce5dd7ce05500658d371e175cdcbac2e6365ca5bc97ece09",
+    "seed": 2021
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "b2623dd3c1b6066e92401b95d50e21408060904d5c8e12b1439ffbd4d290af3d",
+    "best_epoch": 44,
+    "core": "mamba3",
+    "dataset": "AtrialFibrillation",
+    "epochs": 54,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.4666666666666667,
+      "correct": 7,
+      "loss": 1.11826753616333,
+      "n": 15
+    },
+    "full_sha": "b4922a169baa334cdf385c8d0fea86db6bdadf25feac94730d6eb7c4439e8e57",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.4666666666666667,
+      "correct": 7,
+      "loss": 1.1185672283172607,
+      "n": 15
+    },
+    "original_sha": "1c7250e86817c14fd22caafdf8a32c55ca5753d67f3458055f2a136e1f3bd34c",
+    "pure": {
+      "accuracy": 0.4,
+      "correct": 6,
+      "loss": 1.1599427461624146,
+      "n": 15
+    },
+    "pure_sha": "38f88ddfef64a171098f05c8989449ec4d7f14330c13c278660b24e72e1c2b3d",
+    "seed": 2021
+  }
+]

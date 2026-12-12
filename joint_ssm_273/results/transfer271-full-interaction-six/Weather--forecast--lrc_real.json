@@ -1,0 +1,35 @@
+{
+  "dataset": "Weather",
+  "graph_sha": "22df2d246ef872c1439cb09f18d890608b500b87c948b4f84f743344702d114d",
+  "task": "forecast",
+  "core": "lrc_real",
+  "seed": 2021,
+  "pure_sha": "ee059ef2dc73fced399f1f64c733f1810bd314a926cd070671be2daa9acbade1",
+  "old_sha": "38c4428700d1ec513fa40c95728a1cc6f4ca41753df22b8ea4cdcaf3f9ca2a05",
+  "new_sha": "99b26ec1e2d477ccb081b6b631a7c290eb629afc558b1efc6630d64fc6ab2ec1",
+  "parameters_added": 768,
+  "val": {
+    "pure": 0.41182775226450424,
+    "old": 0.411151973699302,
+    "new": 0.4110540401348009,
+    "old_mae": 0.32842348127986626,
+    "new_mae": 0.3278472930260591,
+    "change_pct": -0.02381931031972817,
+    "count": 10432800,
+    "revision_blocked": 0.41060216212203
+  },
+  "test": {
+    "pure": 0.18653484575133308,
+    "old": 0.1846289777873192,
+    "new": 0.18467314760031714,
+    "old_mae": 0.2669212551839894,
+    "new_mae": 0.26673379059992347,
+    "change_pct": 0.023923553890226046,
+    "count": 21055104,
+    "revision_blocked": 0.1844578999471598
+  },
+  "judge": "inconclusive",
+  "interaction": "e_plus_r_plus_e_times_r",
+  "additive": null,
+  "product": null
+}

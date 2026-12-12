@@ -1,0 +1,35 @@
+{
+  "dataset": "Electricity",
+  "graph_sha": "cb7bbd4d7d4de8b66a94e0594000d8152805b6e1f73c94cc87322c20072a2995",
+  "task": "impute",
+  "core": "lrc_real",
+  "seed": 2021,
+  "pure_sha": "9869d40a69365ae117d66f99536b8ecdaf25201546b915cfa6968202558397cb",
+  "old_sha": "8a22aa3b84fcd9e12a227f666b218d994447579a8be773f921924d9bbbb48420",
+  "new_sha": "4a658419c989f3e59183a9c787a61797b77015eab1c1aa66b4a40e17b15c7796",
+  "parameters_added": 768,
+  "val": {
+    "pure": 0.13004821283452986,
+    "old": 0.12823823403595785,
+    "new": 0.12752378994893102,
+    "old_mae": 0.24477829294848266,
+    "new_mae": 0.24433977406912585,
+    "change_pct": -0.5571225246493228,
+    "count": 19545048,
+    "revision_blocked": 0.13760137392748142
+  },
+  "test": {
+    "pure": 0.17531442391481308,
+    "old": 0.17446863967431595,
+    "new": 0.17378643339191108,
+    "old_mae": 0.2972028125339399,
+    "new_mae": 0.2968077675283799,
+    "change_pct": -0.3910194311587234,
+    "count": 39791160,
+    "revision_blocked": 0.1823861210346572
+  },
+  "judge": "inconclusive",
+  "interaction": "e_plus_r_plus_e_times_r",
+  "additive": null,
+  "product": null
+}

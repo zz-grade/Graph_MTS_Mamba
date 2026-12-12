@@ -1,0 +1,35 @@
+{
+  "dataset": "Weather",
+  "graph_sha": "22df2d246ef872c1439cb09f18d890608b500b87c948b4f84f743344702d114d",
+  "task": "forecast",
+  "core": "lru",
+  "seed": 2021,
+  "pure_sha": "c97581ea0080766231e737276bb0a55e555ed5084011e1f297d8e894466c42e4",
+  "old_sha": "f5b4ba5f1a35f259c89338e2b5dd6d73d47a297d3a6b59ed46635efa60bd2846",
+  "new_sha": "36fad48792935bd0fbabebb3a572a8caf11c4a79fde67f5dcd47a7d7d938d1e2",
+  "parameters_added": 768,
+  "val": {
+    "pure": 0.3981005942219074,
+    "old": 0.4049292923945298,
+    "new": 0.40258521999168556,
+    "old_mae": 0.32481819971574644,
+    "new_mae": 0.3211704459554755,
+    "change_pct": -0.5788843748454675,
+    "count": 10432800,
+    "revision_blocked": 0.40216800759293614
+  },
+  "test": {
+    "pure": 0.18035024352745982,
+    "old": 0.17397852296917415,
+    "new": 0.17464019337542483,
+    "old_mae": 0.2574950695848901,
+    "new_mae": 0.2588495825077397,
+    "change_pct": 0.38031729144401005,
+    "count": 21055104,
+    "revision_blocked": 0.17443628355987928
+  },
+  "judge": "inconclusive",
+  "interaction": "e_plus_r_plus_e_times_r",
+  "additive": null,
+  "product": null
+}

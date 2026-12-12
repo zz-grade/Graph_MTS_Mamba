@@ -1,0 +1,1502 @@
+[
+  {
+    "core": "linoss_im",
+    "dataset": "UWaveGestureLibrary",
+    "dense_trainable": 49664,
+    "fixed": 1,
+    "frozen271": {
+      "accuracy": 0.871875,
+      "correct": 279,
+      "loss": 0.646531879901886,
+      "n": 320
+    },
+    "groups": 1,
+    "harmed": 2,
+    "pure": {
+      "accuracy": 0.859375,
+      "correct": 275,
+      "loss": 0.6395033597946167,
+      "n": 320
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.86875,
+        "correct": 278,
+        "loss": 0.6432725191116333,
+        "n": 320
+      },
+      "best_epoch": 6,
+      "config": "c69d41ad945d5b824634e53429df9a322b08fb74f69b2ec947e4dae16ddf8392",
+      "data": {
+        "TEST": "517dbc817c3f181c64727a84ee8bd0cedd3554346042898b9107010b690c331a",
+        "TRAIN": "cb7cd8cb995775d30dacbfd5c2a9cb3a80dfbd186fd444294bae70c9162dead1"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 16,
+      "frozen_state": "ea7c46f0973a399bff51d5892abcf988414745ced0e0fbe5db51d33918b91110",
+      "graph": "d1bd5014984f5b36bea299063a1039578751c6c9e292da451850bb2564bb0976",
+      "initial": "f18f96dc9ae33385255f89c9e11ad642eed125f926027e80aa6732ca7262a890",
+      "kind": "linoss_im",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 74376,
+      "parent_best_epoch": 47,
+      "parent_checkpoint": "1ae8b7d88918a69e34bae22bb0312df3b6da3051d43f48e8bc9fb30fa057a285",
+      "protocol": "303-271matched-r32-27",
+      "seed": 0,
+      "sha256": "1593d5799f91ec4d9e8b363e1c881b9d29b665293a70bcab9661e6044ee8866c",
+      "source": "67842fe12f17bd5c2cb1108e276beba1695687166ff1574456f633ff87de013d",
+      "trainable": 52736,
+      "training_flow": 0,
+      "whole_init": "f87db51f07cb9c39137c8dfe06c7ee68443257c85386c5c5b98d5838fff76c8c"
+    },
+    "seed": 0
+  },
+  {
+    "core": "lrc_real",
+    "dataset": "UWaveGestureLibrary",
+    "dense_trainable": 49664,
+    "fixed": 15,
+    "frozen271": {
+      "accuracy": 0.421875,
+      "correct": 135,
+      "loss": 1.7300176620483398,
+      "n": 320
+    },
+    "groups": 1,
+    "harmed": 16,
+    "pure": {
+      "accuracy": 0.409375,
+      "correct": 131,
+      "loss": 1.772401213645935,
+      "n": 320
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.41875,
+        "correct": 134,
+        "loss": 1.7116219997406006,
+        "n": 320
+      },
+      "best_epoch": 9,
+      "config": "5037569a8782fae083e8c0474a5051d3d0050ae97d6bf9f3511ef8f8bcfda98c",
+      "data": {
+        "TEST": "517dbc817c3f181c64727a84ee8bd0cedd3554346042898b9107010b690c331a",
+        "TRAIN": "cb7cd8cb995775d30dacbfd5c2a9cb3a80dfbd186fd444294bae70c9162dead1"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 19,
+      "frozen_state": "c86f64c9e3d3e8c028a37049dcd4d9e11f4e0a5ffee719608c74ed1cc3f7e71c",
+      "graph": "d1bd5014984f5b36bea299063a1039578751c6c9e292da451850bb2564bb0976",
+      "initial": "2d8769de21a8c170f547f95cf3d8abc528cd1f7c3d80c8270be27d7dc43b96e5",
+      "kind": "lrc_real",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 91784,
+      "parent_best_epoch": 59,
+      "parent_checkpoint": "9f0146d92c18137d6b3b4439bac3dc2076ad6c3afbc9cecdc874affb2a153289",
+      "protocol": "303-271matched-r32-27",
+      "seed": 0,
+      "sha256": "2f8fc38070cfe93057924f2b96f1feb4f103ff9073ce9f5398ce4cdf1bfe8209",
+      "source": "aeb1873f1c1f49577bb6b9c12108a3f40965abbea26abc97bf6a3e35be4d0ba2",
+      "trainable": 52736,
+      "training_flow": 0,
+      "whole_init": "8d1b8a26521a099809753dabfb25a38c17903c5b1bacf36b3f5f737bd55c506c"
+    },
+    "seed": 0
+  },
+  {
+    "core": "lru",
+    "dataset": "UWaveGestureLibrary",
+    "dense_trainable": 49664,
+    "fixed": 0,
+    "frozen271": {
+      "accuracy": 0.859375,
+      "correct": 275,
+      "loss": 0.7907401323318481,
+      "n": 320
+    },
+    "groups": 1,
+    "harmed": 0,
+    "pure": {
+      "accuracy": 0.85,
+      "correct": 272,
+      "loss": 0.8002296686172485,
+      "n": 320
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.859375,
+        "correct": 275,
+        "loss": 0.7811128497123718,
+        "n": 320
+      },
+      "best_epoch": 10,
+      "config": "c3047ec8a2174b3230449a7ea458a87fe690d6ea14e75a25dfff339cd6494944",
+      "data": {
+        "TEST": "517dbc817c3f181c64727a84ee8bd0cedd3554346042898b9107010b690c331a",
+        "TRAIN": "cb7cd8cb995775d30dacbfd5c2a9cb3a80dfbd186fd444294bae70c9162dead1"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 20,
+      "frozen_state": "7e905de037c2786fef8457595a1f4096da739c01f2acd9ea0ca63d30c99430e0",
+      "graph": "d1bd5014984f5b36bea299063a1039578751c6c9e292da451850bb2564bb0976",
+      "initial": "bf59f8237df75eaf674f3bad43f109aa7ff47fd78027aa24806d11e58b2d5eb8",
+      "kind": "lru",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 123784,
+      "parent_best_epoch": 45,
+      "parent_checkpoint": "13cdc9738275b3854d7903143c375714f221d1d094c2b3df220eef2cdba4d73e",
+      "protocol": "303-271matched-r32-27",
+      "seed": 0,
+      "sha256": "c3d1312926dc4c149da13fe32a2f6a384f9feb186bedc30a2168b8a8fdf79f45",
+      "source": "31a6ac723c2c95bb5dbb4cce18939474f3b600f6b5fc4f55b8e1f2b77e12a2b5",
+      "trainable": 52736,
+      "training_flow": 0,
+      "whole_init": "e3cdf76b625d27999ae60d821416e9bb7947de50f1325fa8f3e07b116b30b398"
+    },
+    "seed": 0
+  },
+  {
+    "core": "mamba2",
+    "dataset": "UWaveGestureLibrary",
+    "dense_trainable": 49664,
+    "fixed": 0,
+    "frozen271": {
+      "accuracy": 0.8875,
+      "correct": 284,
+      "loss": 0.5049796104431152,
+      "n": 320
+    },
+    "groups": 1,
+    "harmed": 0,
+    "pure": {
+      "accuracy": 0.8875,
+      "correct": 284,
+      "loss": 0.505484402179718,
+      "n": 320
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.8875,
+        "correct": 284,
+        "loss": 0.5049859881401062,
+        "n": 320
+      },
+      "best_epoch": 1,
+      "config": "ceed34200da46e6d1b9fbd27e9912d8800efca3e0bf9cf4337696eefcadecdbe",
+      "data": {
+        "TEST": "517dbc817c3f181c64727a84ee8bd0cedd3554346042898b9107010b690c331a",
+        "TRAIN": "cb7cd8cb995775d30dacbfd5c2a9cb3a80dfbd186fd444294bae70c9162dead1"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 11,
+      "frozen_state": "bdd8423a007d7e2fc73ffbde47df7ae7382d792a09f868e3e7f6a7d7f7847c40",
+      "graph": "d1bd5014984f5b36bea299063a1039578751c6c9e292da451850bb2564bb0976",
+      "initial": "49c5a7cb2efa638aa7e624b6758be678f3fa8b009d42d471d47ddec6020279a0",
+      "kind": "mamba2",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 175648,
+      "parent_best_epoch": 23,
+      "parent_checkpoint": "2aad6abacda8570abaf91a122c82fd860b0abb09d4c98a7202864d8652b4c994",
+      "protocol": "303-271matched-r32-27",
+      "seed": 0,
+      "sha256": "87141bd599097c5cb47c9373ed2cceaba97fa7868099ec46d331b51c7b735913",
+      "source": "660c16dd01f2f5627e6ab13dac060d0ba46e0427e3d02a2a3c25b4ee3c1ec932",
+      "trainable": 52736,
+      "training_flow": 0,
+      "whole_init": "2f32241fa66cff9437abbab0620f0a702c910649a7fdc893c6b3c01b5f218ff2"
+    },
+    "seed": 0
+  },
+  {
+    "core": "mamba3",
+    "dataset": "UWaveGestureLibrary",
+    "dense_trainable": 49664,
+    "fixed": 0,
+    "frozen271": {
+      "accuracy": 0.93125,
+      "correct": 298,
+      "loss": 0.380998820066452,
+      "n": 320
+    },
+    "groups": 1,
+    "harmed": 0,
+    "pure": {
+      "accuracy": 0.928125,
+      "correct": 297,
+      "loss": 0.38078945875167847,
+      "n": 320
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.93125,
+        "correct": 298,
+        "loss": 0.380216509103775,
+        "n": 320
+      },
+      "best_epoch": 4,
+      "config": "7bd7c2bb8163c63f38c9da2ff75b91c2b1322e87b9d230be3e62b9aeec46a564",
+      "data": {
+        "TEST": "517dbc817c3f181c64727a84ee8bd0cedd3554346042898b9107010b690c331a",
+        "TRAIN": "cb7cd8cb995775d30dacbfd5c2a9cb3a80dfbd186fd444294bae70c9162dead1"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 14,
+      "frozen_state": "922f7136f44b5f25b8925dc7cf1f7494218b992be2f92860b1526959737b2410",
+      "graph": "d1bd5014984f5b36bea299063a1039578751c6c9e292da451850bb2564bb0976",
+      "initial": "cfd97113be73ca1481cbe3960eda9837de5af0562a3e999aa3dac0d0546b1def",
+      "kind": "mamba3",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 178712,
+      "parent_best_epoch": 19,
+      "parent_checkpoint": "a016d2be65d143059c4bbe1d4478bfe9a35bd48bee8917ecbabc50d42c0fa975",
+      "protocol": "303-271matched-r32-27",
+      "seed": 0,
+      "sha256": "bdd369480a419483b66aa599ce61a592921a50c5f35664a50a54d79b9381c11c",
+      "source": "b0c59ccda10a565f41a15f3a6df8173b7b56d80d2570a9ce613a3d9e150fed0b",
+      "trainable": 52736,
+      "training_flow": 0,
+      "whole_init": "ef5958508be04cae2754871854b6f3edbd56fdc7ea88fb7cd4b14105741e2fad"
+    },
+    "seed": 0
+  },
+  {
+    "core": "linoss_im",
+    "dataset": "UWaveGestureLibrary",
+    "dense_trainable": 49664,
+    "fixed": 0,
+    "frozen271": {
+      "accuracy": 0.896875,
+      "correct": 287,
+      "loss": 0.5150473117828369,
+      "n": 320
+    },
+    "groups": 1,
+    "harmed": 0,
+    "pure": {
+      "accuracy": 0.896875,
+      "correct": 287,
+      "loss": 0.5153654217720032,
+      "n": 320
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.896875,
+        "correct": 287,
+        "loss": 0.5134183168411255,
+        "n": 320
+      },
+      "best_epoch": 3,
+      "config": "2ad7e0444b0df917298e39d7e9beaeda5481ccd124a788ef98c4d3e8c7603aef",
+      "data": {
+        "TEST": "517dbc817c3f181c64727a84ee8bd0cedd3554346042898b9107010b690c331a",
+        "TRAIN": "cb7cd8cb995775d30dacbfd5c2a9cb3a80dfbd186fd444294bae70c9162dead1"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 13,
+      "frozen_state": "280fa9e0160ed5c1bafee4016716a9407600b94b9365fe6bd98afd723c85d32f",
+      "graph": "d1bd5014984f5b36bea299063a1039578751c6c9e292da451850bb2564bb0976",
+      "initial": "d147b302b46ed9cc0da67ceedc2dc61af271308402c88eff4a3fb33267b87f25",
+      "kind": "linoss_im",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 74376,
+      "parent_best_epoch": 56,
+      "parent_checkpoint": "4f437d3eeb23a1252a0ed49434d13d70f4ca9bceea4ffae4975b2a41e1260124",
+      "protocol": "303-271matched-r32-27",
+      "seed": 1,
+      "sha256": "c446c2da6f146b5c60c52701dbb5cfb8382454d854011a08a36a72dbde83b64e",
+      "source": "9ff0d212fe27ac3139184660e5385c4ec6613de5f5b3ab4f3c6be8a542cc241a",
+      "trainable": 52736,
+      "training_flow": 1,
+      "whole_init": "576702ff5f5f82b7de099758eaea5533ea62d028247533916dd5eea326be3067"
+    },
+    "seed": 1
+  },
+  {
+    "core": "lrc_real",
+    "dataset": "UWaveGestureLibrary",
+    "dense_trainable": 49664,
+    "fixed": 1,
+    "frozen271": {
+      "accuracy": 0.7,
+      "correct": 224,
+      "loss": 0.8862544894218445,
+      "n": 320
+    },
+    "groups": 1,
+    "harmed": 3,
+    "pure": {
+      "accuracy": 0.684375,
+      "correct": 219,
+      "loss": 0.9219976663589478,
+      "n": 320
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.69375,
+        "correct": 222,
+        "loss": 0.8824628591537476,
+        "n": 320
+      },
+      "best_epoch": 13,
+      "config": "9db5f107fa23f80e8d10cb33d38e9c25280642f52c238a1f3ac9eefacc5572fc",
+      "data": {
+        "TEST": "517dbc817c3f181c64727a84ee8bd0cedd3554346042898b9107010b690c331a",
+        "TRAIN": "cb7cd8cb995775d30dacbfd5c2a9cb3a80dfbd186fd444294bae70c9162dead1"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 23,
+      "frozen_state": "eb384b843a426214e9ecc7b2ea55a19c7c3655231414fdac6bcf8302f29ffb07",
+      "graph": "d1bd5014984f5b36bea299063a1039578751c6c9e292da451850bb2564bb0976",
+      "initial": "ddfd0b723fa80d4c1ef625d58bb39a810714c32fc7cd1182b70f9ec52682c2d4",
+      "kind": "lrc_real",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 91784,
+      "parent_best_epoch": 99,
+      "parent_checkpoint": "b2a0f943fe7950673eb150f4bacf003a079ca182612c6ed356d12807db679147",
+      "protocol": "303-271matched-r32-27",
+      "seed": 1,
+      "sha256": "321ca6c252bdbd702f8fb2fc0afa4e6be387b3d875bd200d7b6ebb87deb4c748",
+      "source": "082b54efaa04eeb706152501e70d91a4a93dd27d0210fd8133ca9aa54e745581",
+      "trainable": 52736,
+      "training_flow": 1,
+      "whole_init": "7f1cc82946e2a89302dc5d3f39b8fd403e776e98597841420d51e5c7ac13a3ee"
+    },
+    "seed": 1
+  },
+  {
+    "core": "lru",
+    "dataset": "UWaveGestureLibrary",
+    "dense_trainable": 49664,
+    "fixed": 1,
+    "frozen271": {
+      "accuracy": 0.8125,
+      "correct": 260,
+      "loss": 0.7677766680717468,
+      "n": 320
+    },
+    "groups": 1,
+    "harmed": 0,
+    "pure": {
+      "accuracy": 0.815625,
+      "correct": 261,
+      "loss": 0.7677592039108276,
+      "n": 320
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.815625,
+        "correct": 261,
+        "loss": 0.7676181197166443,
+        "n": 320
+      },
+      "best_epoch": 1,
+      "config": "18091ef86a590c5ef0064132e5058a4e984d8b579905626e14258652fe6dd264",
+      "data": {
+        "TEST": "517dbc817c3f181c64727a84ee8bd0cedd3554346042898b9107010b690c331a",
+        "TRAIN": "cb7cd8cb995775d30dacbfd5c2a9cb3a80dfbd186fd444294bae70c9162dead1"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 11,
+      "frozen_state": "7b59b293778374059d2f672f3d6bcbe15e61ef8883a6293f06159f9980ebe70e",
+      "graph": "d1bd5014984f5b36bea299063a1039578751c6c9e292da451850bb2564bb0976",
+      "initial": "59712167a52a9bb851aed29c2335f04853abfbba27ccce2ac6f707f54b962728",
+      "kind": "lru",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 123784,
+      "parent_best_epoch": 52,
+      "parent_checkpoint": "e5e4eec4d32da0c9a38afe5e4a92c910d24b50c17e3b59beba911110cae36b21",
+      "protocol": "303-271matched-r32-27",
+      "seed": 1,
+      "sha256": "5bb4377d273e018a52d548a420e36b1ba08c5a24431351037e45cd2adef60626",
+      "source": "296813c8b38cb3a1793735578ff381c4fa8408b752091aceb197148469385f41",
+      "trainable": 52736,
+      "training_flow": 1,
+      "whole_init": "2587001a66078697756efd9ebc4f0795ebf23abb7128ff19ffe61c51d032f518"
+    },
+    "seed": 1
+  },
+  {
+    "core": "mamba2",
+    "dataset": "UWaveGestureLibrary",
+    "dense_trainable": 49664,
+    "fixed": 0,
+    "frozen271": {
+      "accuracy": 0.86875,
+      "correct": 278,
+      "loss": 0.5174801349639893,
+      "n": 320
+    },
+    "groups": 1,
+    "harmed": 0,
+    "pure": {
+      "accuracy": 0.86875,
+      "correct": 278,
+      "loss": 0.517403781414032,
+      "n": 320
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.86875,
+        "correct": 278,
+        "loss": 0.5175341367721558,
+        "n": 320
+      },
+      "best_epoch": 1,
+      "config": "280d8a6f1b947bd9008060c36a5073bd1622ac33c2fd875f11d866de827f9135",
+      "data": {
+        "TEST": "517dbc817c3f181c64727a84ee8bd0cedd3554346042898b9107010b690c331a",
+        "TRAIN": "cb7cd8cb995775d30dacbfd5c2a9cb3a80dfbd186fd444294bae70c9162dead1"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 11,
+      "frozen_state": "9f299dff603894cf48f8c2eae73a4bde6eba1d2401f1fd1f66dd0903530847a0",
+      "graph": "d1bd5014984f5b36bea299063a1039578751c6c9e292da451850bb2564bb0976",
+      "initial": "38f06e558bb123c9a8155bf580a5427cfa556f4d48655ca1c747ca972872a1c8",
+      "kind": "mamba2",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 175648,
+      "parent_best_epoch": 25,
+      "parent_checkpoint": "1187f41cd2fefb5800721e33944329c852310f3fca9a0b6c0b853e3fceec1c91",
+      "protocol": "303-271matched-r32-27",
+      "seed": 1,
+      "sha256": "a369322aaa80e14868158d8a128fef5ddbd82c72dbda86d3bcf391da88240fe4",
+      "source": "4afd388a027e2086b86613b331cbd10b7c51b8ec34d068baf3030dfd3754436d",
+      "trainable": 52736,
+      "training_flow": 1,
+      "whole_init": "d634fdf2ed79c19b479de2382989b3cb752503773d21b667ed89bd4faa75664c"
+    },
+    "seed": 1
+  },
+  {
+    "core": "mamba3",
+    "dataset": "UWaveGestureLibrary",
+    "dense_trainable": 49664,
+    "fixed": 0,
+    "frozen271": {
+      "accuracy": 0.915625,
+      "correct": 293,
+      "loss": 0.42120593786239624,
+      "n": 320
+    },
+    "groups": 1,
+    "harmed": 0,
+    "pure": {
+      "accuracy": 0.9125,
+      "correct": 292,
+      "loss": 0.4277210831642151,
+      "n": 320
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.915625,
+        "correct": 293,
+        "loss": 0.4231737554073334,
+        "n": 320
+      },
+      "best_epoch": 14,
+      "config": "3d99f11bcaa7eec91470bdd59677d5afa73268dacbc97993f5bc57a88a048218",
+      "data": {
+        "TEST": "517dbc817c3f181c64727a84ee8bd0cedd3554346042898b9107010b690c331a",
+        "TRAIN": "cb7cd8cb995775d30dacbfd5c2a9cb3a80dfbd186fd444294bae70c9162dead1"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 24,
+      "frozen_state": "5a7215d12433b7b3f28f8d7f8cb57d6bd9d1c0f3c5bdb5e67afae4e88d61564b",
+      "graph": "d1bd5014984f5b36bea299063a1039578751c6c9e292da451850bb2564bb0976",
+      "initial": "644c9e2b02d733168580eb97815ff766c21ee95ac4f640102762f8e18ba7ef58",
+      "kind": "mamba3",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 178712,
+      "parent_best_epoch": 17,
+      "parent_checkpoint": "919426135b92cdb6c0458cf0d9564c3856f7b1de5757da16d90f8c1bea3904e0",
+      "protocol": "303-271matched-r32-27",
+      "seed": 1,
+      "sha256": "3d092c022200efd344e993895b6941044e47cb5bf090de01ce1d932958e557c5",
+      "source": "72b2097335d6f52837d12568bf86418e84d9d8566fd7efbcc53ea092d3094008",
+      "trainable": 52736,
+      "training_flow": 1,
+      "whole_init": "b3bf3371c49ed73a7d95799204b0aecd850c8695a6321dc97f7c14b163daa35e"
+    },
+    "seed": 1
+  },
+  {
+    "core": "linoss_im",
+    "dataset": "UWaveGestureLibrary",
+    "dense_trainable": 49664,
+    "fixed": 1,
+    "frozen271": {
+      "accuracy": 0.86875,
+      "correct": 278,
+      "loss": 0.574692964553833,
+      "n": 320
+    },
+    "groups": 1,
+    "harmed": 4,
+    "pure": {
+      "accuracy": 0.853125,
+      "correct": 273,
+      "loss": 0.5710209608078003,
+      "n": 320
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.859375,
+        "correct": 275,
+        "loss": 0.5843697786331177,
+        "n": 320
+      },
+      "best_epoch": 11,
+      "config": "5141124b5f5d49e14f5b612bcfc602381bf5dd28108a80ed8e213ab244e09a80",
+      "data": {
+        "TEST": "517dbc817c3f181c64727a84ee8bd0cedd3554346042898b9107010b690c331a",
+        "TRAIN": "cb7cd8cb995775d30dacbfd5c2a9cb3a80dfbd186fd444294bae70c9162dead1"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 21,
+      "frozen_state": "d7a2e1ccc13b37f1ff71fd5e4bc57a63f0d417a1d104c3b63da6ee457892820e",
+      "graph": "d1bd5014984f5b36bea299063a1039578751c6c9e292da451850bb2564bb0976",
+      "initial": "8bc53bd902a459f007c0ca3ba0b2e75733d880ce934298e73c371a95de91a23a",
+      "kind": "linoss_im",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 74376,
+      "parent_best_epoch": 57,
+      "parent_checkpoint": "fbba2351a1468d8aad5298ad8c6484eeabb4ba7d41a354def16195af0addb36e",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2,
+      "sha256": "3928669772383ba2ca25d971dd679bad61f262af189dbeb28e92e5f8f5598f9d",
+      "source": "a4fa3c452b0c298416a325e42933ee32d1d6e8187f021b4f7b3825aca9f94b2b",
+      "trainable": 52736,
+      "training_flow": 2,
+      "whole_init": "bb9bd8f04109347a2ca7ff1bc936933bedf6571f40d79c2fc9346c70617fb4d1"
+    },
+    "seed": 2
+  },
+  {
+    "core": "lrc_real",
+    "dataset": "UWaveGestureLibrary",
+    "dense_trainable": 49664,
+    "fixed": 10,
+    "frozen271": {
+      "accuracy": 0.23125,
+      "correct": 74,
+      "loss": 2.080113410949707,
+      "n": 320
+    },
+    "groups": 1,
+    "harmed": 0,
+    "pure": {
+      "accuracy": 0.18125,
+      "correct": 58,
+      "loss": 2.0818898677825928,
+      "n": 320
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.2625,
+        "correct": 84,
+        "loss": 2.0803961753845215,
+        "n": 320
+      },
+      "best_epoch": 4,
+      "config": "2234a2a50713726230859b8902abe1735ffc0b66d252f9b555a288e67bd4fc94",
+      "data": {
+        "TEST": "517dbc817c3f181c64727a84ee8bd0cedd3554346042898b9107010b690c331a",
+        "TRAIN": "cb7cd8cb995775d30dacbfd5c2a9cb3a80dfbd186fd444294bae70c9162dead1"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 14,
+      "frozen_state": "00de4ddc0347539d3dda9a593c177913ae5d0b9e0f6dbe3c7ab1802a13d327d3",
+      "graph": "d1bd5014984f5b36bea299063a1039578751c6c9e292da451850bb2564bb0976",
+      "initial": "0e18f035744b23c3321c1c9671ed3918a169758dcaaff238ad8f1c484a6ccaa6",
+      "kind": "lrc_real",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 91784,
+      "parent_best_epoch": 6,
+      "parent_checkpoint": "d482c6a78d8d84bea0deb2ec4a749325ea43a6311b938aa62c74ebbba200ca82",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2,
+      "sha256": "46b3d0b9a8ff7a52d19db6a130dfd6bffebfc91daccdfea6af83e70dde7e6996",
+      "source": "b5f173d793e1f967f8bbb2647d3b0f919f4de432479e07f327eb7aec805481bc",
+      "trainable": 52736,
+      "training_flow": 2,
+      "whole_init": "1b5a843375cb04a20fdb06d8728460bf61c365e9d1b02c59be2b18691448c3bc"
+    },
+    "seed": 2
+  },
+  {
+    "core": "lru",
+    "dataset": "UWaveGestureLibrary",
+    "dense_trainable": 49664,
+    "fixed": 0,
+    "frozen271": {
+      "accuracy": 0.83125,
+      "correct": 266,
+      "loss": 0.7708588242530823,
+      "n": 320
+    },
+    "groups": 1,
+    "harmed": 0,
+    "pure": {
+      "accuracy": 0.828125,
+      "correct": 265,
+      "loss": 0.7691658735275269,
+      "n": 320
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.83125,
+        "correct": 266,
+        "loss": 0.7708548307418823,
+        "n": 320
+      },
+      "best_epoch": 2,
+      "config": "b36f5cf535804699442a6b4bfa8feaed3a97b1db65d76a0198816b60189ae4d1",
+      "data": {
+        "TEST": "517dbc817c3f181c64727a84ee8bd0cedd3554346042898b9107010b690c331a",
+        "TRAIN": "cb7cd8cb995775d30dacbfd5c2a9cb3a80dfbd186fd444294bae70c9162dead1"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 12,
+      "frozen_state": "11bdf798e43916aaf9c597723578b7647b29659ebf794b279fc055a1588f97c3",
+      "graph": "d1bd5014984f5b36bea299063a1039578751c6c9e292da451850bb2564bb0976",
+      "initial": "6a13a6213561e02789b6fdcf797991cf51fab72d2ce8c82ea9bfc2702484939b",
+      "kind": "lru",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 123784,
+      "parent_best_epoch": 57,
+      "parent_checkpoint": "17d9a6ea86a22052ae20dbd9c8241eec760d0e2080a033bdb82dcb9bddc7cd35",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2,
+      "sha256": "3975f44e06d92224a3b7c6c713d4021442c50d241361f01153e1c5fe985958c5",
+      "source": "17278d2b59864f79195cf6ca119b16076adef9b650781d74c7a676b37dcad376",
+      "trainable": 52736,
+      "training_flow": 2,
+      "whole_init": "2ac0e8800bfb4c5468279153a0f7bcb09bd757309ae4259b039990625ceaa38c"
+    },
+    "seed": 2
+  },
+  {
+    "core": "mamba2",
+    "dataset": "UWaveGestureLibrary",
+    "dense_trainable": 49664,
+    "fixed": 0,
+    "frozen271": {
+      "accuracy": 0.85625,
+      "correct": 274,
+      "loss": 0.6170512437820435,
+      "n": 320
+    },
+    "groups": 1,
+    "harmed": 0,
+    "pure": {
+      "accuracy": 0.85625,
+      "correct": 274,
+      "loss": 0.6169486045837402,
+      "n": 320
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.85625,
+        "correct": 274,
+        "loss": 0.6170157194137573,
+        "n": 320
+      },
+      "best_epoch": 2,
+      "config": "ac09513e09b572dafd651e995c789faecfb6c072e1d0b80420894b31930e5c82",
+      "data": {
+        "TEST": "517dbc817c3f181c64727a84ee8bd0cedd3554346042898b9107010b690c331a",
+        "TRAIN": "cb7cd8cb995775d30dacbfd5c2a9cb3a80dfbd186fd444294bae70c9162dead1"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 12,
+      "frozen_state": "295015056a70f7fb260beb7068db04dbf6b8e9d3e3f0bc9e593244612d2ebe43",
+      "graph": "d1bd5014984f5b36bea299063a1039578751c6c9e292da451850bb2564bb0976",
+      "initial": "c1c570197f6687309c05934e0e2ff686b6affc23ecb35b7f3a9f31cfa07b3c97",
+      "kind": "mamba2",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 175648,
+      "parent_best_epoch": 21,
+      "parent_checkpoint": "d94610812492b81752d1372b448b77ab153d0a2f83236716d6465c076fe0bdb3",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2,
+      "sha256": "21f92265ef235f8da5ceca277401daac81da60196d35ef8e45c9ec13e2cae689",
+      "source": "0cc45e9ccc4cd0cabff14d3f7f081404ff37203a7b08dc332583830d48b9a65f",
+      "trainable": 52736,
+      "training_flow": 2,
+      "whole_init": "09f7979ddc08d816a10e60b773bb972013890ea89820c2d9372cdc7c3f2150cc"
+    },
+    "seed": 2
+  },
+  {
+    "core": "mamba3",
+    "dataset": "UWaveGestureLibrary",
+    "dense_trainable": 49664,
+    "fixed": 0,
+    "frozen271": {
+      "accuracy": 0.896875,
+      "correct": 287,
+      "loss": 0.41073864698410034,
+      "n": 320
+    },
+    "groups": 1,
+    "harmed": 0,
+    "pure": {
+      "accuracy": 0.896875,
+      "correct": 287,
+      "loss": 0.4105878472328186,
+      "n": 320
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.896875,
+        "correct": 287,
+        "loss": 0.4107978940010071,
+        "n": 320
+      },
+      "best_epoch": 1,
+      "config": "eafcdf558de42f4615833ae7569153cda1444987499e72d26b04c7aef0253846",
+      "data": {
+        "TEST": "517dbc817c3f181c64727a84ee8bd0cedd3554346042898b9107010b690c331a",
+        "TRAIN": "cb7cd8cb995775d30dacbfd5c2a9cb3a80dfbd186fd444294bae70c9162dead1"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 11,
+      "frozen_state": "38edb256817ad7fcf29cbc30896e54cbe24c6de2535cf7d1339d76ee50da485c",
+      "graph": "d1bd5014984f5b36bea299063a1039578751c6c9e292da451850bb2564bb0976",
+      "initial": "7acb84fa20b5a9ed2a548ed2c2b91987fe65a6c102f85eb1548f1c0dc706bcdc",
+      "kind": "mamba3",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 178712,
+      "parent_best_epoch": 38,
+      "parent_checkpoint": "0e044e9784954f5e0f1f9facd55745e32c0ab1bb2e864c77ea8a49a34470c8ad",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2,
+      "sha256": "8f33b3e1ee3b8038d1098ba721fd057db21b9724fc8a3edc18d5f3e032c6dd57",
+      "source": "3426ed5f9ca8b11a7a74c53b210931dc856c85d9b1a7b1a352ed70f58ebe21d3",
+      "trainable": 52736,
+      "training_flow": 2,
+      "whole_init": "decf52ac1ad1c0a579af1a81021d57067a0c7d10fecad7c15b6c1e4adf009469"
+    },
+    "seed": 2
+  },
+  {
+    "core": "linoss_im",
+    "dataset": "UWaveGestureLibrary",
+    "dense_trainable": 49664,
+    "fixed": 0,
+    "frozen271": {
+      "accuracy": 0.846875,
+      "correct": 271,
+      "loss": 0.7495322227478027,
+      "n": 320
+    },
+    "groups": 1,
+    "harmed": 0,
+    "pure": {
+      "accuracy": 0.846875,
+      "correct": 271,
+      "loss": 0.7504467964172363,
+      "n": 320
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.846875,
+        "correct": 271,
+        "loss": 0.7495787739753723,
+        "n": 320
+      },
+      "best_epoch": 1,
+      "config": "171018696181fd9b9e7c0eb08b54fbbe6f0fb2dded03a7327f05362e87db0d67",
+      "data": {
+        "TEST": "517dbc817c3f181c64727a84ee8bd0cedd3554346042898b9107010b690c331a",
+        "TRAIN": "cb7cd8cb995775d30dacbfd5c2a9cb3a80dfbd186fd444294bae70c9162dead1"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 11,
+      "frozen_state": "9de89c8537b6eaf24808a1f5d9fa7984cbe917b81c679c9fa3d855e61f960bd6",
+      "graph": "d1bd5014984f5b36bea299063a1039578751c6c9e292da451850bb2564bb0976",
+      "initial": "f7fc10e6f64b70a1986ee095e28bf15a1647c47158db9bc1afa03e1ae858e6af",
+      "kind": "linoss_im",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 74376,
+      "parent_best_epoch": 41,
+      "parent_checkpoint": "be63f5e82f5d637a6e4f5d4e92e6ebd02c8bd76cc0cd8e48a2741645d0c5f226",
+      "protocol": "303-271matched-r32-27",
+      "seed": 42,
+      "sha256": "53ef7da3fc339f5a3fdcaae96d0f78bd3ff5eb19cebf5688bf7aaf151dca5188",
+      "source": "a7432054d4e608d2cfd618bf93ed129613064138011521691bd4b3fb8c0ce40f",
+      "trainable": 52736,
+      "training_flow": 42,
+      "whole_init": "db50425c9dd80ede429318bc9dd091ca331dfde6fc8dfb20529b0b83d0640d5c"
+    },
+    "seed": 42
+  },
+  {
+    "core": "lrc_real",
+    "dataset": "UWaveGestureLibrary",
+    "dense_trainable": 49664,
+    "fixed": 8,
+    "frozen271": {
+      "accuracy": 0.53125,
+      "correct": 170,
+      "loss": 1.4402798414230347,
+      "n": 320
+    },
+    "groups": 1,
+    "harmed": 8,
+    "pure": {
+      "accuracy": 0.5125,
+      "correct": 164,
+      "loss": 1.4926304817199707,
+      "n": 320
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.53125,
+        "correct": 170,
+        "loss": 1.4392595291137695,
+        "n": 320
+      },
+      "best_epoch": 28,
+      "config": "94f0a3c38240e0852f04e84546e7e5247a3dbffaf436ced6ad2c161f1ff3cb26",
+      "data": {
+        "TEST": "517dbc817c3f181c64727a84ee8bd0cedd3554346042898b9107010b690c331a",
+        "TRAIN": "cb7cd8cb995775d30dacbfd5c2a9cb3a80dfbd186fd444294bae70c9162dead1"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 38,
+      "frozen_state": "d203d7c52a697e1374b3394548b04c3b481d4509604b9e417110f92953878111",
+      "graph": "d1bd5014984f5b36bea299063a1039578751c6c9e292da451850bb2564bb0976",
+      "initial": "01281d2b4eb8dd47fb36519097fa98ae66e840cc04aac12481d30dadeda7b142",
+      "kind": "lrc_real",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 91784,
+      "parent_best_epoch": 59,
+      "parent_checkpoint": "ded0b515dbdf32696dd4f240bcc7e6fdad587df246cea1c384e19d427ecce666",
+      "protocol": "303-271matched-r32-27",
+      "seed": 42,
+      "sha256": "9158c0ace73ad83a5553704c53322336af38a752cc6853a2176c04932c7617b0",
+      "source": "b57f2bae45fff04ca19d1ba5ca505ad31b70b0124381bdfc7b84f2cb4906c5eb",
+      "trainable": 52736,
+      "training_flow": 42,
+      "whole_init": "e5af169a3278e8d1f274d19f151f286912a10fc8ef13dfcd9fdab80f23aff97d"
+    },
+    "seed": 42
+  },
+  {
+    "core": "lru",
+    "dataset": "UWaveGestureLibrary",
+    "dense_trainable": 49664,
+    "fixed": 9,
+    "frozen271": {
+      "accuracy": 0.809375,
+      "correct": 259,
+      "loss": 0.8194143176078796,
+      "n": 320
+    },
+    "groups": 1,
+    "harmed": 12,
+    "pure": {
+      "accuracy": 0.79375,
+      "correct": 254,
+      "loss": 0.8518344163894653,
+      "n": 320
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.8,
+        "correct": 256,
+        "loss": 0.8501912355422974,
+        "n": 320
+      },
+      "best_epoch": 3,
+      "config": "6be418965dbfb54ac7c9403cb63c3804208a981c891351386910c45928b1f40e",
+      "data": {
+        "TEST": "517dbc817c3f181c64727a84ee8bd0cedd3554346042898b9107010b690c331a",
+        "TRAIN": "cb7cd8cb995775d30dacbfd5c2a9cb3a80dfbd186fd444294bae70c9162dead1"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 13,
+      "frozen_state": "379f238d79bbc53cd17d48bea5b1c2c4576c39c2fa89e64b39085797135679ce",
+      "graph": "d1bd5014984f5b36bea299063a1039578751c6c9e292da451850bb2564bb0976",
+      "initial": "465c78912427ace627f55f8b82599a5a55238b2a8aae31322796daef8d4b266f",
+      "kind": "lru",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 123784,
+      "parent_best_epoch": 60,
+      "parent_checkpoint": "5020777a253645c76bb4055048cbc5d5c42d7d4fb966746438509b64ffb7f0d6",
+      "protocol": "303-271matched-r32-27",
+      "seed": 42,
+      "sha256": "fdf8efbe2d82fc5b3f7d3149568c403296d37a5e36d135f15b60f07e08908084",
+      "source": "986346ba6076645202c878438f60e937a097afcce7052a8ffae5aee65a0a036a",
+      "trainable": 52736,
+      "training_flow": 42,
+      "whole_init": "7aa3f5a4c92e57f727f9f9f6b1ba7ea61ca40afc6a4c97244f901bcb1378435d"
+    },
+    "seed": 42
+  },
+  {
+    "core": "mamba2",
+    "dataset": "UWaveGestureLibrary",
+    "dense_trainable": 49664,
+    "fixed": 2,
+    "frozen271": {
+      "accuracy": 0.853125,
+      "correct": 273,
+      "loss": 0.683217465877533,
+      "n": 320
+    },
+    "groups": 1,
+    "harmed": 3,
+    "pure": {
+      "accuracy": 0.85,
+      "correct": 272,
+      "loss": 0.7060840129852295,
+      "n": 320
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.85,
+        "correct": 272,
+        "loss": 0.7046674489974976,
+        "n": 320
+      },
+      "best_epoch": 3,
+      "config": "286e3cbc2188b96be2adba16dae30ccc53b8cba2a062bccef39dcdaf1c06dfe8",
+      "data": {
+        "TEST": "517dbc817c3f181c64727a84ee8bd0cedd3554346042898b9107010b690c331a",
+        "TRAIN": "cb7cd8cb995775d30dacbfd5c2a9cb3a80dfbd186fd444294bae70c9162dead1"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 13,
+      "frozen_state": "02d5c72896f2009838beaf586fae3c62681fea6ddb7194bd14718e7b04564f44",
+      "graph": "d1bd5014984f5b36bea299063a1039578751c6c9e292da451850bb2564bb0976",
+      "initial": "192d954915a4f4f9361f729837681eae8b9de40633ffe786ee57ae9804e84c7b",
+      "kind": "mamba2",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 175648,
+      "parent_best_epoch": 22,
+      "parent_checkpoint": "2115f3418f287cc460309f719d95a172d8fc176d784526c15c095c7270ff7f14",
+      "protocol": "303-271matched-r32-27",
+      "seed": 42,
+      "sha256": "8947d8dd86713b9f69f590e392e062b9fdcd4a82cfaaa066895882f5eaf73851",
+      "source": "47d2e0572398260b69f8504067d4185ce627d094b520c2d027354ea2b696388f",
+      "trainable": 52736,
+      "training_flow": 42,
+      "whole_init": "69eefb1e304ba5d495e7672672d22d3aaec202ef3a853cb019061bcec1450142"
+    },
+    "seed": 42
+  },
+  {
+    "core": "mamba3",
+    "dataset": "UWaveGestureLibrary",
+    "dense_trainable": 49664,
+    "fixed": 0,
+    "frozen271": {
+      "accuracy": 0.90625,
+      "correct": 290,
+      "loss": 0.5053015351295471,
+      "n": 320
+    },
+    "groups": 1,
+    "harmed": 0,
+    "pure": {
+      "accuracy": 0.903125,
+      "correct": 289,
+      "loss": 0.5077589154243469,
+      "n": 320
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.90625,
+        "correct": 290,
+        "loss": 0.5064436793327332,
+        "n": 320
+      },
+      "best_epoch": 3,
+      "config": "15783f852e74246959d06d0bcd9bc1f1ad99641677b236655f7462516703d5cf",
+      "data": {
+        "TEST": "517dbc817c3f181c64727a84ee8bd0cedd3554346042898b9107010b690c331a",
+        "TRAIN": "cb7cd8cb995775d30dacbfd5c2a9cb3a80dfbd186fd444294bae70c9162dead1"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 13,
+      "frozen_state": "09f12235cf826d12a0e238c9bcf769d6d307e9191f193554074ee0622c3c8728",
+      "graph": "d1bd5014984f5b36bea299063a1039578751c6c9e292da451850bb2564bb0976",
+      "initial": "dfe43e19e0e859127c98f7bc78a8f035e28898aafbdd159b2646b1b94c51dfcf",
+      "kind": "mamba3",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 178712,
+      "parent_best_epoch": 15,
+      "parent_checkpoint": "e23ab98ddefe1517f82015d44f633649e2420ac9913d5deb47b6fb7a1a60b4ef",
+      "protocol": "303-271matched-r32-27",
+      "seed": 42,
+      "sha256": "0737297eed8e35f7f5113be7b4c7234e3fe27c988911f617ac8dcb8b144fa22f",
+      "source": "6e627ca82be36919a9784b2252d24a066a11dd86796965c07089c76f219269f9",
+      "trainable": 52736,
+      "training_flow": 42,
+      "whole_init": "413106bb8bd53e5810c041d7783025caa095bf7c2c871628bb3f44a39ee2cce7"
+    },
+    "seed": 42
+  },
+  {
+    "core": "linoss_im",
+    "dataset": "UWaveGestureLibrary",
+    "dense_trainable": 49664,
+    "fixed": 3,
+    "frozen271": {
+      "accuracy": 0.88125,
+      "correct": 282,
+      "loss": 0.5143659710884094,
+      "n": 320
+    },
+    "groups": 1,
+    "harmed": 3,
+    "pure": {
+      "accuracy": 0.88125,
+      "correct": 282,
+      "loss": 0.5230932235717773,
+      "n": 320
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.88125,
+        "correct": 282,
+        "loss": 0.5179873704910278,
+        "n": 320
+      },
+      "best_epoch": 3,
+      "config": "74e1d4ad92e5e7f7c3017efc3a0e88d7f5d18dde337fa2f48e875a0ed9ddf2c9",
+      "data": {
+        "TEST": "517dbc817c3f181c64727a84ee8bd0cedd3554346042898b9107010b690c331a",
+        "TRAIN": "cb7cd8cb995775d30dacbfd5c2a9cb3a80dfbd186fd444294bae70c9162dead1"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 13,
+      "frozen_state": "d7bd713d7c6f7975ae478bb90b409257655ca1f382e36ea93f133674f6c01100",
+      "graph": "d1bd5014984f5b36bea299063a1039578751c6c9e292da451850bb2564bb0976",
+      "initial": "2cd8850fe83e73724c07e7193f47e62769e811c2127dddb7ba1a9f502d3e5170",
+      "kind": "linoss_im",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 74376,
+      "parent_best_epoch": 73,
+      "parent_checkpoint": "15466c4e8c3b61ec534fa324f87416e1dbce7a4a068ddf273c9d0abae1a82d10",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2021,
+      "sha256": "9ad267bc1a2ca7ccf1a056d06446bd93898fd3fa23a9f122b9912b9188fa07ad",
+      "source": "58fd20816cc89c22a044d77341223f689d83043689f76a75ec1bcf10c7eaf1fa",
+      "trainable": 52736,
+      "training_flow": 2021,
+      "whole_init": "8492d3220aeef949e9ae3ac92ca3ad9caea07959624d99ae3991d8fe792c4465"
+    },
+    "seed": 2021
+  },
+  {
+    "core": "lrc_real",
+    "dataset": "UWaveGestureLibrary",
+    "dense_trainable": 49664,
+    "fixed": 2,
+    "frozen271": {
+      "accuracy": 0.215625,
+      "correct": 69,
+      "loss": 2.0788540840148926,
+      "n": 320
+    },
+    "groups": 1,
+    "harmed": 1,
+    "pure": {
+      "accuracy": 0.209375,
+      "correct": 67,
+      "loss": 2.0790488719940186,
+      "n": 320
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.21875,
+        "correct": 70,
+        "loss": 2.078598737716675,
+        "n": 320
+      },
+      "best_epoch": 3,
+      "config": "2424cea543d549e0e55cec6847c91937c847286b864ed0aba9580707444b0703",
+      "data": {
+        "TEST": "517dbc817c3f181c64727a84ee8bd0cedd3554346042898b9107010b690c331a",
+        "TRAIN": "cb7cd8cb995775d30dacbfd5c2a9cb3a80dfbd186fd444294bae70c9162dead1"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 13,
+      "frozen_state": "ad7bf28d34941d80c44f4598097d519f27ab25dbc78bc916dd67358cf7ccbcd7",
+      "graph": "d1bd5014984f5b36bea299063a1039578751c6c9e292da451850bb2564bb0976",
+      "initial": "b28546b642b10480b2fd05d4bd99a681e61bfd7803a341a532c766301bab7140",
+      "kind": "lrc_real",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 91784,
+      "parent_best_epoch": 13,
+      "parent_checkpoint": "fef89b546ccfc1e69ad6b83a3c34e7637b160d723a57dfcd9b3e0f9df7ac3109",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2021,
+      "sha256": "4b2ba95a55dee858568130f8b59dcbe2fff4653a4b9b072c0b9873030e44a0b3",
+      "source": "0efd2f18bb3890acebc05b6b4fd677031abe86cbc238d7c7a1bedb69fdcf17b3",
+      "trainable": 52736,
+      "training_flow": 2021,
+      "whole_init": "3280c57a118e00c37624824b68468494cc5b7236066ed3c75ff6bf704605f680"
+    },
+    "seed": 2021
+  },
+  {
+    "core": "lru",
+    "dataset": "UWaveGestureLibrary",
+    "dense_trainable": 49664,
+    "fixed": 0,
+    "frozen271": {
+      "accuracy": 0.815625,
+      "correct": 261,
+      "loss": 0.8530954122543335,
+      "n": 320
+    },
+    "groups": 1,
+    "harmed": 0,
+    "pure": {
+      "accuracy": 0.80625,
+      "correct": 258,
+      "loss": 0.8569785952568054,
+      "n": 320
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.815625,
+        "correct": 261,
+        "loss": 0.8520317077636719,
+        "n": 320
+      },
+      "best_epoch": 3,
+      "config": "4f7f091c0f57d085f5ac0ea3e1a2ddcdad76c840962c10c9c88c9c30a2ab9c0c",
+      "data": {
+        "TEST": "517dbc817c3f181c64727a84ee8bd0cedd3554346042898b9107010b690c331a",
+        "TRAIN": "cb7cd8cb995775d30dacbfd5c2a9cb3a80dfbd186fd444294bae70c9162dead1"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 13,
+      "frozen_state": "70ccaa9ccb5a1aa61f61b0bbf3c0ea8e2cfa06d2380f242e9ae08c17c49c27b9",
+      "graph": "d1bd5014984f5b36bea299063a1039578751c6c9e292da451850bb2564bb0976",
+      "initial": "8bbc152002ca47ed45e7e6a14fa8db394c0ccb6cee84898c7e31c62c120ff53b",
+      "kind": "lru",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 123784,
+      "parent_best_epoch": 70,
+      "parent_checkpoint": "fb42781a7b56ed484f3383785cca22eecf58a8bdc2f479782d8bd49dd5e0292b",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2021,
+      "sha256": "6564210f5caf9562cbf9be3feeede13eb900bd172e5e3260eedc2eb25eeb94ac",
+      "source": "5bd166d579e52f843968ad7f9ca28882b97c8ab322360f7a33fb01fa0038b5ff",
+      "trainable": 52736,
+      "training_flow": 2021,
+      "whole_init": "ef0567670afd93be56e48890a6638326088538b463a1415c3737c233d77ae384"
+    },
+    "seed": 2021
+  },
+  {
+    "core": "mamba2",
+    "dataset": "UWaveGestureLibrary",
+    "dense_trainable": 49664,
+    "fixed": 0,
+    "frozen271": {
+      "accuracy": 0.890625,
+      "correct": 285,
+      "loss": 0.5474668741226196,
+      "n": 320
+    },
+    "groups": 1,
+    "harmed": 0,
+    "pure": {
+      "accuracy": 0.890625,
+      "correct": 285,
+      "loss": 0.5475038290023804,
+      "n": 320
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.890625,
+        "correct": 285,
+        "loss": 0.5474575161933899,
+        "n": 320
+      },
+      "best_epoch": 1,
+      "config": "b21984072e8364e9534bb4393a225436a9af9afc024d2431fd2654c491ae277b",
+      "data": {
+        "TEST": "517dbc817c3f181c64727a84ee8bd0cedd3554346042898b9107010b690c331a",
+        "TRAIN": "cb7cd8cb995775d30dacbfd5c2a9cb3a80dfbd186fd444294bae70c9162dead1"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 11,
+      "frozen_state": "13d2e2be6bb067bb047238fd5a55446ed6d885af7a5556eac3a691807a45b9b9",
+      "graph": "d1bd5014984f5b36bea299063a1039578751c6c9e292da451850bb2564bb0976",
+      "initial": "fd7fb4dbf82b8ea1298c9509f05cb3938a517ff775f8c19e62411108a2efdde0",
+      "kind": "mamba2",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 175648,
+      "parent_best_epoch": 27,
+      "parent_checkpoint": "fd868ceaa187acc12de62d47bb2a1fed723ced6edebe4403e6d0ab2aa1a3d8b5",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2021,
+      "sha256": "a44f687d26376f7cecad0667429273b44b801d89a2b6fae7a94a2e88af6382ed",
+      "source": "17e55654b3563d790c6ac24c371d86c5f28c24fe47146befc11ee9214fe3ac75",
+      "trainable": 52736,
+      "training_flow": 2021,
+      "whole_init": "fc43e29cdaea915e61d98cd698ca1c42047678ae289e0795bb1a422f9206d869"
+    },
+    "seed": 2021
+  },
+  {
+    "core": "mamba3",
+    "dataset": "UWaveGestureLibrary",
+    "dense_trainable": 49664,
+    "fixed": 0,
+    "frozen271": {
+      "accuracy": 0.896875,
+      "correct": 287,
+      "loss": 0.411065012216568,
+      "n": 320
+    },
+    "groups": 1,
+    "harmed": 0,
+    "pure": {
+      "accuracy": 0.9,
+      "correct": 288,
+      "loss": 0.41112175583839417,
+      "n": 320
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.896875,
+        "correct": 287,
+        "loss": 0.4110966622829437,
+        "n": 320
+      },
+      "best_epoch": 1,
+      "config": "33a114c2c30f98e9e650541b93ed94f190ef3bf59f738fe0b8b831cfe5e9a1a8",
+      "data": {
+        "TEST": "517dbc817c3f181c64727a84ee8bd0cedd3554346042898b9107010b690c331a",
+        "TRAIN": "cb7cd8cb995775d30dacbfd5c2a9cb3a80dfbd186fd444294bae70c9162dead1"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 11,
+      "frozen_state": "ee38f8092f398262fab7d493038ec9a9bb0fa8dbc55bd1f7da90edb692950332",
+      "graph": "d1bd5014984f5b36bea299063a1039578751c6c9e292da451850bb2564bb0976",
+      "initial": "a759527761939b8765ca795db4666cba4b16bc065bfddc4a4bda991680f64d85",
+      "kind": "mamba3",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 178712,
+      "parent_best_epoch": 28,
+      "parent_checkpoint": "fa5a81637bd94f93091ad5836464080eb9f1b0aa5223e71cf053eba157d8bca4",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2021,
+      "sha256": "e7f527da4ec8dda3d4a74b92d1ee982f7ae7efe6899471829d2998a7b69d05db",
+      "source": "0ced23181c6b27ec4ef68ff9ae9f6c578cfe8e450882c391191793ed77a0adb6",
+      "trainable": 52736,
+      "training_flow": 2021,
+      "whole_init": "116f1c164da89278e4b01a76f7bcf07420ea6a05ceb47e4f142d0ebbb1dc2930"
+    },
+    "seed": 2021
+  }
+]

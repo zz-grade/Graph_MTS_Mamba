@@ -1,0 +1,35 @@
+{
+  "dataset": "Electricity",
+  "graph_sha": "cb7bbd4d7d4de8b66a94e0594000d8152805b6e1f73c94cc87322c20072a2995",
+  "task": "forecast",
+  "core": "mamba2",
+  "seed": 2021,
+  "pure_sha": "14e500c39a22eb1d320aba1dba0ad88645e135db3ece60375f3e73d36fc79307",
+  "old_sha": "3db4bbfb42d784591e1e46492061a4e892d0bf52b5daf25decac147f6591f2c4",
+  "new_sha": "822e47d2c6c9ac44c6167ff4476900221894f8e3f2b3fd1cfcd8626e1ba73684",
+  "parameters_added": 768,
+  "val": {
+    "pure": 0.2526938992681344,
+    "old": 0.24805628333407423,
+    "new": 0.2462343440655297,
+    "old_mae": 0.34783543270801925,
+    "new_mae": 0.34659294325266,
+    "change_pct": -0.7344862400001428,
+    "count": 78180192,
+    "revision_blocked": 0.24822149749994654
+  },
+  "test": {
+    "pure": 0.315192427557907,
+    "old": 0.31658241021200056,
+    "new": 0.3171226559319867,
+    "old_mae": 0.3973340001537221,
+    "new_mae": 0.39720284305536907,
+    "change_pct": 0.17064931675272454,
+    "count": 159164640,
+    "revision_blocked": 0.31673196040497786
+  },
+  "judge": "inconclusive",
+  "interaction": "e_plus_r_plus_e_times_r",
+  "additive": null,
+  "product": null
+}

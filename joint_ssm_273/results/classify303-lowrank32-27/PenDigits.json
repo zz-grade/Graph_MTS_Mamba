@@ -1,0 +1,1502 @@
+[
+  {
+    "core": "linoss_im",
+    "dataset": "PenDigits",
+    "dense_trainable": 45568,
+    "fixed": 2,
+    "frozen271": {
+      "accuracy": 0.9897084048027445,
+      "correct": 3462,
+      "loss": 0.06381373852491379,
+      "n": 3498
+    },
+    "groups": 1,
+    "harmed": 6,
+    "pure": {
+      "accuracy": 0.9879931389365352,
+      "correct": 3456,
+      "loss": 0.07685700803995132,
+      "n": 3498
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9885648942252716,
+        "correct": 3458,
+        "loss": 0.07185517996549606,
+        "n": 3498
+      },
+      "best_epoch": 2,
+      "config": "52fc87acc8d20223189e8a0b2f84693b2b249436e07958924346beaba02c888e",
+      "data": {
+        "TEST": "ddd62484a72ebf058f8f0e0390ba3cdff174faa71397ff5336b2d4119ee76f6c",
+        "TRAIN": "4d24d1f0d4f477cfc3efeaa1aebacba53c8c145d99b7fa37b962139958c1f4af"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 12,
+      "frozen_state": "d6546a92bf24253fc8f76f00108f06772d1dd1d5b5c731b247d4c07e4334c52f",
+      "graph": "84ff3ba1744224ede8e0ecf1e8cdd3029c0ff8000c319d78ca0d7fceed183155",
+      "initial": "8f9bbc62b5e3b77cf09bf97fd3ff97d6c5ce6c23943fe058e4b6885eaa619cc4",
+      "kind": "linoss_im",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 67592,
+      "parent_best_epoch": 38,
+      "parent_checkpoint": "84954ff0e40059295dcab4b1d4d23c3862b9d45f2baa9e109020f0a3f68f6aa3",
+      "protocol": "303-271matched-r32-27",
+      "seed": 0,
+      "sha256": "6138658d6799b243b94ac9c3ffa2997f041d6646679b676c445620a2f731d5a3",
+      "source": "2c198ce71fd4eb9588c66da303360a85076a514d5415da10da44078d9c2bfe36",
+      "trainable": 47616,
+      "training_flow": 0,
+      "whole_init": "f2fb646e0798ba16d1c285cd9ff2e969fe87e7fede0f691cd031975e81b61d79"
+    },
+    "seed": 0
+  },
+  {
+    "core": "lrc_real",
+    "dataset": "PenDigits",
+    "dense_trainable": 45568,
+    "fixed": 15,
+    "frozen271": {
+      "accuracy": 0.9879931389365352,
+      "correct": 3456,
+      "loss": 0.04284152388572693,
+      "n": 3498
+    },
+    "groups": 1,
+    "harmed": 17,
+    "pure": {
+      "accuracy": 0.9754145225843339,
+      "correct": 3412,
+      "loss": 0.0830247551202774,
+      "n": 3498
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9874213836477987,
+        "correct": 3454,
+        "loss": 0.047196000814437866,
+        "n": 3498
+      },
+      "best_epoch": 22,
+      "config": "3e33e19ef004d5c5c2b5e1189a15db4ef8e802bdd1bff546d070926087c81a83",
+      "data": {
+        "TEST": "ddd62484a72ebf058f8f0e0390ba3cdff174faa71397ff5336b2d4119ee76f6c",
+        "TRAIN": "4d24d1f0d4f477cfc3efeaa1aebacba53c8c145d99b7fa37b962139958c1f4af"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 32,
+      "frozen_state": "44f3bf741c795d399d8be990b11b835589f17c698d4ec646c0c465ff1a95282b",
+      "graph": "84ff3ba1744224ede8e0ecf1e8cdd3029c0ff8000c319d78ca0d7fceed183155",
+      "initial": "049d2c946c24c49970ebfff354d67331c1c147d6c434c4a6f181ea58c6c21e44",
+      "kind": "lrc_real",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 85000,
+      "parent_best_epoch": 26,
+      "parent_checkpoint": "9d78dcf06eca4ebd47087c6fec9925ccdc2e1f70ff212bc35c7d5cc69133985a",
+      "protocol": "303-271matched-r32-27",
+      "seed": 0,
+      "sha256": "90616057cf8635c5649fd593c212c1cc59f1347721c1e7354ab1c2785dcb4e94",
+      "source": "6bf41a84b1b1a9224a47ec6983a4aab27a7152c7c5411a94ab234a30f9cc8f8a",
+      "trainable": 47616,
+      "training_flow": 0,
+      "whole_init": "e0db3d86064153ea056cdc2c37bb464e588c1a7ee1141bbde211befafa472420"
+    },
+    "seed": 0
+  },
+  {
+    "core": "lru",
+    "dataset": "PenDigits",
+    "dense_trainable": 45568,
+    "fixed": 10,
+    "frozen271": {
+      "accuracy": 0.9794168096054888,
+      "correct": 3426,
+      "loss": 0.09100580215454102,
+      "n": 3498
+    },
+    "groups": 1,
+    "harmed": 11,
+    "pure": {
+      "accuracy": 0.9779874213836478,
+      "correct": 3421,
+      "loss": 0.1024537906050682,
+      "n": 3498
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9791309319611207,
+        "correct": 3425,
+        "loss": 0.09308799356222153,
+        "n": 3498
+      },
+      "best_epoch": 1,
+      "config": "c48f1ea9484f1e8604b8f88ee6da600b14ee6453b58d89854d3e76ed92be26e3",
+      "data": {
+        "TEST": "ddd62484a72ebf058f8f0e0390ba3cdff174faa71397ff5336b2d4119ee76f6c",
+        "TRAIN": "4d24d1f0d4f477cfc3efeaa1aebacba53c8c145d99b7fa37b962139958c1f4af"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 11,
+      "frozen_state": "c901014f793293b303838bd81139759cb04294df0ba6475a36158ad1fe583f0f",
+      "graph": "84ff3ba1744224ede8e0ecf1e8cdd3029c0ff8000c319d78ca0d7fceed183155",
+      "initial": "2451fedacfe7b4888d75be8388037e2aaa7966aaa03aa3fde8582db69b8216ff",
+      "kind": "lru",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 117000,
+      "parent_best_epoch": 20,
+      "parent_checkpoint": "715c72bbccc1eba962ca32ac9ed5f4a8ff9d572e99996bb7ca7d10db670d819b",
+      "protocol": "303-271matched-r32-27",
+      "seed": 0,
+      "sha256": "fbca8dbca51730829b0a03ca6f3b1ebaa981f84e83a2ab37aeb94b176cdd7666",
+      "source": "825b7053235ea7014bacb492a96305ff3be06e0696addff98cbb764090a8cffe",
+      "trainable": 47616,
+      "training_flow": 0,
+      "whole_init": "9a1b4591c3da988a7c695e752f8045207fd369f6c584a52048145ffb1b2d1275"
+    },
+    "seed": 0
+  },
+  {
+    "core": "mamba2",
+    "dataset": "PenDigits",
+    "dense_trainable": 45568,
+    "fixed": 3,
+    "frozen271": {
+      "accuracy": 0.9917095483133219,
+      "correct": 3469,
+      "loss": 0.03517921641469002,
+      "n": 3498
+    },
+    "groups": 1,
+    "harmed": 5,
+    "pure": {
+      "accuracy": 0.9894225271583762,
+      "correct": 3461,
+      "loss": 0.03819282725453377,
+      "n": 3498
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9911377930245855,
+        "correct": 3467,
+        "loss": 0.03472878038883209,
+        "n": 3498
+      },
+      "best_epoch": 12,
+      "config": "e6c1564c6c17bb4847acda399ccde60e939abcba8f98538afe13c60515f71d7f",
+      "data": {
+        "TEST": "ddd62484a72ebf058f8f0e0390ba3cdff174faa71397ff5336b2d4119ee76f6c",
+        "TRAIN": "4d24d1f0d4f477cfc3efeaa1aebacba53c8c145d99b7fa37b962139958c1f4af"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 22,
+      "frozen_state": "d8bc4e6818aa4e6dd042ef75366dcb272b55ffb2a35bd74e36157e723033084d",
+      "graph": "84ff3ba1744224ede8e0ecf1e8cdd3029c0ff8000c319d78ca0d7fceed183155",
+      "initial": "2ac5df7a46825e6184e6137803473514d92a1bd36c3e139a2d1f42220c69f182",
+      "kind": "mamba2",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 168864,
+      "parent_best_epoch": 12,
+      "parent_checkpoint": "62c5e6a67f2f056e588b820f0ba5c5a154cd2fe06d772b4c2312b8d8e80dbf7c",
+      "protocol": "303-271matched-r32-27",
+      "seed": 0,
+      "sha256": "8e382a2170b50fe7d60135d256247d97fccfea03730eee6d7dc8eef2d284d8c9",
+      "source": "6f8c1b0d1a31664b63a8851da3ace9a5bace5564368a1c4e1dedcb710a265ee9",
+      "trainable": 47616,
+      "training_flow": 0,
+      "whole_init": "4fc319b8a2a88c6524aa68bf2c24f81c049e771171d2ba08d4d584bb3423c179"
+    },
+    "seed": 0
+  },
+  {
+    "core": "mamba3",
+    "dataset": "PenDigits",
+    "dense_trainable": 45568,
+    "fixed": 12,
+    "frozen271": {
+      "accuracy": 0.9905660377358491,
+      "correct": 3465,
+      "loss": 0.03983621299266815,
+      "n": 3498
+    },
+    "groups": 1,
+    "harmed": 7,
+    "pure": {
+      "accuracy": 0.985134362492853,
+      "correct": 3446,
+      "loss": 0.05482376366853714,
+      "n": 3498
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9919954259576901,
+        "correct": 3470,
+        "loss": 0.03735281899571419,
+        "n": 3498
+      },
+      "best_epoch": 32,
+      "config": "8e52c3a1ef9d828a86cfaa455533454b087c0d31780bd3c7556ad551082f3348",
+      "data": {
+        "TEST": "ddd62484a72ebf058f8f0e0390ba3cdff174faa71397ff5336b2d4119ee76f6c",
+        "TRAIN": "4d24d1f0d4f477cfc3efeaa1aebacba53c8c145d99b7fa37b962139958c1f4af"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 42,
+      "frozen_state": "606024a374a06c425733ef1dc6ebd9aef6126096b04770efe672f51abecdf9d9",
+      "graph": "84ff3ba1744224ede8e0ecf1e8cdd3029c0ff8000c319d78ca0d7fceed183155",
+      "initial": "6821090ee4ed1818b53b53ed87adf06eda3835baeb1d954fae19ae2ef57dbcc2",
+      "kind": "mamba3",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 171928,
+      "parent_best_epoch": 6,
+      "parent_checkpoint": "aedf09ca6016b702169d637e74829fec950ddefdfdb4afa8bd271058a516cc10",
+      "protocol": "303-271matched-r32-27",
+      "seed": 0,
+      "sha256": "869423d319167daff3f262ccaab454cc854aff353a8178dd029595c0233abc31",
+      "source": "4a076c23768d02c0c42f9753e9aeee0fdf15d79680ca8dbe494ac2ee5d3f3cbf",
+      "trainable": 47616,
+      "training_flow": 0,
+      "whole_init": "a099f89994acc198029d7df2be13dd1b0595638962eee1077375e39c50a7b529"
+    },
+    "seed": 0
+  },
+  {
+    "core": "linoss_im",
+    "dataset": "PenDigits",
+    "dense_trainable": 45568,
+    "fixed": 8,
+    "frozen271": {
+      "accuracy": 0.9868496283590623,
+      "correct": 3452,
+      "loss": 0.0575438067317009,
+      "n": 3498
+    },
+    "groups": 1,
+    "harmed": 16,
+    "pure": {
+      "accuracy": 0.978273299028016,
+      "correct": 3422,
+      "loss": 0.08368606120347977,
+      "n": 3498
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9845626072041166,
+        "correct": 3444,
+        "loss": 0.06404125690460205,
+        "n": 3498
+      },
+      "best_epoch": 12,
+      "config": "88b85308b58b94949f8c2b3c78a38bd170b08d9d75ed915ca4bad49ee9932d7b",
+      "data": {
+        "TEST": "ddd62484a72ebf058f8f0e0390ba3cdff174faa71397ff5336b2d4119ee76f6c",
+        "TRAIN": "4d24d1f0d4f477cfc3efeaa1aebacba53c8c145d99b7fa37b962139958c1f4af"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 22,
+      "frozen_state": "951026cb19436c83ce317b2adc3864b81884fc566a1adcbda746a267e1abd422",
+      "graph": "84ff3ba1744224ede8e0ecf1e8cdd3029c0ff8000c319d78ca0d7fceed183155",
+      "initial": "e35a8efaec7ba33830c424b31dc50c1099cc20278375d0aba5dfc710616aafaf",
+      "kind": "linoss_im",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 67592,
+      "parent_best_epoch": 22,
+      "parent_checkpoint": "60f04d8521cf51d08e109aac1a555ec593942a8df46373ef4d0a228483ecf2c4",
+      "protocol": "303-271matched-r32-27",
+      "seed": 1,
+      "sha256": "366bb1117d9e610a849d59c375bfacfcde3c374080d8ed69a25d4ea53f420544",
+      "source": "68f9ce451ab7fd315698157a155811ad16aa2cb7c0ca1f8253f4ce26e14795a7",
+      "trainable": 47616,
+      "training_flow": 1,
+      "whole_init": "49daa68c80342564d1e7c0be6131e599a102920866c9b0918e01c0b58b1defd8"
+    },
+    "seed": 1
+  },
+  {
+    "core": "lrc_real",
+    "dataset": "PenDigits",
+    "dense_trainable": 45568,
+    "fixed": 12,
+    "frozen271": {
+      "accuracy": 0.9877072612921669,
+      "correct": 3455,
+      "loss": 0.049330297857522964,
+      "n": 3498
+    },
+    "groups": 1,
+    "harmed": 13,
+    "pure": {
+      "accuracy": 0.9842767295597484,
+      "correct": 3443,
+      "loss": 0.07029780000448227,
+      "n": 3498
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9874213836477987,
+        "correct": 3454,
+        "loss": 0.05645023286342621,
+        "n": 3498
+      },
+      "best_epoch": 4,
+      "config": "bf9f51e817bca6c3ba9785352da285154e3e3c3d73e92af86845f8bd3bbae545",
+      "data": {
+        "TEST": "ddd62484a72ebf058f8f0e0390ba3cdff174faa71397ff5336b2d4119ee76f6c",
+        "TRAIN": "4d24d1f0d4f477cfc3efeaa1aebacba53c8c145d99b7fa37b962139958c1f4af"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 14,
+      "frozen_state": "41234059121ae485f07238efbe4aba881c97c57c64841d8853532f30f87a65a5",
+      "graph": "84ff3ba1744224ede8e0ecf1e8cdd3029c0ff8000c319d78ca0d7fceed183155",
+      "initial": "6cc78a8a1af914fece9e635cd38210cbf7bfabc7b609fe9676fc2d11bfba8126",
+      "kind": "lrc_real",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 85000,
+      "parent_best_epoch": 47,
+      "parent_checkpoint": "f526efda4715eade4e2a9c4e719633c7c6eb06a10d9a50e7f2571a8015e3fb1d",
+      "protocol": "303-271matched-r32-27",
+      "seed": 1,
+      "sha256": "b12f6929eba710a94b46dca47623e1e6d63e145b9e0b6c819acab33f872bb02c",
+      "source": "a827631fd43e112772f937ec5e8dfe2bfbeeda8fe1f52cb878ee1126c2270eb6",
+      "trainable": 47616,
+      "training_flow": 1,
+      "whole_init": "676866ed114597a9785931712032d7885fba1db4c026b0d735aba5514ce296ef"
+    },
+    "seed": 1
+  },
+  {
+    "core": "lru",
+    "dataset": "PenDigits",
+    "dense_trainable": 45568,
+    "fixed": 20,
+    "frozen271": {
+      "accuracy": 0.9848484848484849,
+      "correct": 3445,
+      "loss": 0.06471650302410126,
+      "n": 3498
+    },
+    "groups": 1,
+    "harmed": 10,
+    "pure": {
+      "accuracy": 0.9797026872498571,
+      "correct": 3427,
+      "loss": 0.07810807973146439,
+      "n": 3498
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9877072612921669,
+        "correct": 3455,
+        "loss": 0.0598493330180645,
+        "n": 3498
+      },
+      "best_epoch": 20,
+      "config": "f699353375a7cef6e6b2b5d03fdcc24a527df4b48ecebdbfa23536827b981f8a",
+      "data": {
+        "TEST": "ddd62484a72ebf058f8f0e0390ba3cdff174faa71397ff5336b2d4119ee76f6c",
+        "TRAIN": "4d24d1f0d4f477cfc3efeaa1aebacba53c8c145d99b7fa37b962139958c1f4af"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 30,
+      "frozen_state": "2d4916ad82b0193a2e20b18fbfc134dee2ba94d76bbaa8567d142d27e7fb1133",
+      "graph": "84ff3ba1744224ede8e0ecf1e8cdd3029c0ff8000c319d78ca0d7fceed183155",
+      "initial": "3a31deca923d00d39e65f6caf3641f338b7d2a7b8426a39f1519edb1a2da9eb1",
+      "kind": "lru",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 117000,
+      "parent_best_epoch": 11,
+      "parent_checkpoint": "fb93a03112bd0deb87f8c26789a8644e12d5eac63868fc26b8f480f39cace631",
+      "protocol": "303-271matched-r32-27",
+      "seed": 1,
+      "sha256": "43987de3696b2851bf8f348ce5e433da537d16f1c0aaf264ee56e196651c27cc",
+      "source": "63c16b7c4b736443d7cbf5e257640a9e9431ae45c3a28a287a2142a35acd8d76",
+      "trainable": 47616,
+      "training_flow": 1,
+      "whole_init": "89b31999283301c7ecfe251cc30770a23d1068720271a55f7952c905be99b8fa"
+    },
+    "seed": 1
+  },
+  {
+    "core": "mamba2",
+    "dataset": "PenDigits",
+    "dense_trainable": 45568,
+    "fixed": 5,
+    "frozen271": {
+      "accuracy": 0.9902801600914809,
+      "correct": 3464,
+      "loss": 0.03967244550585747,
+      "n": 3498
+    },
+    "groups": 1,
+    "harmed": 12,
+    "pure": {
+      "accuracy": 0.9857061177815895,
+      "correct": 3448,
+      "loss": 0.050142139196395874,
+      "n": 3498
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9882790165809033,
+        "correct": 3457,
+        "loss": 0.04552316293120384,
+        "n": 3498
+      },
+      "best_epoch": 9,
+      "config": "aacc4cee9ee3d2f10f7296cbf51a18099146d29cd0327f36fd6e64b76c74d58f",
+      "data": {
+        "TEST": "ddd62484a72ebf058f8f0e0390ba3cdff174faa71397ff5336b2d4119ee76f6c",
+        "TRAIN": "4d24d1f0d4f477cfc3efeaa1aebacba53c8c145d99b7fa37b962139958c1f4af"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 19,
+      "frozen_state": "bb0e07bf7f52e33ed356cf708b6cc41a3ddf49e05f9f977e973dbad990908532",
+      "graph": "84ff3ba1744224ede8e0ecf1e8cdd3029c0ff8000c319d78ca0d7fceed183155",
+      "initial": "65dc29a2266ca06e30ceac9a750d02efa240b21f4f5de9944c3289f9c0a4f49b",
+      "kind": "mamba2",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 168864,
+      "parent_best_epoch": 9,
+      "parent_checkpoint": "dfc893981f192c77ae495d7d311f23735dbaf4cadce9907ffc6e5b91e7954a9d",
+      "protocol": "303-271matched-r32-27",
+      "seed": 1,
+      "sha256": "9bb3f06aa9af52b85dc82036b08a6c0526e18f8e7e59accf0888f60f1a9247e1",
+      "source": "3eb909b06bfa9bbf174082016c88f65484762e2629fc030e8fff86cbb9852cfd",
+      "trainable": 47616,
+      "training_flow": 1,
+      "whole_init": "777eb22dfe289b5a9e6dc8e73a4c068e4d5d35da93ee084b4cabcbebb9c3db17"
+    },
+    "seed": 1
+  },
+  {
+    "core": "mamba3",
+    "dataset": "PenDigits",
+    "dense_trainable": 45568,
+    "fixed": 6,
+    "frozen271": {
+      "accuracy": 0.9879931389365352,
+      "correct": 3456,
+      "loss": 0.048300519585609436,
+      "n": 3498
+    },
+    "groups": 1,
+    "harmed": 7,
+    "pure": {
+      "accuracy": 0.9879931389365352,
+      "correct": 3456,
+      "loss": 0.05053254961967468,
+      "n": 3498
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9877072612921669,
+        "correct": 3455,
+        "loss": 0.050949595868587494,
+        "n": 3498
+      },
+      "best_epoch": 15,
+      "config": "34f4e25343d36ce79d9124a85ca02782597e7baf9e553b26fb2041487510b8bf",
+      "data": {
+        "TEST": "ddd62484a72ebf058f8f0e0390ba3cdff174faa71397ff5336b2d4119ee76f6c",
+        "TRAIN": "4d24d1f0d4f477cfc3efeaa1aebacba53c8c145d99b7fa37b962139958c1f4af"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 25,
+      "frozen_state": "10602f8cb6664b338a6e4f39c6ed8498e32b02fc1db2de3a94eb7866dba7756e",
+      "graph": "84ff3ba1744224ede8e0ecf1e8cdd3029c0ff8000c319d78ca0d7fceed183155",
+      "initial": "9464204b82fba1d6d60020818393ddd8327fa7668f6dd5c11245c8e5884cf123",
+      "kind": "mamba3",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 171928,
+      "parent_best_epoch": 18,
+      "parent_checkpoint": "c0b5d899263451eea4841461bae82ca048f852ac6bf52beaa0cba1f4efc0cd50",
+      "protocol": "303-271matched-r32-27",
+      "seed": 1,
+      "sha256": "1027bf06a9ad9fe0d215d4420d0305af81b09ccf71fa07a6e1f2103a1437d410",
+      "source": "af580e4ef79e6f9ee5a7e7cd34826002000a19fb482ecf671dc5b731d3930161",
+      "trainable": 47616,
+      "training_flow": 1,
+      "whole_init": "39ca6cf79e68c6905129fd0f9dc05ac4e018a32323f30bba7382986846eb0efe"
+    },
+    "seed": 1
+  },
+  {
+    "core": "linoss_im",
+    "dataset": "PenDigits",
+    "dense_trainable": 45568,
+    "fixed": 9,
+    "frozen271": {
+      "accuracy": 0.9859919954259577,
+      "correct": 3449,
+      "loss": 0.08068573474884033,
+      "n": 3498
+    },
+    "groups": 1,
+    "harmed": 10,
+    "pure": {
+      "accuracy": 0.9794168096054888,
+      "correct": 3426,
+      "loss": 0.09629692882299423,
+      "n": 3498
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9857061177815895,
+        "correct": 3448,
+        "loss": 0.07895471155643463,
+        "n": 3498
+      },
+      "best_epoch": 9,
+      "config": "6ba9bd91bd37a5e0b5094faf0df0f1b0f208d228aaed194fa8046d7b6c8a4f1a",
+      "data": {
+        "TEST": "ddd62484a72ebf058f8f0e0390ba3cdff174faa71397ff5336b2d4119ee76f6c",
+        "TRAIN": "4d24d1f0d4f477cfc3efeaa1aebacba53c8c145d99b7fa37b962139958c1f4af"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 19,
+      "frozen_state": "3801d8079579440be06731a018c9ec0f934f2ece737e23dc90bb2a9af055cf9c",
+      "graph": "84ff3ba1744224ede8e0ecf1e8cdd3029c0ff8000c319d78ca0d7fceed183155",
+      "initial": "9a0fc76ff0f233eb19bf87eae5bdae76ddc8f1af0dfe1520684887126e003297",
+      "kind": "linoss_im",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 67592,
+      "parent_best_epoch": 24,
+      "parent_checkpoint": "c49184629bf22eb6bfe8c6dd99c902010f56ffadb143b8b22694f80681ae553c",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2,
+      "sha256": "c4d1c6e6bbd519292f030f449add748613ae68cd01dfd4b39c77a35899138f06",
+      "source": "42629f6eb4ff9fa26d788e0b21b87b375bb7625ca8b3b2609079c1d84fa9b1c7",
+      "trainable": 47616,
+      "training_flow": 2,
+      "whole_init": "cd5381434834d7fe351c483c9b881541d025c7451341eefafc70b26ddb50ae39"
+    },
+    "seed": 2
+  },
+  {
+    "core": "lrc_real",
+    "dataset": "PenDigits",
+    "dense_trainable": 45568,
+    "fixed": 18,
+    "frozen271": {
+      "accuracy": 0.9894225271583762,
+      "correct": 3461,
+      "loss": 0.04678642749786377,
+      "n": 3498
+    },
+    "groups": 1,
+    "harmed": 19,
+    "pure": {
+      "accuracy": 0.9794168096054888,
+      "correct": 3426,
+      "loss": 0.07829016447067261,
+      "n": 3498
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.989136649514008,
+        "correct": 3460,
+        "loss": 0.04745984077453613,
+        "n": 3498
+      },
+      "best_epoch": 18,
+      "config": "bc6b6f178530ff432851c168d34a77742a2eb0eec5e0c1113c999bead338afa7",
+      "data": {
+        "TEST": "ddd62484a72ebf058f8f0e0390ba3cdff174faa71397ff5336b2d4119ee76f6c",
+        "TRAIN": "4d24d1f0d4f477cfc3efeaa1aebacba53c8c145d99b7fa37b962139958c1f4af"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 28,
+      "frozen_state": "c1caa67ffea9abe6c178cf49a2e3dd62304cd6e9f0c13985fee32bff3afe6042",
+      "graph": "84ff3ba1744224ede8e0ecf1e8cdd3029c0ff8000c319d78ca0d7fceed183155",
+      "initial": "8b2cde9cc8e9d3b0c99467750617c0cf3a2e4db78deac1efe6a81b1b502fd727",
+      "kind": "lrc_real",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 85000,
+      "parent_best_epoch": 23,
+      "parent_checkpoint": "6ca38c743119131e6de6069bc0f4e88b64c89f9afb77e76cfd192ac0056bacd7",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2,
+      "sha256": "29b505a6a86682fed50e4680b1d7b37bb0482afe3f8cffa7f9c7dd8b4cbcb04b",
+      "source": "74fe85ba22371aa0c974d75793ec6ac6e5df5bb78c478118d3f7d0b2ca5f8bd2",
+      "trainable": 47616,
+      "training_flow": 2,
+      "whole_init": "5dd478c964535664fc6a38c6e7830ac27a19b6fa5b23cee0aec7da209ff727a3"
+    },
+    "seed": 2
+  },
+  {
+    "core": "lru",
+    "dataset": "PenDigits",
+    "dense_trainable": 45568,
+    "fixed": 6,
+    "frozen271": {
+      "accuracy": 0.9854202401372213,
+      "correct": 3447,
+      "loss": 0.06429485231637955,
+      "n": 3498
+    },
+    "groups": 1,
+    "harmed": 7,
+    "pure": {
+      "accuracy": 0.9828473413379074,
+      "correct": 3438,
+      "loss": 0.06774582713842392,
+      "n": 3498
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.985134362492853,
+        "correct": 3446,
+        "loss": 0.06059424579143524,
+        "n": 3498
+      },
+      "best_epoch": 16,
+      "config": "db4393f7d2c20d07f8f549a7881a711c956d6742255888bcf6a574ec33103212",
+      "data": {
+        "TEST": "ddd62484a72ebf058f8f0e0390ba3cdff174faa71397ff5336b2d4119ee76f6c",
+        "TRAIN": "4d24d1f0d4f477cfc3efeaa1aebacba53c8c145d99b7fa37b962139958c1f4af"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 26,
+      "frozen_state": "fd3899a3622507401d6952bad588ab85dea09c31bed0f126cebf509f6e6bcb10",
+      "graph": "84ff3ba1744224ede8e0ecf1e8cdd3029c0ff8000c319d78ca0d7fceed183155",
+      "initial": "ec7b2a41f73adf3509382e46acdf35f7cfef22c9ff06389b69b76efeaf59b2c1",
+      "kind": "lru",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 117000,
+      "parent_best_epoch": 21,
+      "parent_checkpoint": "d19bfb6d4315a7c9f406d4eb6bf87600b9344f9b1052fda257ac4e11f1736834",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2,
+      "sha256": "b2160cd8c6b96500396bd0b0879000b6600364a4551c54abe6ae8b044c5fbd3e",
+      "source": "4e72d1be745550f66d91d4fc85914c5e1e76bbc657a0e646e7769770e3ebf2b9",
+      "trainable": 47616,
+      "training_flow": 2,
+      "whole_init": "51b8e29e61b32a7997fbbe25e40876f1be1336451de63deefa83d1f649917c38"
+    },
+    "seed": 2
+  },
+  {
+    "core": "mamba2",
+    "dataset": "PenDigits",
+    "dense_trainable": 45568,
+    "fixed": 10,
+    "frozen271": {
+      "accuracy": 0.9882790165809033,
+      "correct": 3457,
+      "loss": 0.04915446415543556,
+      "n": 3498
+    },
+    "groups": 1,
+    "harmed": 12,
+    "pure": {
+      "accuracy": 0.9845626072041166,
+      "correct": 3444,
+      "loss": 0.06348899751901627,
+      "n": 3498
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9877072612921669,
+        "correct": 3455,
+        "loss": 0.056320443749427795,
+        "n": 3498
+      },
+      "best_epoch": 6,
+      "config": "f85bacaf28e51f4b26a1f7d49d84b7553bc035dc4f841b3d7ef6130887666a90",
+      "data": {
+        "TEST": "ddd62484a72ebf058f8f0e0390ba3cdff174faa71397ff5336b2d4119ee76f6c",
+        "TRAIN": "4d24d1f0d4f477cfc3efeaa1aebacba53c8c145d99b7fa37b962139958c1f4af"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 16,
+      "frozen_state": "0d70b8fab9258bdcbaf6caff69fd572aeffbe6194eb07f27092291fb44372027",
+      "graph": "84ff3ba1744224ede8e0ecf1e8cdd3029c0ff8000c319d78ca0d7fceed183155",
+      "initial": "fb79f3fdbf0325548a8eff570d51f7102116a451be7978c2183fceec4e110ebc",
+      "kind": "mamba2",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 168864,
+      "parent_best_epoch": 10,
+      "parent_checkpoint": "504e98b406fb5dfa91eea7836a7c3ff2ce8f122bea827b4298b953b606d7c1a2",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2,
+      "sha256": "99ba0a6a64727af199d53c2d1c820b8ebad34369e38f06b3eb536432b77f9b54",
+      "source": "6fb87a8daf49a7398386488e25e0f6bf9009ab7b317d4c4d338dfa63bc3faf00",
+      "trainable": 47616,
+      "training_flow": 2,
+      "whole_init": "a33d9407831c694ae764a75b6b4e20683018cc647e83f4e4c7b6cec59fc69cf8"
+    },
+    "seed": 2
+  },
+  {
+    "core": "mamba3",
+    "dataset": "PenDigits",
+    "dense_trainable": 45568,
+    "fixed": 6,
+    "frozen271": {
+      "accuracy": 0.9911377930245855,
+      "correct": 3467,
+      "loss": 0.046178463846445084,
+      "n": 3498
+    },
+    "groups": 1,
+    "harmed": 2,
+    "pure": {
+      "accuracy": 0.9899942824471126,
+      "correct": 3463,
+      "loss": 0.0507403239607811,
+      "n": 3498
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9922813036020584,
+        "correct": 3471,
+        "loss": 0.043830208480358124,
+        "n": 3498
+      },
+      "best_epoch": 11,
+      "config": "272dde629bc9c536a47bcb97b0ea1d2571b33d63fc1bb747b90afa448c1f76c3",
+      "data": {
+        "TEST": "ddd62484a72ebf058f8f0e0390ba3cdff174faa71397ff5336b2d4119ee76f6c",
+        "TRAIN": "4d24d1f0d4f477cfc3efeaa1aebacba53c8c145d99b7fa37b962139958c1f4af"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 21,
+      "frozen_state": "d355f2b551e2c35aea25ed76a7321dcfaffe92cde8833c925e7f2eeaa3d646c4",
+      "graph": "84ff3ba1744224ede8e0ecf1e8cdd3029c0ff8000c319d78ca0d7fceed183155",
+      "initial": "35d528336f6b35b949c8aa8042340c2c3decdea283feaa33652b95ca65c075a1",
+      "kind": "mamba3",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 171928,
+      "parent_best_epoch": 23,
+      "parent_checkpoint": "78e3c21b63dc397c90cf345b21f42878b0ac54617660fd99061b6045d5a073cc",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2,
+      "sha256": "1cbd27fa1947dc631fe40d36573634a5d9bbe15a1ee2efc98b46a4a664bad199",
+      "source": "166201ddd28c797501d2c50ec10b1976f156271635b6cae1e5995920cd4d6d16",
+      "trainable": 47616,
+      "training_flow": 2,
+      "whole_init": "fc423dc39610028543c6d2291d6d43f6a49994031de629f5440d7542fb91aa8d"
+    },
+    "seed": 2
+  },
+  {
+    "core": "linoss_im",
+    "dataset": "PenDigits",
+    "dense_trainable": 45568,
+    "fixed": 22,
+    "frozen271": {
+      "accuracy": 0.9817038307604345,
+      "correct": 3434,
+      "loss": 0.11692483723163605,
+      "n": 3498
+    },
+    "groups": 1,
+    "harmed": 14,
+    "pure": {
+      "accuracy": 0.9799885648942253,
+      "correct": 3428,
+      "loss": 0.11195849627256393,
+      "n": 3498
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9839908519153803,
+        "correct": 3442,
+        "loss": 0.09731793403625488,
+        "n": 3498
+      },
+      "best_epoch": 7,
+      "config": "41abb85310d268bfc8757436abb69885beb1e4ced1f4ef9bcd6df248a51d2ef9",
+      "data": {
+        "TEST": "ddd62484a72ebf058f8f0e0390ba3cdff174faa71397ff5336b2d4119ee76f6c",
+        "TRAIN": "4d24d1f0d4f477cfc3efeaa1aebacba53c8c145d99b7fa37b962139958c1f4af"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 17,
+      "frozen_state": "a4f435a6c709aa5d79a72f7278bd7063b91497076685021e82696f7e7548472d",
+      "graph": "84ff3ba1744224ede8e0ecf1e8cdd3029c0ff8000c319d78ca0d7fceed183155",
+      "initial": "9ad111cd0a991858ca704c460a7fd0e0511a7a5d7413dbae145c59910ef6e7fe",
+      "kind": "linoss_im",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 67592,
+      "parent_best_epoch": 40,
+      "parent_checkpoint": "34214c4d02d757e1efd9ff4dc9af69e62957ff383ed86e3fc7887781486696f5",
+      "protocol": "303-271matched-r32-27",
+      "seed": 42,
+      "sha256": "6063795a2ced4af9e577ebbaa537e98752fe3010d02db7d8698264c87dd75afb",
+      "source": "552800580b3935f7c6f4d98261ddd232cda3cc5e131cc1530029f8c44ba7af6b",
+      "trainable": 47616,
+      "training_flow": 42,
+      "whole_init": "863491b83d6f1cb514670569bdacd6f62a43c28d65c54663e832532eb0551c03"
+    },
+    "seed": 42
+  },
+  {
+    "core": "lrc_real",
+    "dataset": "PenDigits",
+    "dense_trainable": 45568,
+    "fixed": 13,
+    "frozen271": {
+      "accuracy": 0.983704974271012,
+      "correct": 3441,
+      "loss": 0.0647883340716362,
+      "n": 3498
+    },
+    "groups": 1,
+    "harmed": 13,
+    "pure": {
+      "accuracy": 0.9797026872498571,
+      "correct": 3427,
+      "loss": 0.07375474274158478,
+      "n": 3498
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.983704974271012,
+        "correct": 3441,
+        "loss": 0.05997706577181816,
+        "n": 3498
+      },
+      "best_epoch": 17,
+      "config": "2995bca46d1f11f03389affac0421e59bafa07b262beb9c5f6d876c7faf80cae",
+      "data": {
+        "TEST": "ddd62484a72ebf058f8f0e0390ba3cdff174faa71397ff5336b2d4119ee76f6c",
+        "TRAIN": "4d24d1f0d4f477cfc3efeaa1aebacba53c8c145d99b7fa37b962139958c1f4af"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 27,
+      "frozen_state": "918fb70d42927fe4e5a5f1b9527b26bfc2e7dda29f42e0703c992f0b9499e7c2",
+      "graph": "84ff3ba1744224ede8e0ecf1e8cdd3029c0ff8000c319d78ca0d7fceed183155",
+      "initial": "560d253b61ead517fec226cd194db56ebd778f73ac4c77cb6f1489f909919b45",
+      "kind": "lrc_real",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 85000,
+      "parent_best_epoch": 27,
+      "parent_checkpoint": "f5a218d4f8d33c6338e6ac2fd61a6b58395ae9ce83efdaeb27836c2b87e5501e",
+      "protocol": "303-271matched-r32-27",
+      "seed": 42,
+      "sha256": "f200167d3509467fbf7a59e6440368b2300e2d1975d07047d45508cf5cf70364",
+      "source": "3c6c4983145f2804a8e76e43a486b1d349769076b219b2a2093f861bf4483643",
+      "trainable": 47616,
+      "training_flow": 42,
+      "whole_init": "4b04541ec93c87b0d20bb5919fc308ce24a314f7ffe49370e343c8078aaf458e"
+    },
+    "seed": 42
+  },
+  {
+    "core": "lru",
+    "dataset": "PenDigits",
+    "dense_trainable": 45568,
+    "fixed": 7,
+    "frozen271": {
+      "accuracy": 0.9865637507146942,
+      "correct": 3451,
+      "loss": 0.06280309706926346,
+      "n": 3498
+    },
+    "groups": 1,
+    "harmed": 9,
+    "pure": {
+      "accuracy": 0.9834190966266438,
+      "correct": 3440,
+      "loss": 0.07607726752758026,
+      "n": 3498
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9859919954259577,
+        "correct": 3449,
+        "loss": 0.06786223500967026,
+        "n": 3498
+      },
+      "best_epoch": 3,
+      "config": "e09db890c5f76e6783aa073660e19bbc921fa706bfe964e65db8249038689dde",
+      "data": {
+        "TEST": "ddd62484a72ebf058f8f0e0390ba3cdff174faa71397ff5336b2d4119ee76f6c",
+        "TRAIN": "4d24d1f0d4f477cfc3efeaa1aebacba53c8c145d99b7fa37b962139958c1f4af"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 13,
+      "frozen_state": "25e707ffb231c495fce0ce76b98206185212a1dc279060ddebec1aeb44c09990",
+      "graph": "84ff3ba1744224ede8e0ecf1e8cdd3029c0ff8000c319d78ca0d7fceed183155",
+      "initial": "79a1aaea742819941fa2eb4eeed2da300ee78757e221013f055192f2f4b5d7e1",
+      "kind": "lru",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 117000,
+      "parent_best_epoch": 21,
+      "parent_checkpoint": "7542127b2749dc2a4c997d19aa7bf008e3f0dcb10a67fdfb14a4a037adefba47",
+      "protocol": "303-271matched-r32-27",
+      "seed": 42,
+      "sha256": "1ff5b340ba280d06ebfe4382ba36cf8aee3fefd47cf611276de9d9e5ad8f7955",
+      "source": "0755838cfe03dfa502933a8d5a818649b2e0d35ffb23f3205d8707e1916ff9bb",
+      "trainable": 47616,
+      "training_flow": 42,
+      "whole_init": "51f7323b11c7e46a429b49150396aa0fe0b0fb17746ecc0d5918bafb2efbb887"
+    },
+    "seed": 42
+  },
+  {
+    "core": "mamba2",
+    "dataset": "PenDigits",
+    "dense_trainable": 45568,
+    "fixed": 5,
+    "frozen271": {
+      "accuracy": 0.9899942824471126,
+      "correct": 3463,
+      "loss": 0.04350246861577034,
+      "n": 3498
+    },
+    "groups": 1,
+    "harmed": 4,
+    "pure": {
+      "accuracy": 0.9877072612921669,
+      "correct": 3455,
+      "loss": 0.05676388368010521,
+      "n": 3498
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9902801600914809,
+        "correct": 3464,
+        "loss": 0.04555366933345795,
+        "n": 3498
+      },
+      "best_epoch": 12,
+      "config": "b8bca9da892f2e989b048121024264539d327800c4d66eac6af93ff90b3edb94",
+      "data": {
+        "TEST": "ddd62484a72ebf058f8f0e0390ba3cdff174faa71397ff5336b2d4119ee76f6c",
+        "TRAIN": "4d24d1f0d4f477cfc3efeaa1aebacba53c8c145d99b7fa37b962139958c1f4af"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 22,
+      "frozen_state": "4eeac0d7c876426fa17742ec402d3235429245e2687375d9b0b310717681afd9",
+      "graph": "84ff3ba1744224ede8e0ecf1e8cdd3029c0ff8000c319d78ca0d7fceed183155",
+      "initial": "fb70c80cc2ea2d41966b806bab411ccf2d4a538fb6dcfa2dcde6d55936310781",
+      "kind": "mamba2",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 168864,
+      "parent_best_epoch": 22,
+      "parent_checkpoint": "f3e4cf7b92c56e66f1f2fde0fe5c475c6bdf1ecba6c11647b8b8568894c62fc7",
+      "protocol": "303-271matched-r32-27",
+      "seed": 42,
+      "sha256": "b5c1a803dc4f2b25510893138c0ed0bd12c43f05b62ea6dc8d020460e04213a5",
+      "source": "db659920fa07ace51edcdf48ef9511d795d946cf0313b9b891f8bd9dba4cdd2e",
+      "trainable": 47616,
+      "training_flow": 42,
+      "whole_init": "26fb94ceb02a7a034e0ecc9e5d0e5d8bb5209d5c65f28fc256c96b35066d3405"
+    },
+    "seed": 42
+  },
+  {
+    "core": "mamba3",
+    "dataset": "PenDigits",
+    "dense_trainable": 45568,
+    "fixed": 6,
+    "frozen271": {
+      "accuracy": 0.9894225271583762,
+      "correct": 3461,
+      "loss": 0.0510738231241703,
+      "n": 3498
+    },
+    "groups": 1,
+    "harmed": 5,
+    "pure": {
+      "accuracy": 0.9877072612921669,
+      "correct": 3455,
+      "loss": 0.058539655059576035,
+      "n": 3498
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9897084048027445,
+        "correct": 3462,
+        "loss": 0.049080848693847656,
+        "n": 3498
+      },
+      "best_epoch": 20,
+      "config": "7fc0ac5e42796f993d11f2dbe5337b47453d68e3919bf19093c40e54f732e5cc",
+      "data": {
+        "TEST": "ddd62484a72ebf058f8f0e0390ba3cdff174faa71397ff5336b2d4119ee76f6c",
+        "TRAIN": "4d24d1f0d4f477cfc3efeaa1aebacba53c8c145d99b7fa37b962139958c1f4af"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 30,
+      "frozen_state": "51c88ec5e29012015cd07b3ca698d7cad7863a5f63c6cbc19a03f4d5e7280641",
+      "graph": "84ff3ba1744224ede8e0ecf1e8cdd3029c0ff8000c319d78ca0d7fceed183155",
+      "initial": "65c289fdc47da0625eaceec65e82525c23c8f5501e6ae02448ed6d9b239530ce",
+      "kind": "mamba3",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 171928,
+      "parent_best_epoch": 24,
+      "parent_checkpoint": "8ffdbed28f4d555a1809af119b6a352df34efa925755944048dd5ced8ace260b",
+      "protocol": "303-271matched-r32-27",
+      "seed": 42,
+      "sha256": "22c592990c895f8f5c46721f60d472b711c58518d9fdb37236d286c2631e127b",
+      "source": "ad423df09e19d93d6fd7cd22b8ac3f80e89951ae50bd6b7d237c0d4934eb4f71",
+      "trainable": 47616,
+      "training_flow": 42,
+      "whole_init": "677e2998ee5dcc3fa7445619c235f65e86dbe15f09cca3d3482b91e458cd9950"
+    },
+    "seed": 42
+  },
+  {
+    "core": "linoss_im",
+    "dataset": "PenDigits",
+    "dense_trainable": 45568,
+    "fixed": 11,
+    "frozen271": {
+      "accuracy": 0.9879931389365352,
+      "correct": 3456,
+      "loss": 0.053206831216812134,
+      "n": 3498
+    },
+    "groups": 1,
+    "harmed": 12,
+    "pure": {
+      "accuracy": 0.9825614636935391,
+      "correct": 3437,
+      "loss": 0.08248763531446457,
+      "n": 3498
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9877072612921669,
+        "correct": 3455,
+        "loss": 0.05830497294664383,
+        "n": 3498
+      },
+      "best_epoch": 18,
+      "config": "e6e7efef50655355947dbfeaf3f16cbc30cd0934c33da9d93824fe8c5df6afc8",
+      "data": {
+        "TEST": "ddd62484a72ebf058f8f0e0390ba3cdff174faa71397ff5336b2d4119ee76f6c",
+        "TRAIN": "4d24d1f0d4f477cfc3efeaa1aebacba53c8c145d99b7fa37b962139958c1f4af"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 28,
+      "frozen_state": "fd74cf63d043d09d1e767e26f8bc2bf3aaf136af15e52bb623dec20f95d5b96e",
+      "graph": "84ff3ba1744224ede8e0ecf1e8cdd3029c0ff8000c319d78ca0d7fceed183155",
+      "initial": "270194473d72afdc3728b5e79edb52d16cafb7f3ce9f61f8a6459375a3833c97",
+      "kind": "linoss_im",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 67592,
+      "parent_best_epoch": 16,
+      "parent_checkpoint": "5de75230d496e5c7915a97d646c7b27ad0135cb74c33ee96ffb5ef8f2e3f5f1f",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2021,
+      "sha256": "9f7a36b006fa4c20e009e01a477c642f932dbdb5a11173e2908bd446eb2bba8c",
+      "source": "1ef64235aae2484cd9ce67b3f565407760a33a333b07823d483084ff1a5ee5e4",
+      "trainable": 47616,
+      "training_flow": 2021,
+      "whole_init": "b72ecfd842c7c7eae8a6cc62c81ea85acf760fee97e80e27289e0b332226a9f8"
+    },
+    "seed": 2021
+  },
+  {
+    "core": "lrc_real",
+    "dataset": "PenDigits",
+    "dense_trainable": 45568,
+    "fixed": 9,
+    "frozen271": {
+      "accuracy": 0.9839908519153803,
+      "correct": 3442,
+      "loss": 0.06419765204191208,
+      "n": 3498
+    },
+    "groups": 1,
+    "harmed": 4,
+    "pure": {
+      "accuracy": 0.983704974271012,
+      "correct": 3441,
+      "loss": 0.06917612254619598,
+      "n": 3498
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9854202401372213,
+        "correct": 3447,
+        "loss": 0.06205776333808899,
+        "n": 3498
+      },
+      "best_epoch": 4,
+      "config": "55e6178c91304bec7918a3591064c5761312466d1704a70dde42a3d4752013a3",
+      "data": {
+        "TEST": "ddd62484a72ebf058f8f0e0390ba3cdff174faa71397ff5336b2d4119ee76f6c",
+        "TRAIN": "4d24d1f0d4f477cfc3efeaa1aebacba53c8c145d99b7fa37b962139958c1f4af"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 14,
+      "frozen_state": "52b609c2c49e32655477dcc344b09798d72507d481afb3aab0478081ae7bea66",
+      "graph": "84ff3ba1744224ede8e0ecf1e8cdd3029c0ff8000c319d78ca0d7fceed183155",
+      "initial": "2c19721209fe182eed5c5ba40bf1c61a9eb0ab07275ade1928382975e0a62136",
+      "kind": "lrc_real",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 85000,
+      "parent_best_epoch": 50,
+      "parent_checkpoint": "b6361ecd57b31b8278bd7ca853b4dfab35379add6bda3cc83a16207788f7f52b",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2021,
+      "sha256": "7530915a88575bd05086c00fbc96f6675a6707c7cb23fff31609451944e01580",
+      "source": "52431dfd44fb9cf99c6ba8655f2d5ad90a4f2e3b243411087b89fc95756f6cac",
+      "trainable": 47616,
+      "training_flow": 2021,
+      "whole_init": "d5f10d022fb400f7d41de4ac2c0fe64105ff6cf49eac1df99ce4379d85527e7c"
+    },
+    "seed": 2021
+  },
+  {
+    "core": "lru",
+    "dataset": "PenDigits",
+    "dense_trainable": 45568,
+    "fixed": 13,
+    "frozen271": {
+      "accuracy": 0.9828473413379074,
+      "correct": 3438,
+      "loss": 0.06965550035238266,
+      "n": 3498
+    },
+    "groups": 1,
+    "harmed": 12,
+    "pure": {
+      "accuracy": 0.9751286449399656,
+      "correct": 3411,
+      "loss": 0.08548621088266373,
+      "n": 3498
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9831332189822756,
+        "correct": 3439,
+        "loss": 0.06854570657014847,
+        "n": 3498
+      },
+      "best_epoch": 23,
+      "config": "33f91afe2fb27fd591285f84748655a44b392a83a037e846310362da56144c76",
+      "data": {
+        "TEST": "ddd62484a72ebf058f8f0e0390ba3cdff174faa71397ff5336b2d4119ee76f6c",
+        "TRAIN": "4d24d1f0d4f477cfc3efeaa1aebacba53c8c145d99b7fa37b962139958c1f4af"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 33,
+      "frozen_state": "9c01a69d786539b16b192fe6b2d203607bf20e656d263ec794fd49b2c9b9f187",
+      "graph": "84ff3ba1744224ede8e0ecf1e8cdd3029c0ff8000c319d78ca0d7fceed183155",
+      "initial": "b62ca32e8cedf0d035838b4b988406996ce309fc104ff39bbf668c638c485282",
+      "kind": "lru",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 117000,
+      "parent_best_epoch": 13,
+      "parent_checkpoint": "881639994472c0507b331f88070f01b2f744d98f683b3d91f44e4ed12b986925",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2021,
+      "sha256": "a1e767a010cb9da4d3bca96d4de76cebf4b3ef31122a34bed39f95ea60cd3e87",
+      "source": "dd5be2b06c91bbada8ad48eb31226904c1ccc1847c444195c24b1aa232fe66e6",
+      "trainable": 47616,
+      "training_flow": 2021,
+      "whole_init": "dbf9f866bc9af1d3723fa6400d3956e1d0262f467f899befa651cf73253fccae"
+    },
+    "seed": 2021
+  },
+  {
+    "core": "mamba2",
+    "dataset": "PenDigits",
+    "dense_trainable": 45568,
+    "fixed": 11,
+    "frozen271": {
+      "accuracy": 0.9877072612921669,
+      "correct": 3455,
+      "loss": 0.05035356059670448,
+      "n": 3498
+    },
+    "groups": 1,
+    "harmed": 7,
+    "pure": {
+      "accuracy": 0.9879931389365352,
+      "correct": 3456,
+      "loss": 0.05823400989174843,
+      "n": 3498
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9888507718696398,
+        "correct": 3459,
+        "loss": 0.053898461163043976,
+        "n": 3498
+      },
+      "best_epoch": 6,
+      "config": "c374f0868a554bde4b351fc556b81ded41714b1ac83a6c1273f6decc688cd441",
+      "data": {
+        "TEST": "ddd62484a72ebf058f8f0e0390ba3cdff174faa71397ff5336b2d4119ee76f6c",
+        "TRAIN": "4d24d1f0d4f477cfc3efeaa1aebacba53c8c145d99b7fa37b962139958c1f4af"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 16,
+      "frozen_state": "0546ef5b060edf49a8380cd6270af10bcf39da3c235b9cc5e409e6bc00f48b70",
+      "graph": "84ff3ba1744224ede8e0ecf1e8cdd3029c0ff8000c319d78ca0d7fceed183155",
+      "initial": "b7caee76e2a96f304b88df0f7673b7e1c46d527918079b836b7e1e6f14217bda",
+      "kind": "mamba2",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 168864,
+      "parent_best_epoch": 7,
+      "parent_checkpoint": "156648fab4683d98110226ba6a3532b511f0b8a6abca3b23adb6ba335cb4ce40",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2021,
+      "sha256": "0d824cdb7ee62cded62fe4e84c228866b42d8972781a409ff00f3454c840ddf2",
+      "source": "81ddd231888f57f63dcc33130290f04aaa36f1379fee5efc5ffd03a2f7c60c61",
+      "trainable": 47616,
+      "training_flow": 2021,
+      "whole_init": "8cbc11265ebc20431f9b75ae81dcddd9fb96a026d44116ae1e752d6fe1b0d09d"
+    },
+    "seed": 2021
+  },
+  {
+    "core": "mamba3",
+    "dataset": "PenDigits",
+    "dense_trainable": 45568,
+    "fixed": 5,
+    "frozen271": {
+      "accuracy": 0.9897084048027445,
+      "correct": 3462,
+      "loss": 0.04748212546110153,
+      "n": 3498
+    },
+    "groups": 1,
+    "harmed": 10,
+    "pure": {
+      "accuracy": 0.9859919954259577,
+      "correct": 3449,
+      "loss": 0.058673106133937836,
+      "n": 3498
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.9882790165809033,
+        "correct": 3457,
+        "loss": 0.04973514378070831,
+        "n": 3498
+      },
+      "best_epoch": 9,
+      "config": "434741a022fedaef2841ccaa98de5d176f85bbf60fbe37e27f4220b90f6fe921",
+      "data": {
+        "TEST": "ddd62484a72ebf058f8f0e0390ba3cdff174faa71397ff5336b2d4119ee76f6c",
+        "TRAIN": "4d24d1f0d4f477cfc3efeaa1aebacba53c8c145d99b7fa37b962139958c1f4af"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 19,
+      "frozen_state": "5adc017d5fb0e9208d3af2639948abdb00393dae2c7982928c04c8566b7841cf",
+      "graph": "84ff3ba1744224ede8e0ecf1e8cdd3029c0ff8000c319d78ca0d7fceed183155",
+      "initial": "6740a5157b3046b7f54932f72f373005cd4a3588d5a4b24e7db17ef2f37e9b0d",
+      "kind": "mamba3",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 171928,
+      "parent_best_epoch": 19,
+      "parent_checkpoint": "fe5a3e57ab2d9517caf06f21460c0aa77db94b4456ef1ca801407315a3bb67b2",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2021,
+      "sha256": "fa559634bc5c070c81d943f75c7e4a53eab624f7f08a908fecb3effaa02a9c29",
+      "source": "1c12c5e52dcace2c7867c86103af3851b004a8d1011d1aee7324e9ef14f0db39",
+      "trainable": 47616,
+      "training_flow": 2021,
+      "whole_init": "8fcddf923e1a193fc50d16532aeec7ccd08bc203ecb8131501f4f3c0ee5686ad"
+    },
+    "seed": 2021
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "dataset": "ETTm1",
+  "graph_sha": "71ef17f8eb99908004a52796aae888267c48dec234dd0315e1b424fe683e21c6",
+  "task": "impute",
+  "core": "linoss_im",
+  "seed": 2021,
+  "pure_sha": "63e4c2d8a89cac8a1c49f21bc3b5c505c3842d80910873cf517f33e90dbafb73",
+  "old_sha": "a7acaf11dd8fd703db683f81ba6769679d658ae83c15860b70ad3ba9a6400eae",
+  "new_sha": "49a67f92b3a3289155ff1669307809ad83a99cf24249a5c34528ebb8725df4af",
+  "parameters_added": 768,
+  "val": {
+    "pure": 0.15041961004475124,
+    "old": 0.09768845164343426,
+    "new": 0.09480179173235372,
+    "old_mae": 0.1810452085981254,
+    "new_mae": 0.17933275759247563,
+    "change_pct": -2.9549653643983764,
+    "count": 1919400,
+    "revision_blocked": 0.4062447457314865
+  },
+  "test": {
+    "pure": 0.08189037454006251,
+    "old": 0.04599086345728601,
+    "new": 0.04307370334242291,
+    "old_mae": 0.15017570501699537,
+    "new_mae": 0.14442722762989105,
+    "change_pct": -6.342912255979738,
+    "count": 1919400,
+    "revision_blocked": 0.3086723157973047
+  },
+  "judge": "improved",
+  "interaction": "e_plus_r_plus_e_times_r",
+  "additive": {
+    "sha": "c3296e728843b79e75eaaf833433ff9ce5fc58d45751340de52fce09de9164ad",
+    "same_full_initialization": true,
+    "val": {
+      "mse": 0.09519122965087239,
+      "mae": 0.1792914552303009,
+      "full_change_pct": -0.4091111333964226
+    },
+    "test": {
+      "mse": 0.0441140053787482,
+      "mae": 0.14660617610810017,
+      "full_change_pct": -2.3582126070702536
+    }
+  },
+  "product": null
+}

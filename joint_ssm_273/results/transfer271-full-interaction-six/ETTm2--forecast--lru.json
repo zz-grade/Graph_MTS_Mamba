@@ -1,0 +1,48 @@
+{
+  "dataset": "ETTm2",
+  "graph_sha": "7c1a3a0d5d40bf88d3dfe13024da0af755ae842fef1e98e4edd4bba3849df273",
+  "task": "forecast",
+  "core": "lru",
+  "seed": 2021,
+  "pure_sha": "b183d5db61913180db6bd8dcda36bbbbb8eb87776e37ebcfc7e25dcdecb9c29d",
+  "old_sha": "a030a29e0ea23dd057f52da8ee616d9aa3136ef3e018ec3a328e5b0362e72b58",
+  "new_sha": "f223fa345fa63082d6ee0d86f51bddd41b91687b973c180334d5b7f5fd832f2e",
+  "parameters_added": 768,
+  "val": {
+    "pure": 0.20045803272962598,
+    "old": 0.28940433391426673,
+    "new": 0.307217904470937,
+    "old_mae": 0.37857008194040537,
+    "new_mae": 0.3921575495973396,
+    "change_pct": 6.155253556758189,
+    "count": 7677600,
+    "revision_blocked": 0.2574414709494235
+  },
+  "test": {
+    "pure": 0.2897214334952146,
+    "old": 0.39429414198633117,
+    "new": 0.3963722546704534,
+    "old_mae": 0.4439679621276484,
+    "new_mae": 0.4477829343893838,
+    "change_pct": 0.5270462994081848,
+    "count": 7677600,
+    "revision_blocked": 0.3714444330134552
+  },
+  "judge": "inconclusive",
+  "interaction": "e_plus_r_plus_e_times_r",
+  "additive": {
+    "sha": "c640a510e698aa366bf51c2618b71a19d8c2b184b27311c562b39921dff4084b",
+    "same_full_initialization": true,
+    "val": {
+      "mse": 0.31074672391165853,
+      "mae": 0.3949723866672196,
+      "full_change_pct": -1.1355934493213593
+    },
+    "test": {
+      "mse": 0.4008207981528013,
+      "mae": 0.44913131710407067,
+      "full_change_pct": -1.1098584461807337
+    }
+  },
+  "product": null
+}

@@ -1,0 +1,48 @@
+{
+  "dataset": "ETTm2",
+  "graph_sha": "7c1a3a0d5d40bf88d3dfe13024da0af755ae842fef1e98e4edd4bba3849df273",
+  "task": "forecast",
+  "core": "linoss_im",
+  "seed": 2021,
+  "pure_sha": "5fe11dde49c33bcca5e237732dd7019ba6a46214c3265fc52daf53c44c80c5e1",
+  "old_sha": "c93092d288a3bbc6ed6675a854ca3a9571ec7dd5f1bf5ac492bc669b42763cf2",
+  "new_sha": "8e0be60211bf7d013034026fc03e76504d2a22795116bdbf6e0568e2729c7234",
+  "parameters_added": 768,
+  "val": {
+    "pure": 0.28855552273497465,
+    "old": 0.3476546487523107,
+    "new": 0.35705953582358607,
+    "old_mae": 0.4087621715092814,
+    "new_mae": 0.409526364938283,
+    "change_pct": 2.7052384039817357,
+    "count": 7677600,
+    "revision_blocked": 0.3121134355243589
+  },
+  "test": {
+    "pure": 0.5023682662486288,
+    "old": 0.5856145174881742,
+    "new": 0.6073784386919032,
+    "old_mae": 0.5570700902037624,
+    "new_mae": 0.5587163711272319,
+    "change_pct": 3.7164244658891343,
+    "count": 7677600,
+    "revision_blocked": 0.5681607606812388
+  },
+  "judge": "degraded",
+  "interaction": "e_plus_r_plus_e_times_r",
+  "additive": {
+    "sha": "4ace4da9b1210bba2998ebcd3c84dc5f125408a3ee3c698fc2147e17eb9ae8de",
+    "same_full_initialization": true,
+    "val": {
+      "mse": 0.3568267435980475,
+      "mae": 0.4087798998036416,
+      "full_change_pct": 0.06523956786177454
+    },
+    "test": {
+      "mse": 0.6086919787421433,
+      "mae": 0.5586526655799746,
+      "full_change_pct": -0.2157971677160142
+    }
+  },
+  "product": null
+}

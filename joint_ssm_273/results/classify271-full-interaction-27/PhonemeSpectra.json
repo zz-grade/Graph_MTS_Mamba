@@ -1,0 +1,827 @@
+[
+  {
+    "arm": "interaction8",
+    "baseline": "20bc5ebe9651427d34bf79125df77cb740945a10fcb18b934cb3b8d01df1c8e5",
+    "best_epoch": 22,
+    "core": "linoss_im",
+    "dataset": "PhonemeSpectra",
+    "epochs": 32,
+    "fixed": 127,
+    "full": {
+      "accuracy": 0.24366239188786162,
+      "correct": 817,
+      "loss": 2.6404945850372314,
+      "n": 3353
+    },
+    "full_sha": "383db65ad38f055ed53a9ea2b59fc37980154ecba11bba27ebcd0a391d054687",
+    "harmed": 128,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.24396063226960932,
+      "correct": 818,
+      "loss": 2.6330478191375732,
+      "n": 3353
+    },
+    "original_sha": "41a646fa4c38e309a1b0255b2a4da8af5d4b7a792e8cf066646f63bbcccd32f3",
+    "pure": {
+      "accuracy": 0.226066209364748,
+      "correct": 758,
+      "loss": 2.689342975616455,
+      "n": 3353
+    },
+    "pure_sha": "cacb8fa195f291908364f97f4a6108c6b179952a55067b91680f076285590c8e",
+    "seed": 0
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "0e4f9695e7bd318f1523a4af918e9de771d25f4c5e89b12c20422b99ff9fce9d",
+    "best_epoch": 22,
+    "core": "lrc_real",
+    "dataset": "PhonemeSpectra",
+    "epochs": 32,
+    "fixed": 147,
+    "full": {
+      "accuracy": 0.22964509394572025,
+      "correct": 770,
+      "loss": 2.6178627014160156,
+      "n": 3353
+    },
+    "full_sha": "6ec61afe99733e92f4fb0db53d0e68fab0289c1a811a203f1cfa20f664d14c91",
+    "harmed": 164,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.23471518043543096,
+      "correct": 787,
+      "loss": 2.5933761596679688,
+      "n": 3353
+    },
+    "original_sha": "ae1b644feb36626bd599fa1158dde357903a2f440914c7f977e4e3764ff25721",
+    "pure": {
+      "accuracy": 0.21145243065911123,
+      "correct": 709,
+      "loss": 2.6823782920837402,
+      "n": 3353
+    },
+    "pure_sha": "3f24333d0cbd9bfc31fd891646a02e7a18c92cfebc74a978e8e8eb2e2096fff3",
+    "seed": 0
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "1c9a4785b1d4fafa0e86e00f6b023ad45d13fa07e34c5e3ce02f22134e3236c2",
+    "best_epoch": 14,
+    "core": "lru",
+    "dataset": "PhonemeSpectra",
+    "epochs": 24,
+    "fixed": 94,
+    "full": {
+      "accuracy": 0.2493289591410677,
+      "correct": 836,
+      "loss": 2.608473539352417,
+      "n": 3353
+    },
+    "full_sha": "4569686d873474151e99a4d39d9cea88280f05412cd87d30db52b1fa87a4caa6",
+    "harmed": 91,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.24843423799582465,
+      "correct": 833,
+      "loss": 2.597005844116211,
+      "n": 3353
+    },
+    "original_sha": "ef2e980194d56e067520581bb0f81facf683666d67fd16df099d48f8e2ac8ac6",
+    "pure": {
+      "accuracy": 0.2391887861616463,
+      "correct": 802,
+      "loss": 2.665433406829834,
+      "n": 3353
+    },
+    "pure_sha": "18d85ed7d3bfb4b3561fed6fc310f79551820198148375c7457758b32e05559c",
+    "seed": 0
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "39328fb638eed38b61f15356fa7e4141abcbb25bb15276f941a42ad9f72e7331",
+    "best_epoch": 13,
+    "core": "mamba2",
+    "dataset": "PhonemeSpectra",
+    "epochs": 23,
+    "fixed": 67,
+    "full": {
+      "accuracy": 0.28959141067700567,
+      "correct": 971,
+      "loss": 2.392028570175171,
+      "n": 3353
+    },
+    "full_sha": "0e99493ca329dc59e596be019acf19216d19d64342fabcc201cf0f48d24c15a1",
+    "harmed": 69,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.29018789144050106,
+      "correct": 973,
+      "loss": 2.394181489944458,
+      "n": 3353
+    },
+    "original_sha": "682ba3107bce8e3c11db4137c15abd466392f0c92d9b9034615d23f59e52ef1d",
+    "pure": {
+      "accuracy": 0.27438115120787354,
+      "correct": 920,
+      "loss": 2.4388985633850098,
+      "n": 3353
+    },
+    "pure_sha": "959fdc6f21a6ecc934382be0e935a256a9b4ffbbede68fbb964e4f1ed55be079",
+    "seed": 0
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "f3c8a791c8e69e75aad801347536f33b548896c31bf0b872c9b374fe7140bbb3",
+    "best_epoch": 5,
+    "core": "mamba3",
+    "dataset": "PhonemeSpectra",
+    "epochs": 15,
+    "fixed": 37,
+    "full": {
+      "accuracy": 0.2612585744109752,
+      "correct": 876,
+      "loss": 2.497875928878784,
+      "n": 3353
+    },
+    "full_sha": "2e2401acf6cbbfa736df3c168865d5320aaa782bf2d7874669b1af8948b93fb4",
+    "harmed": 28,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.258574410975246,
+      "correct": 867,
+      "loss": 2.5002546310424805,
+      "n": 3353
+    },
+    "original_sha": "811a19976c42f9bb2df070a08926b8e2bbda631839dc678ccc94511b352d4af3",
+    "pure": {
+      "accuracy": 0.24455711303310468,
+      "correct": 820,
+      "loss": 2.5604407787323,
+      "n": 3353
+    },
+    "pure_sha": "cc317c3b8a059e989774bbf47f1218d7e86b6d3e68eea6477d3f317f489f12bb",
+    "seed": 0
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "bcbcffe78bc078d0eee8e6ad03686d53c1b4d2c3d9e60abcd65f26d1d982b016",
+    "best_epoch": 27,
+    "core": "linoss_im",
+    "dataset": "PhonemeSpectra",
+    "epochs": 37,
+    "fixed": 244,
+    "full": {
+      "accuracy": 0.24366239188786162,
+      "correct": 817,
+      "loss": 2.713951826095581,
+      "n": 3353
+    },
+    "full_sha": "9aa7797f5de239505a64fbe6b077db3d6c069e0d5f7b29154135fd8870748233",
+    "harmed": 229,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.2391887861616463,
+      "correct": 802,
+      "loss": 2.7196731567382812,
+      "n": 3353
+    },
+    "original_sha": "2b2bce46e17a061083c0f0b0b3501610b6926e27cf1105ff23a7838f3904de47",
+    "pure": {
+      "accuracy": 0.23322397852669252,
+      "correct": 782,
+      "loss": 2.7328641414642334,
+      "n": 3353
+    },
+    "pure_sha": "be11096d42199c0f16863e37378e3fade40bac655421b1a07b96643f4bc73c92",
+    "seed": 1
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "a900a4e219113fcfcc6f22b27be9b2521531405c5feba280e0caa392ad5f8056",
+    "best_epoch": 18,
+    "core": "lrc_real",
+    "dataset": "PhonemeSpectra",
+    "epochs": 28,
+    "fixed": 117,
+    "full": {
+      "accuracy": 0.239487026543394,
+      "correct": 803,
+      "loss": 2.546032190322876,
+      "n": 3353
+    },
+    "full_sha": "3ab11b9016f39dc92218476b2a25c61864064322637124b9056d36fc213f809c",
+    "harmed": 123,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.2412764688338801,
+      "correct": 809,
+      "loss": 2.5372672080993652,
+      "n": 3353
+    },
+    "original_sha": "96d673dfb177f703086983e66ce3f89ec35c1a96d3d6b28c3b9c8e26de5ce282",
+    "pure": {
+      "accuracy": 0.22010140172979423,
+      "correct": 738,
+      "loss": 2.618985176086426,
+      "n": 3353
+    },
+    "pure_sha": "72fe39754d30c7a260d307cf22a6e7e32bf04e32de04d9509655d7816ec5e329",
+    "seed": 1
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "7c4f9e8af4285fc7c7a52a3dde59873771cf78432b719bf1d338a246c0fbda63",
+    "best_epoch": 13,
+    "core": "lru",
+    "dataset": "PhonemeSpectra",
+    "epochs": 23,
+    "fixed": 145,
+    "full": {
+      "accuracy": 0.2579779302117507,
+      "correct": 865,
+      "loss": 2.520380973815918,
+      "n": 3353
+    },
+    "full_sha": "644a7c8ca0b5b1dda1a6f4cc5dcfa1ff443a963f405a05363ed1e9c59a61a3d1",
+    "harmed": 133,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.2543990456307784,
+      "correct": 853,
+      "loss": 2.5444085597991943,
+      "n": 3353
+    },
+    "original_sha": "4ca55b739d0e77d4095dcec220cd4e2d006ca9537c9cc851fb5d171cb5fd17ec",
+    "pure": {
+      "accuracy": 0.25320608410378764,
+      "correct": 849,
+      "loss": 2.562009334564209,
+      "n": 3353
+    },
+    "pure_sha": "92e0141b98d965f0a5b49a552254e80d99f1621d9c0190221798a2e26550dcab",
+    "seed": 1
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "9df94d0ccb358a50bb095425e07c08e1f3113b822946fc85692f066ba5bce160",
+    "best_epoch": 1,
+    "core": "mamba2",
+    "dataset": "PhonemeSpectra",
+    "epochs": 11,
+    "fixed": 112,
+    "full": {
+      "accuracy": 0.2636444974649568,
+      "correct": 884,
+      "loss": 2.513458490371704,
+      "n": 3353
+    },
+    "full_sha": "8adc3f78920c7d9643c91b8c6ea338f8e647c3f48f08d03900c857d97aa7fae2",
+    "harmed": 112,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.2636444974649568,
+      "correct": 884,
+      "loss": 2.505999803543091,
+      "n": 3353
+    },
+    "original_sha": "75994fc4fb0a91001a182dab09452b613345f835aa456191a365252971dd48af",
+    "pure": {
+      "accuracy": 0.25529376677602145,
+      "correct": 856,
+      "loss": 2.572549343109131,
+      "n": 3353
+    },
+    "pure_sha": "3dc4a29e967fc8ba1c084b7938e8659db7e62452a498a1cc2db610a63bd8f36d",
+    "seed": 1
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "a21f8f27e8b392fa8a9a674f385860479046cbc4b539256eed952b6013d77815",
+    "best_epoch": 9,
+    "core": "mamba3",
+    "dataset": "PhonemeSpectra",
+    "epochs": 19,
+    "fixed": 154,
+    "full": {
+      "accuracy": 0.25618848792126453,
+      "correct": 859,
+      "loss": 2.469054698944092,
+      "n": 3353
+    },
+    "full_sha": "d6c1cf340a027c9ce1b962266654a653a38bbe6905f362566f0303eb4de1280c",
+    "harmed": 155,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.2564867283030122,
+      "correct": 860,
+      "loss": 2.4546525478363037,
+      "n": 3353
+    },
+    "original_sha": "2f9187d72d4f2e647bf2109d7643292edbb0f22adfd5173e89ff2c284caa8c16",
+    "pure": {
+      "accuracy": 0.24276767074261854,
+      "correct": 814,
+      "loss": 2.5245678424835205,
+      "n": 3353
+    },
+    "pure_sha": "a4da0ff8bd4c1191d9087c68b325668d13927b2cede87f98555e1f42db01be9d",
+    "seed": 1
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "79c4034fc9bfd378cf17cbb6cc0645862797257b6d7bd84b681ee6c27eab98d1",
+    "best_epoch": 15,
+    "core": "linoss_im",
+    "dataset": "PhonemeSpectra",
+    "epochs": 25,
+    "fixed": 147,
+    "full": {
+      "accuracy": 0.23680286310766477,
+      "correct": 794,
+      "loss": 2.8147950172424316,
+      "n": 3353
+    },
+    "full_sha": "ebce3f4bd68b7813136644bbaeaeae70db8891315589ad1e4853e4b17e03b546",
+    "harmed": 141,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.23501342081717866,
+      "correct": 788,
+      "loss": 2.8200631141662598,
+      "n": 3353
+    },
+    "original_sha": "199941eb8ca4d737410a86ad2e8976bbb8bca046ccf8ee9d6cd2aea133ba8bb5",
+    "pure": {
+      "accuracy": 0.22397852669251417,
+      "correct": 751,
+      "loss": 2.8653714656829834,
+      "n": 3353
+    },
+    "pure_sha": "08a6d2f79653a73a4d2807726b3cff4532ee6d93f1978667f45643c4d0f6ee0d",
+    "seed": 2
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "7eca42e61f3fe90af60d1e7175f5849ce93765090f79c5788e5b0fefa1b08d19",
+    "best_epoch": 34,
+    "core": "lrc_real",
+    "dataset": "PhonemeSpectra",
+    "epochs": 44,
+    "fixed": 158,
+    "full": {
+      "accuracy": 0.24366239188786162,
+      "correct": 817,
+      "loss": 2.5428457260131836,
+      "n": 3353
+    },
+    "full_sha": "934b9b227f58533e9dcade26111d9a6c75072d695e9864e4a8acc436a9610161",
+    "harmed": 169,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.2469430360870862,
+      "correct": 828,
+      "loss": 2.533616304397583,
+      "n": 3353
+    },
+    "original_sha": "0f87db38abbdd082cdd676379501d6c0107db6dc9949b604b05bfe3355a05de0",
+    "pure": {
+      "accuracy": 0.22248732478377573,
+      "correct": 746,
+      "loss": 2.6414992809295654,
+      "n": 3353
+    },
+    "pure_sha": "c44303ca97e5878744e385f8b5b98405f1522f99f745967127ea22c6807cbe75",
+    "seed": 2
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "152f1d54ad04f50f74250a2c18745d27bae9aa9cd8304825522e102aabe9e10b",
+    "best_epoch": 1,
+    "core": "lru",
+    "dataset": "PhonemeSpectra",
+    "epochs": 11,
+    "fixed": 3,
+    "full": {
+      "accuracy": 0.24753951685058156,
+      "correct": 830,
+      "loss": 2.6394777297973633,
+      "n": 3353
+    },
+    "full_sha": "68a70befd40aac3341d9cae016a7b52823d1de80d5a835ff33b474c5b0356d94",
+    "harmed": 8,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.24903071875932,
+      "correct": 835,
+      "loss": 2.6395411491394043,
+      "n": 3353
+    },
+    "original_sha": "6c5b2f3a1a2d2abce25c0a7a10219e2451a42692b483997f2ec6bd559fa9f46c",
+    "pure": {
+      "accuracy": 0.24336415150611393,
+      "correct": 816,
+      "loss": 2.658221960067749,
+      "n": 3353
+    },
+    "pure_sha": "f4cb028f0506a6c12502d841a116b143a8b09a99a280a5a5f1344598e7de32aa",
+    "seed": 2
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "eda10e3de1c3a1ddeb3e2e21755cbffafde4418675b29c7889518f946610552a",
+    "best_epoch": 7,
+    "core": "mamba2",
+    "dataset": "PhonemeSpectra",
+    "epochs": 17,
+    "fixed": 124,
+    "full": {
+      "accuracy": 0.27259170891738743,
+      "correct": 914,
+      "loss": 2.483217716217041,
+      "n": 3353
+    },
+    "full_sha": "29e8b3750c749a91cf3edefb9404ea3c79d48e3bc61890f7e305d86755393e4b",
+    "harmed": 130,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.27438115120787354,
+      "correct": 920,
+      "loss": 2.478700876235962,
+      "n": 3353
+    },
+    "original_sha": "7f7292c72066c094b9fc1b629e4ee5be231606f5e1e4eedad4c49b14a758e1bc",
+    "pure": {
+      "accuracy": 0.2645392186101998,
+      "correct": 887,
+      "loss": 2.5159265995025635,
+      "n": 3353
+    },
+    "pure_sha": "5e648f2590ceeea66dd42e73e54883adc2ff252134dc5d09f21d339c4eecc68f",
+    "seed": 2
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "2efb9f8bc39dbebbfe6a8a6dde7d7134d884e5a3a3ee491347881e9dacd1b2a1",
+    "best_epoch": 3,
+    "core": "mamba3",
+    "dataset": "PhonemeSpectra",
+    "epochs": 13,
+    "fixed": 93,
+    "full": {
+      "accuracy": 0.2517148821950492,
+      "correct": 844,
+      "loss": 2.6322429180145264,
+      "n": 3353
+    },
+    "full_sha": "6b371f093bede722225285cc4f499355649421141ae616379e3959178218754e",
+    "harmed": 88,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.25022368028631076,
+      "correct": 839,
+      "loss": 2.6471080780029297,
+      "n": 3353
+    },
+    "original_sha": "8efdde04a531c44dabf0ec3d7a83e93e6dd25cd14d5fa41977fbb5f7dd8972bb",
+    "pure": {
+      "accuracy": 0.2415747092156278,
+      "correct": 810,
+      "loss": 2.7153995037078857,
+      "n": 3353
+    },
+    "pure_sha": "60fe38df772a67fb9d79833433ac9f3104d4603d941b818c7cb3b3653142cf07",
+    "seed": 2
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "886bbd1e6c58f166df471507b0e1724f05ae47c74879004739d9c697c95f4cf4",
+    "best_epoch": 13,
+    "core": "linoss_im",
+    "dataset": "PhonemeSpectra",
+    "epochs": 23,
+    "fixed": 168,
+    "full": {
+      "accuracy": 0.25290784372203995,
+      "correct": 848,
+      "loss": 2.63572096824646,
+      "n": 3353
+    },
+    "full_sha": "9d81de4b86d86096a7339f0db0e8a2457117351183956030e28dce23ec278c21",
+    "harmed": 162,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.25111840143155384,
+      "correct": 842,
+      "loss": 2.628056764602661,
+      "n": 3353
+    },
+    "original_sha": "b5e177ed6ecbac30af33861b06c4e359730e5870586acfe51314fa82c48b6dbe",
+    "pure": {
+      "accuracy": 0.23352221890844022,
+      "correct": 783,
+      "loss": 2.702826738357544,
+      "n": 3353
+    },
+    "pure_sha": "9a0e38359e937a7c75e027ad79a96f6f407a5ee881d7223e18369f0b948ad02e",
+    "seed": 42
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "cd307ad9b2c5d2a6a96dc3bc8b33c69f9ce963318ba0f9df79a4a3a21d396923",
+    "best_epoch": 14,
+    "core": "lrc_real",
+    "dataset": "PhonemeSpectra",
+    "epochs": 24,
+    "fixed": 137,
+    "full": {
+      "accuracy": 0.2496271995228154,
+      "correct": 837,
+      "loss": 2.5125484466552734,
+      "n": 3353
+    },
+    "full_sha": "9a5d833a9d3e0800db7d49e5c151fd80482c8150400039c24a8a589a8f90d63f",
+    "harmed": 148,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.25290784372203995,
+      "correct": 848,
+      "loss": 2.517162322998047,
+      "n": 3353
+    },
+    "original_sha": "3cc7219e06b5e045b944ccb0aa935379fd88e5011b9dd0884d0f49c70b19eb97",
+    "pure": {
+      "accuracy": 0.23560990158067402,
+      "correct": 790,
+      "loss": 2.5588772296905518,
+      "n": 3353
+    },
+    "pure_sha": "742cf305702e0d8de33655707a98a0239d42b8ed6d93faf43c4923f45f04decc",
+    "seed": 42
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "1b8e3879ebfef114db294de451ae44faa8143f39927a75fe2f7ed2bf63f66aea",
+    "best_epoch": 13,
+    "core": "lru",
+    "dataset": "PhonemeSpectra",
+    "epochs": 23,
+    "fixed": 124,
+    "full": {
+      "accuracy": 0.25231136295854456,
+      "correct": 846,
+      "loss": 2.5600342750549316,
+      "n": 3353
+    },
+    "full_sha": "a72337922e7faddf2d8b66486c190a0b5de760a30febf3a13de48a797f76ae94",
+    "harmed": 122,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.2517148821950492,
+      "correct": 844,
+      "loss": 2.5471479892730713,
+      "n": 3353
+    },
+    "original_sha": "4d59a8684891b783995010a0d09ca62493d7d0c49087dee4fe9bcc311fbf9e6a",
+    "pure": {
+      "accuracy": 0.24724127646883387,
+      "correct": 829,
+      "loss": 2.5816752910614014,
+      "n": 3353
+    },
+    "pure_sha": "36e41f52e30d31b9fe7cbde8d215b68757afa6c410cd33d3930d052a5fdef56c",
+    "seed": 42
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "a9f9fd29ca13e25ac532677e7f9e5277a46e107ee2aba7a6e744d9ed7f077b1c",
+    "best_epoch": 7,
+    "core": "mamba2",
+    "dataset": "PhonemeSpectra",
+    "epochs": 17,
+    "fixed": 139,
+    "full": {
+      "accuracy": 0.2842230838055473,
+      "correct": 953,
+      "loss": 2.420822858810425,
+      "n": 3353
+    },
+    "full_sha": "0880f99dacec3482ba42e86d00a4350c5f1a6c64278f422c5f2f9864acb7697c",
+    "harmed": 135,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.2830301222785565,
+      "correct": 949,
+      "loss": 2.415963649749756,
+      "n": 3353
+    },
+    "original_sha": "d083d3a966049684d21a1e159f832b15490c2a40f996be5341dd1180d6dbaefd",
+    "pure": {
+      "accuracy": 0.27139874739039666,
+      "correct": 910,
+      "loss": 2.4404962062835693,
+      "n": 3353
+    },
+    "pure_sha": "97634a99c30364bf2496df35debb24c5f160ae2448c5d2e3829b0f447ca5afe5",
+    "seed": 42
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "de8c8716fb5f92fd150dfb6cd0e78ec79d2232a15c9e498ec1ece8b51e7389f4",
+    "best_epoch": 10,
+    "core": "mamba3",
+    "dataset": "PhonemeSpectra",
+    "epochs": 20,
+    "fixed": 137,
+    "full": {
+      "accuracy": 0.25082016104980615,
+      "correct": 841,
+      "loss": 2.642996311187744,
+      "n": 3353
+    },
+    "full_sha": "8cffa1acf8e310375c9ef95b3ac2119db4735d5e6dbd65804fba5c90868b9e01",
+    "harmed": 138,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.25111840143155384,
+      "correct": 842,
+      "loss": 2.620147228240967,
+      "n": 3353
+    },
+    "original_sha": "73700eb806ff74f3c5d4b540fc9fedd576f2c46dc1d4284105e7eb0d811d8ab7",
+    "pure": {
+      "accuracy": 0.24545183417834776,
+      "correct": 823,
+      "loss": 2.6717052459716797,
+      "n": 3353
+    },
+    "pure_sha": "09e5142285f785cd8c2bd94dc06a46f963bdcd81f2627d186011edba29a9d42c",
+    "seed": 42
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "dc68f181d93d33c3b18f9592a9f53169f678a62849ed218396520c15fca4cfb5",
+    "best_epoch": 11,
+    "core": "linoss_im",
+    "dataset": "PhonemeSpectra",
+    "epochs": 21,
+    "fixed": 125,
+    "full": {
+      "accuracy": 0.23978526692514165,
+      "correct": 804,
+      "loss": 2.825944662094116,
+      "n": 3353
+    },
+    "full_sha": "ef5312105184de27a18ccb72d2e576f6b099d9fe344afb91ede825266f807414",
+    "harmed": 134,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.24246943036087087,
+      "correct": 813,
+      "loss": 2.8202240467071533,
+      "n": 3353
+    },
+    "original_sha": "45db588f7e52a44b90beaed5f484bcad17b05bf9fbc1ca95e0c1a58afc5309c0",
+    "pure": {
+      "accuracy": 0.23232925738144944,
+      "correct": 779,
+      "loss": 2.8505842685699463,
+      "n": 3353
+    },
+    "pure_sha": "dd3f8c7a75cb157a64cd7cbe20e00f820126c0e802637b1aa1356767c37abcde",
+    "seed": 2021
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "b467c954114915292f9e15e606d51892f84aefe340a2b1669c7abc368063df1e",
+    "best_epoch": 18,
+    "core": "lrc_real",
+    "dataset": "PhonemeSpectra",
+    "epochs": 28,
+    "fixed": 160,
+    "full": {
+      "accuracy": 0.23739934387116016,
+      "correct": 796,
+      "loss": 2.582097291946411,
+      "n": 3353
+    },
+    "full_sha": "c0672eda97bd3c54235263e99395a71ea91f7d0bf4e8d55a505a6d5f29c5a060",
+    "harmed": 159,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.23710110348941246,
+      "correct": 795,
+      "loss": 2.574660539627075,
+      "n": 3353
+    },
+    "original_sha": "6313124ede117e288015e76716d755ce1b032f6822cf2208d491c9bbafe527cc",
+    "pure": {
+      "accuracy": 0.22218908440202803,
+      "correct": 745,
+      "loss": 2.6605899333953857,
+      "n": 3353
+    },
+    "pure_sha": "4ce1a7ffd553a1c323209e8198f7e6ce1b9161e07339a1bf385bf65fc54ef6be",
+    "seed": 2021
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "f8b684a6f686a5145594ad7d7515cb459bb234c95aee7d348dac19cf54948af3",
+    "best_epoch": 22,
+    "core": "lru",
+    "dataset": "PhonemeSpectra",
+    "epochs": 32,
+    "fixed": 168,
+    "full": {
+      "accuracy": 0.2588726513569937,
+      "correct": 868,
+      "loss": 2.5317232608795166,
+      "n": 3353
+    },
+    "full_sha": "74062d1a2aa32af15654998af56a94829a5690395814165cda054c06e4b3c949",
+    "harmed": 169,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.2591708917387414,
+      "correct": 869,
+      "loss": 2.526684045791626,
+      "n": 3353
+    },
+    "original_sha": "47cbffcf446d7e07ca15ffaef20ce41ddc5f0764fe86a5169d6636ce7d103e3a",
+    "pure": {
+      "accuracy": 0.24783775723232926,
+      "correct": 831,
+      "loss": 2.5694446563720703,
+      "n": 3353
+    },
+    "pure_sha": "10c66049e2d008dea577baa6a22ba780f2131f7693fe7a7670cfaefb99a47306",
+    "seed": 2021
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "647a179d862dd128f4b6a315982bbb1c641537ddbada1bc7925011721a211bc6",
+    "best_epoch": 17,
+    "core": "mamba2",
+    "dataset": "PhonemeSpectra",
+    "epochs": 27,
+    "fixed": 158,
+    "full": {
+      "accuracy": 0.2728899492991351,
+      "correct": 915,
+      "loss": 2.453216791152954,
+      "n": 3353
+    },
+    "full_sha": "51cb4574ae76a130d32c8bd8fc5f18b61a328dc2cf3c17b03b29e047b3280604",
+    "harmed": 155,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.27199522815389204,
+      "correct": 912,
+      "loss": 2.443535327911377,
+      "n": 3353
+    },
+    "original_sha": "4ceee0b9d8f70f28bd442ecbe1e4b027a224456f5883b1ce795cc79f4bb50637",
+    "pure": {
+      "accuracy": 0.2600656128839845,
+      "correct": 872,
+      "loss": 2.478184938430786,
+      "n": 3353
+    },
+    "pure_sha": "a41f5732510315d5d825ca9f2d6061fe32e6b021add686a6da6d38ba36393664",
+    "seed": 2021
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "4d2e493ef158e7c05a6ae557f1be5737790a0f54faccfa274d2f59b0151dbc47",
+    "best_epoch": 2,
+    "core": "mamba3",
+    "dataset": "PhonemeSpectra",
+    "epochs": 12,
+    "fixed": 29,
+    "full": {
+      "accuracy": 0.2678198628094244,
+      "correct": 898,
+      "loss": 2.4917945861816406,
+      "n": 3353
+    },
+    "full_sha": "154ac35493a17b37ab76ccf010cbd7f2e50ee749a2dc5ee896d95149e3b12efe",
+    "harmed": 22,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.2657321801371906,
+      "correct": 891,
+      "loss": 2.4955315589904785,
+      "n": 3353
+    },
+    "original_sha": "5684249025af3c1a50e62606958c06026510a83517a650c05a0ec541841bd294",
+    "pure": {
+      "accuracy": 0.24604831494184312,
+      "correct": 825,
+      "loss": 2.5439090728759766,
+      "n": 3353
+    },
+    "pure_sha": "5a2bcf2149e363cb04d07eaebde000f8a7bed7334187266bfc5b2630b9a35cae",
+    "seed": 2021
+  }
+]

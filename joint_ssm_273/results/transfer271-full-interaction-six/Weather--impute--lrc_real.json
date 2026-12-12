@@ -1,0 +1,35 @@
+{
+  "dataset": "Weather",
+  "graph_sha": "22df2d246ef872c1439cb09f18d890608b500b87c948b4f84f743344702d114d",
+  "task": "impute",
+  "core": "lrc_real",
+  "seed": 2021,
+  "pure_sha": "36f123aaa1a5e8f0a834214eab1f5ff80991e78f689882489fa3b7f596814838",
+  "old_sha": "69118d98414444636de85bbeb900dc754f2004104cc8ea9459fb1ebb50026b19",
+  "new_sha": "8639c0ab0ad2975cdb1446ab1d91f29c98e85e1ae68226675b026bdc72aa51cd",
+  "parameters_added": 768,
+  "val": {
+    "pure": 0.09446766039479454,
+    "old": 0.08888425055343314,
+    "new": 0.0886598073309794,
+    "old_mae": 0.10823384286558033,
+    "new_mae": 0.10745819575616339,
+    "change_pct": -0.25251180164793663,
+    "count": 2608200,
+    "revision_blocked": 0.1128106557597536
+  },
+  "test": {
+    "pure": 0.03886686347540447,
+    "old": 0.035902988267321606,
+    "new": 0.035823272438264574,
+    "old_mae": 0.08546477769854562,
+    "new_mae": 0.08457741626425964,
+    "change_pct": -0.22203118153701906,
+    "count": 5263776,
+    "revision_blocked": 0.05478639667639667
+  },
+  "judge": "inconclusive",
+  "interaction": "e_plus_r_plus_e_times_r",
+  "additive": null,
+  "product": null
+}

@@ -1,0 +1,827 @@
+[
+  {
+    "arm": "interaction8",
+    "baseline": "839e0f516e36135919c854c62026296f90ac7af8aa666c88105cb94e945a931d",
+    "best_epoch": 2,
+    "core": "linoss_im",
+    "dataset": "FaceDetection",
+    "epochs": 12,
+    "fixed": 141,
+    "full": {
+      "accuracy": 0.6807604994324631,
+      "correct": 2399,
+      "loss": 0.6087952852249146,
+      "n": 3524
+    },
+    "full_sha": "b2d60ffc42a7f8b5c3f87334b4095cc7c952f2c1d9062cc785f1c030a544bc7b",
+    "harmed": 136,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.6793416572077186,
+      "correct": 2394,
+      "loss": 0.6197231411933899,
+      "n": 3524
+    },
+    "original_sha": "47f79f04124ee561df5952b2b4e73d3b34b13d05c5503614614e1fe0c411c1e3",
+    "pure": {
+      "accuracy": 0.6790578887627696,
+      "correct": 2393,
+      "loss": 0.6117613911628723,
+      "n": 3524
+    },
+    "pure_sha": "f25cf0fbab18f6bb840f225fb76d0a0a50076e72b6f8126e47b747762e375d8d",
+    "seed": 0
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "c18c15bbb73fff60dd9e3d04792eb0195e08375b4a14c8f477c418c782d68e85",
+    "best_epoch": 8,
+    "core": "lrc_real",
+    "dataset": "FaceDetection",
+    "epochs": 18,
+    "fixed": 141,
+    "full": {
+      "accuracy": 0.5854143019296254,
+      "correct": 2063,
+      "loss": 0.6948937177658081,
+      "n": 3524
+    },
+    "full_sha": "7f570c3a88443954e9bf0b85ba103b9b6894fedad80e757d7562b097882d7e28",
+    "harmed": 152,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.5885357548240636,
+      "correct": 2074,
+      "loss": 0.6882953643798828,
+      "n": 3524
+    },
+    "original_sha": "07a370c92db1889c292fa1dccb47eb06568a81fb077e401b452ddf51b97b164b",
+    "pure": {
+      "accuracy": 0.5831441543700341,
+      "correct": 2055,
+      "loss": 0.6875008344650269,
+      "n": 3524
+    },
+    "pure_sha": "8f402623ba4bd6d9c61fc7a871d0a14cfff05ffaabe9a29b34c18a52c9bd513c",
+    "seed": 0
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "5da228236d64e4f1a1fb2a4f8a605b3ecb4ef8881db0619facd68455a78d8254",
+    "best_epoch": 3,
+    "core": "lru",
+    "dataset": "FaceDetection",
+    "epochs": 13,
+    "fixed": 171,
+    "full": {
+      "accuracy": 0.6838819523269013,
+      "correct": 2410,
+      "loss": 0.6176168322563171,
+      "n": 3524
+    },
+    "full_sha": "aafa8af94cd69fa7b65153b24f513524214c0a595c58b73ddf540fa55bb9cf0b",
+    "harmed": 160,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.6807604994324631,
+      "correct": 2399,
+      "loss": 0.6283899545669556,
+      "n": 3524
+    },
+    "original_sha": "d6587352671d6246ee6de295f7a496ca333f9589b2083a4592609868e3cc9c19",
+    "pure": {
+      "accuracy": 0.6756526674233825,
+      "correct": 2381,
+      "loss": 0.6457584500312805,
+      "n": 3524
+    },
+    "pure_sha": "7c7cb7181ea3b6538e85d023c15d1ee6690776fc37d906b5148378e6adf0730c",
+    "seed": 0
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "cf64360f83403be6bd440967de61e768f65fee5a887381a1bfd827953d3cb1a3",
+    "best_epoch": 1,
+    "core": "mamba2",
+    "dataset": "FaceDetection",
+    "epochs": 11,
+    "fixed": 156,
+    "full": {
+      "accuracy": 0.6671396140749148,
+      "correct": 2351,
+      "loss": 0.7120879292488098,
+      "n": 3524
+    },
+    "full_sha": "f44588d09545a18948df6089c3e212134118607d792d29027c8bbc8e555ed201",
+    "harmed": 150,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.6654370034052214,
+      "correct": 2345,
+      "loss": 0.721788763999939,
+      "n": 3524
+    },
+    "original_sha": "6bd8c6ae649a3e951c96283b5a64f35aac682201ffcbbb34a59ea57eb7e62731",
+    "pure": {
+      "accuracy": 0.6549375709421112,
+      "correct": 2308,
+      "loss": 0.7321839928627014,
+      "n": 3524
+    },
+    "pure_sha": "ff7bf88620caa77dc1d595c21a2ca33e751ed2fa8d90d2c6e59c80d0ce294476",
+    "seed": 0
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "d9cc77519bd8e693db4e8dc0074f298ec79e17d3dde13f4c3bb2cb7007c2b382",
+    "best_epoch": 10,
+    "core": "mamba3",
+    "dataset": "FaceDetection",
+    "epochs": 20,
+    "fixed": 249,
+    "full": {
+      "accuracy": 0.6580590238365494,
+      "correct": 2319,
+      "loss": 0.707210898399353,
+      "n": 3524
+    },
+    "full_sha": "688a72350dc4868fae66fd1c222dc4c9d2e29f21c2c6daafb86cab8f48ee8fea",
+    "harmed": 236,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.6543700340522134,
+      "correct": 2306,
+      "loss": 0.6895791888237,
+      "n": 3524
+    },
+    "original_sha": "bbdeeb2bc34bd8fb1a1efdea5b6a1fa6c94eaff38347fe3b399e19b9074b463e",
+    "pure": {
+      "accuracy": 0.6540862656072645,
+      "correct": 2305,
+      "loss": 0.7065421342849731,
+      "n": 3524
+    },
+    "pure_sha": "f76e2574706903925201dfd39f580ede930fef6987f8550ade24beb8e52c07ad",
+    "seed": 0
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "464f4f0e5ea905d04dec5ae147bfd7136e13baad021798348b7ff86189dd52c0",
+    "best_epoch": 6,
+    "core": "linoss_im",
+    "dataset": "FaceDetection",
+    "epochs": 16,
+    "fixed": 177,
+    "full": {
+      "accuracy": 0.6841657207718501,
+      "correct": 2411,
+      "loss": 0.6488520503044128,
+      "n": 3524
+    },
+    "full_sha": "66a5e42f3917a8d2f1b9166d40d2771abbc410372c83b260b12aaca598d4bf98",
+    "harmed": 170,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.6821793416572077,
+      "correct": 2404,
+      "loss": 0.6594077944755554,
+      "n": 3524
+    },
+    "original_sha": "1657715a44eaa75fb6a59d79805513e8e8d20c96afca282c5d96a34cd31574a7",
+    "pure": {
+      "accuracy": 0.6728149829738933,
+      "correct": 2371,
+      "loss": 0.6426270604133606,
+      "n": 3524
+    },
+    "pure_sha": "b0d4c54218fd4d5c45095ccc213388af3ad32002cbdbb6228f9ef99cb51cf026",
+    "seed": 1
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "9009a399b00d123617a5573b65babfc67e2c96fbbe0b0ed0646dbdc471d21975",
+    "best_epoch": 2,
+    "core": "lrc_real",
+    "dataset": "FaceDetection",
+    "epochs": 12,
+    "fixed": 152,
+    "full": {
+      "accuracy": 0.6030079455164585,
+      "correct": 2125,
+      "loss": 0.8690980672836304,
+      "n": 3524
+    },
+    "full_sha": "6306b047d39e60cbf1bff31bc86f1b65a970f3006beb3abab109cbdff84229c0",
+    "harmed": 156,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.6041430192962542,
+      "correct": 2129,
+      "loss": 0.8916202187538147,
+      "n": 3524
+    },
+    "original_sha": "9173170e6dfe774a22c1e4ecf8c4aca103bf520a70463466af666aa468dec5ad",
+    "pure": {
+      "accuracy": 0.5967650397275823,
+      "correct": 2103,
+      "loss": 0.9201240539550781,
+      "n": 3524
+    },
+    "pure_sha": "096deb4dfa39d8970f8423573fd108262f7e366ac2907d512a9a8f2b3e973832",
+    "seed": 1
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "e47596098469915a7771d9df877b35a12e5a7410a319481af7bcd7f115c8553a",
+    "best_epoch": 13,
+    "core": "lru",
+    "dataset": "FaceDetection",
+    "epochs": 23,
+    "fixed": 229,
+    "full": {
+      "accuracy": 0.6762202043132803,
+      "correct": 2383,
+      "loss": 0.7497698664665222,
+      "n": 3524
+    },
+    "full_sha": "60df90c23aa595a978c17c78e3e48e17d019adea8898488375dba4055dd0584c",
+    "harmed": 202,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.6685584562996595,
+      "correct": 2356,
+      "loss": 0.7408297657966614,
+      "n": 3524
+    },
+    "original_sha": "1f603cfdb37cf62bfadca80335fbfbef0b059dfb89c39c0e998ba38a2b4fb0bd",
+    "pure": {
+      "accuracy": 0.666572077185017,
+      "correct": 2349,
+      "loss": 0.7497258186340332,
+      "n": 3524
+    },
+    "pure_sha": "2990bc388ff499c8c16393db90c27c9f959d7bd852c8369913472ab9cdeea3d1",
+    "seed": 1
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "b83b795e6b1863d1df4d9e0eb139a59768156e37ee87fd59ef63f4d458882ce8",
+    "best_epoch": 7,
+    "core": "mamba2",
+    "dataset": "FaceDetection",
+    "epochs": 17,
+    "fixed": 255,
+    "full": {
+      "accuracy": 0.673950056753689,
+      "correct": 2375,
+      "loss": 0.6309119462966919,
+      "n": 3524
+    },
+    "full_sha": "b177ad17aebaf5934de4b151d328e10b92a1b651073f222d505c95347f7d5df0",
+    "harmed": 248,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.6719636776390465,
+      "correct": 2368,
+      "loss": 0.6260765790939331,
+      "n": 3524
+    },
+    "original_sha": "f16f45e60079f2ef14505125e8cae789b3d70e4ae69e669694d298430c2877d0",
+    "pure": {
+      "accuracy": 0.662883087400681,
+      "correct": 2336,
+      "loss": 0.6381033658981323,
+      "n": 3524
+    },
+    "pure_sha": "785008f8c8ad81ee14098d7047ffec70d9cff34168a0da2ae07d018fbb85098c",
+    "seed": 1
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "b34fcad49fbdf7ab8869095864ddc374dec1052dbe3c39337f830d4996b2bb4c",
+    "best_epoch": 5,
+    "core": "mamba3",
+    "dataset": "FaceDetection",
+    "epochs": 15,
+    "fixed": 214,
+    "full": {
+      "accuracy": 0.6694097616345063,
+      "correct": 2359,
+      "loss": 0.6603542566299438,
+      "n": 3524
+    },
+    "full_sha": "15a5759bb7f45e5813e978a35c906634380257b3623aaeabaa25cc71e3cf71c9",
+    "harmed": 193,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.6634506242905789,
+      "correct": 2338,
+      "loss": 0.6643725633621216,
+      "n": 3524
+    },
+    "original_sha": "b0a61b130afd4e8e22c0db376d54ff5c190cb3d16906ca486b140894c047b9fe",
+    "pure": {
+      "accuracy": 0.6625993189557321,
+      "correct": 2335,
+      "loss": 0.6663330793380737,
+      "n": 3524
+    },
+    "pure_sha": "60dcf271865ba4cd9dceafb0149c0f9d49dfd604e0a9171d5e17aefaacdbfb3c",
+    "seed": 1
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "653c1c36f04b476f5765b93c61be1b8d4973ff0a5d56b64b0ed8ae599253a1b0",
+    "best_epoch": 5,
+    "core": "linoss_im",
+    "dataset": "FaceDetection",
+    "epochs": 15,
+    "fixed": 155,
+    "full": {
+      "accuracy": 0.6770715096481271,
+      "correct": 2386,
+      "loss": 0.6391180157661438,
+      "n": 3524
+    },
+    "full_sha": "d0be1a03397aeed9dee7fd14ee93fff481169da9ff711966f7afaa8a253c67b9",
+    "harmed": 146,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.6745175936435869,
+      "correct": 2377,
+      "loss": 0.6472207307815552,
+      "n": 3524
+    },
+    "original_sha": "fd8e46c47ed547150b9be03493aabed3b21048d0a71589da5f47429a5cb9c973",
+    "pure": {
+      "accuracy": 0.6813280363223609,
+      "correct": 2401,
+      "loss": 0.6435778737068176,
+      "n": 3524
+    },
+    "pure_sha": "ed981519b75016fe1460f524eda63d7f63acd2bde5ea1c2e8ad470ec1cd84c35",
+    "seed": 2
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "d0de937bc0b4c233de675430e9c0198fa7ed38508efd2c3249232f9a3f4c4f37",
+    "best_epoch": 10,
+    "core": "lrc_real",
+    "dataset": "FaceDetection",
+    "epochs": 20,
+    "fixed": 196,
+    "full": {
+      "accuracy": 0.5859818388195233,
+      "correct": 2065,
+      "loss": 0.6996849179267883,
+      "n": 3524
+    },
+    "full_sha": "fd8269fa9d2f752c3b8dd60658b2ff294e1d42b1da59475b0be707cda7caa2bf",
+    "harmed": 207,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.5891032917139614,
+      "correct": 2076,
+      "loss": 0.6935111284255981,
+      "n": 3524
+    },
+    "original_sha": "a1a428142dacc6c6431a34eb5967224e5aea595587700ddb1f534db495cd856b",
+    "pure": {
+      "accuracy": 0.5865493757094211,
+      "correct": 2067,
+      "loss": 0.6926405429840088,
+      "n": 3524
+    },
+    "pure_sha": "f62ed6ed2f28844a2f1e6950f9f67b266a482199149e195ff7f2ee7da5d15a15",
+    "seed": 2
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "08bb813eef8818ef683fa98b141e354b47765d745cbb80d1bd243ab0368083b8",
+    "best_epoch": 8,
+    "core": "lru",
+    "dataset": "FaceDetection",
+    "epochs": 18,
+    "fixed": 191,
+    "full": {
+      "accuracy": 0.6762202043132803,
+      "correct": 2383,
+      "loss": 0.6427010297775269,
+      "n": 3524
+    },
+    "full_sha": "1409c919cb95a2cb31399647be8cd72b9159b43b4a56228779f761b4c66d450c",
+    "harmed": 191,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.6762202043132803,
+      "correct": 2383,
+      "loss": 0.6412780284881592,
+      "n": 3524
+    },
+    "original_sha": "ced0ccd3717d9567d2a7565a012078915b94cec7d1a474a3e79fe77068b73659",
+    "pure": {
+      "accuracy": 0.6759364358683314,
+      "correct": 2382,
+      "loss": 0.6471213698387146,
+      "n": 3524
+    },
+    "pure_sha": "aced8bd6da745a240915b387130821beddd097445497916935c78985e08fd9ea",
+    "seed": 2
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "1ab96492e5a2bf416bb9186a854ec068802724363f251bac0e3576f9784dffd5",
+    "best_epoch": 6,
+    "core": "mamba2",
+    "dataset": "FaceDetection",
+    "epochs": 16,
+    "fixed": 259,
+    "full": {
+      "accuracy": 0.6651532349602725,
+      "correct": 2344,
+      "loss": 0.6372503042221069,
+      "n": 3524
+    },
+    "full_sha": "efb816f81b4f284b15d488cb2ce0bd482f8c9970c9b08f5de0740c6fcbbe6542",
+    "harmed": 244,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.6608967082860386,
+      "correct": 2329,
+      "loss": 0.6420065760612488,
+      "n": 3524
+    },
+    "original_sha": "9be2fd11cc6726f9bc496c18e56d550063d7717266a334fd69e227a5c13d8aa9",
+    "pure": {
+      "accuracy": 0.6552213393870602,
+      "correct": 2309,
+      "loss": 0.6533936262130737,
+      "n": 3524
+    },
+    "pure_sha": "ce49a5dc0e6ccd2b83c245e09174354bacc23f8d19b64be9b5c16da1b99f7aa1",
+    "seed": 2
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "649c66857d50d4d9973b9f4d380d5acadf3815a6040ce9e2d7e33c192428c0d5",
+    "best_epoch": 26,
+    "core": "mamba3",
+    "dataset": "FaceDetection",
+    "epochs": 36,
+    "fixed": 295,
+    "full": {
+      "accuracy": 0.6608967082860386,
+      "correct": 2329,
+      "loss": 0.9477981925010681,
+      "n": 3524
+    },
+    "full_sha": "d483efa145ed003d7af9c288392d24dd1af2fe04627e2d37c37f0a0be93552c4",
+    "harmed": 258,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.6503972758229285,
+      "correct": 2292,
+      "loss": 0.8378440141677856,
+      "n": 3524
+    },
+    "original_sha": "57922890bd6778128a703cc54f98990cd2b8a61b45f5250fed9e126044a8a1c3",
+    "pure": {
+      "accuracy": 0.6501135073779796,
+      "correct": 2291,
+      "loss": 0.8189833760261536,
+      "n": 3524
+    },
+    "pure_sha": "2fe802b09462ba9a7de5e87b81ea1ea534818ca754e8567dd4d485bd50c2d6fe",
+    "seed": 2
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "25853cbcd66747da237c7cbe9f0d972e9b3803d1080dfa55a423b5c4e66ae47d",
+    "best_epoch": 5,
+    "core": "linoss_im",
+    "dataset": "FaceDetection",
+    "epochs": 15,
+    "fixed": 147,
+    "full": {
+      "accuracy": 0.6793416572077186,
+      "correct": 2394,
+      "loss": 0.6339981555938721,
+      "n": 3524
+    },
+    "full_sha": "dd25bc9f563d0d7edb12ccf3cbe18c30d9a5f85086f26e1915abec07158f2700",
+    "harmed": 144,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.6784903518728718,
+      "correct": 2391,
+      "loss": 0.6387185454368591,
+      "n": 3524
+    },
+    "original_sha": "6403f4034f4409ccc3f9aa6be1b40c86fc9ef54f2961a764a9d8b2b33cb9d136",
+    "pure": {
+      "accuracy": 0.673950056753689,
+      "correct": 2375,
+      "loss": 0.6357091665267944,
+      "n": 3524
+    },
+    "pure_sha": "dbdec94658f5502a6ea634415d3dc275c87fdfb8cc03aa2312ede6fe54b9ad8f",
+    "seed": 42
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "d56352ab460497767710eb3d736374707b7e1e0ff826759aff7f7f6cddec4257",
+    "best_epoch": 1,
+    "core": "lrc_real",
+    "dataset": "FaceDetection",
+    "epochs": 11,
+    "fixed": 144,
+    "full": {
+      "accuracy": 0.594211123723042,
+      "correct": 2094,
+      "loss": 0.6805600523948669,
+      "n": 3524
+    },
+    "full_sha": "ed4d126473ff1211ad03fe7c9fb2c9bd669de9f73b0c5abc7bf5539fe76b0ca3",
+    "harmed": 140,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.5930760499432464,
+      "correct": 2090,
+      "loss": 0.6871769428253174,
+      "n": 3524
+    },
+    "original_sha": "44b85c761cfbc193c9331d6148a8ee046f1089be768624cc28f81e5d27022297",
+    "pure": {
+      "accuracy": 0.5919409761634506,
+      "correct": 2086,
+      "loss": 0.6808254718780518,
+      "n": 3524
+    },
+    "pure_sha": "d609c97606f667a2fb9a332609ae5a4e8f35ee11d4f801d263fa7121f17ce30a",
+    "seed": 42
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "5ead62dd133751db539c91a4eeb491d222fc0040ba27726b578e1f7c537a55ee",
+    "best_epoch": 3,
+    "core": "lru",
+    "dataset": "FaceDetection",
+    "epochs": 13,
+    "fixed": 231,
+    "full": {
+      "accuracy": 0.6770715096481271,
+      "correct": 2386,
+      "loss": 0.7456237077713013,
+      "n": 3524
+    },
+    "full_sha": "2d1c6475639e640442e5944c0ec70aaea62cba757709f78c893ba42e329c1fd9",
+    "harmed": 220,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.673950056753689,
+      "correct": 2375,
+      "loss": 0.7470303773880005,
+      "n": 3524
+    },
+    "original_sha": "867f561e28d1dc2296299f192eb164c15e5f6d7d7ef94d5c21027ec2d06c9020",
+    "pure": {
+      "accuracy": 0.6716799091940976,
+      "correct": 2367,
+      "loss": 0.7622350454330444,
+      "n": 3524
+    },
+    "pure_sha": "af54baa24ccda140af2cc685cd6838e517414bfd12373f0e52f753964fbcac2b",
+    "seed": 42
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "d33e509821c2317c3642f9daa9eb14bb004c3373f2f41ddc6e669223e06f4a93",
+    "best_epoch": 3,
+    "core": "mamba2",
+    "dataset": "FaceDetection",
+    "epochs": 13,
+    "fixed": 206,
+    "full": {
+      "accuracy": 0.6736662883087401,
+      "correct": 2374,
+      "loss": 0.634063184261322,
+      "n": 3524
+    },
+    "full_sha": "8842c2c3edff48e2439a475e8d1573970ff12c6dc154677b83b9e5c6e1f9d8be",
+    "harmed": 204,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.6730987514188422,
+      "correct": 2372,
+      "loss": 0.6363165378570557,
+      "n": 3524
+    },
+    "original_sha": "2baa42c59886f9bded69e913012dfe53924bc3b6baf13e36c89373ab6c3f3c28",
+    "pure": {
+      "accuracy": 0.677639046538025,
+      "correct": 2388,
+      "loss": 0.6342283487319946,
+      "n": 3524
+    },
+    "pure_sha": "16c88d0a6bd5aaa79ba8945eca9ed9250e59ed6bdb548f9a8ecfb6bcec65958e",
+    "seed": 42
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "2eedf053c2660b58069ec6156e40bbc156e19611df353aeb61311e0e1bd544fb",
+    "best_epoch": 17,
+    "core": "mamba3",
+    "dataset": "FaceDetection",
+    "epochs": 27,
+    "fixed": 219,
+    "full": {
+      "accuracy": 0.6651532349602725,
+      "correct": 2344,
+      "loss": 0.6281366944313049,
+      "n": 3524
+    },
+    "full_sha": "52fd5794b1ffd1848fa02abb011a755a0653b549bbbead8a01a1b8377ebb7d35",
+    "harmed": 223,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.6662883087400681,
+      "correct": 2348,
+      "loss": 0.6140941977500916,
+      "n": 3524
+    },
+    "original_sha": "6237df8d0f5f6762861b776d5d9d6215f060783fa0a3517500c6d59c780bd2af",
+    "pure": {
+      "accuracy": 0.6589103291713961,
+      "correct": 2322,
+      "loss": 0.639146625995636,
+      "n": 3524
+    },
+    "pure_sha": "647414501028bac81c237ea66a7582211e38f811be6f4a4dfab5ad552ee599d4",
+    "seed": 42
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "d150064de9c365c3e373dd2cced6c925ba48d94930b4e96b958a54983882e300",
+    "best_epoch": 1,
+    "core": "linoss_im",
+    "dataset": "FaceDetection",
+    "epochs": 11,
+    "fixed": 117,
+    "full": {
+      "accuracy": 0.6821793416572077,
+      "correct": 2404,
+      "loss": 0.6173450350761414,
+      "n": 3524
+    },
+    "full_sha": "832aefbfbd2eb8f887b2149af645641a36c61a30c2333aad0a445a2bde7e9e3b",
+    "harmed": 96,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.6762202043132803,
+      "correct": 2383,
+      "loss": 0.6223489046096802,
+      "n": 3524
+    },
+    "original_sha": "274bf31e50ddf2c9667f5e70ff4332571b444bb1e713f95c3affb4b6f228fe3f",
+    "pure": {
+      "accuracy": 0.6827468785471056,
+      "correct": 2406,
+      "loss": 0.6200937032699585,
+      "n": 3524
+    },
+    "pure_sha": "c0330178542d950663d37915e500d61cdcc2b7a757824773d8f53c54bbe868a0",
+    "seed": 2021
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "f33ba82d2abb6a3cfc7fcc126c2d6c8f223b49cba28911a078f92c1e75f806eb",
+    "best_epoch": 7,
+    "core": "lrc_real",
+    "dataset": "FaceDetection",
+    "epochs": 17,
+    "fixed": 257,
+    "full": {
+      "accuracy": 0.5700908059023837,
+      "correct": 2009,
+      "loss": 0.6906787753105164,
+      "n": 3524
+    },
+    "full_sha": "6e753b13789878101a6ef6e494788428e1515175cf654d33fd6541da6c0a2647",
+    "harmed": 256,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.5698070374574348,
+      "correct": 2008,
+      "loss": 0.6943724155426025,
+      "n": 3524
+    },
+    "original_sha": "50a0111434b3452979ae3153e7b3800b4a56a8d1044bf569fcf4be3fc1e595c8",
+    "pure": {
+      "accuracy": 0.5703745743473326,
+      "correct": 2010,
+      "loss": 0.6926866173744202,
+      "n": 3524
+    },
+    "pure_sha": "4467ba27a3e71aa6de3790f5445d3dc78dbd52c601f6b2d28f959bf056f80564",
+    "seed": 2021
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "0cce2c0297ba86b0d84adae987f8a8141ba5a6b1b52b9d804687b06df62ced25",
+    "best_epoch": 1,
+    "core": "lru",
+    "dataset": "FaceDetection",
+    "epochs": 11,
+    "fixed": 100,
+    "full": {
+      "accuracy": 0.6833144154370034,
+      "correct": 2408,
+      "loss": 0.645358681678772,
+      "n": 3524
+    },
+    "full_sha": "aeff1d47d28af4a0c3c972c95ff0c8134bcd93d13a1ddb6611f790fd8d9a34d2",
+    "harmed": 76,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.6765039727582293,
+      "correct": 2384,
+      "loss": 0.6476555466651917,
+      "n": 3524
+    },
+    "original_sha": "f041b9503f3671f6a5c1df7745e0896b9da469f44ff636879d8dae6558e9c2e2",
+    "pure": {
+      "accuracy": 0.681044267877412,
+      "correct": 2400,
+      "loss": 0.640629768371582,
+      "n": 3524
+    },
+    "pure_sha": "10a3a2ac16bdd5a559b11b927f1acbbc330801c8e77cbeee67064e51913d238e",
+    "seed": 2021
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "850cffedc89b6ea6440b2bef3fe68fa7b1d6f9bfc701798007791016b0e50c88",
+    "best_epoch": 3,
+    "core": "mamba2",
+    "dataset": "FaceDetection",
+    "epochs": 13,
+    "fixed": 214,
+    "full": {
+      "accuracy": 0.6725312145289444,
+      "correct": 2370,
+      "loss": 0.636877179145813,
+      "n": 3524
+    },
+    "full_sha": "3447e685c170fe124bac38f47278c2868145edb9f361288f00c239a89b2ec6ee",
+    "harmed": 227,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.6762202043132803,
+      "correct": 2383,
+      "loss": 0.645333468914032,
+      "n": 3524
+    },
+    "original_sha": "9d56c87c2ee90a7b5f8ea956be1da464b03c90661173891e1b2365560216c36b",
+    "pure": {
+      "accuracy": 0.6603291713961408,
+      "correct": 2327,
+      "loss": 0.6576656699180603,
+      "n": 3524
+    },
+    "pure_sha": "c45d799ba984406a7659566983a55915eee05f9506c92417f3b07cbdfc6515ed",
+    "seed": 2021
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "c7b30989000d75c04d1cbacb5d06d7dcd3204c6c4e47b833e32556421dce6972",
+    "best_epoch": 2,
+    "core": "mamba3",
+    "dataset": "FaceDetection",
+    "epochs": 12,
+    "fixed": 145,
+    "full": {
+      "accuracy": 0.6503972758229285,
+      "correct": 2292,
+      "loss": 0.6482387781143188,
+      "n": 3524
+    },
+    "full_sha": "b7e108f656793a777d2c657c782cd3cb78b96fbc564d4dfc51e2a1e8f38b5de2",
+    "harmed": 133,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.6469920544835415,
+      "correct": 2280,
+      "loss": 0.6521008014678955,
+      "n": 3524
+    },
+    "original_sha": "9bce755dca916f3df3eb746be0abdbabb11219df118e9ab85feb3b4e21e74430",
+    "pure": {
+      "accuracy": 0.6444381384790011,
+      "correct": 2271,
+      "loss": 0.6513392925262451,
+      "n": 3524
+    },
+    "pure_sha": "58eaf3d5047d707a65c7e75ec3e6747788b498fe280abbd8c02c1131dc4386be",
+    "seed": 2021
+  }
+]

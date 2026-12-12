@@ -1,0 +1,35 @@
+{
+  "dataset": "ETTm2",
+  "graph_sha": "7c1a3a0d5d40bf88d3dfe13024da0af755ae842fef1e98e4edd4bba3849df273",
+  "task": "impute",
+  "core": "mamba3",
+  "seed": 2021,
+  "pure_sha": "c6de0e7414096aa8a1e02b87327a5457ddeaaa763ab8282ed6e205477886481d",
+  "old_sha": "5c23b01ea48cdf3525fc21fc2710fc710c20b62d8540e4d56d6f6fd83915278e",
+  "new_sha": "f898c7088f36408137e66428e6cef82ce89cfd315f8194037697c07db4f11ea8",
+  "parameters_added": 768,
+  "val": {
+    "pure": 0.05803254559409729,
+    "old": 0.05460165906099401,
+    "new": 0.05545461959260074,
+    "old_mae": 0.1557676692778806,
+    "new_mae": 0.15667332525077257,
+    "change_pct": 1.562151308724724,
+    "count": 1919400,
+    "revision_blocked": 0.057016328292207076
+  },
+  "test": {
+    "pure": 0.19841053525963903,
+    "old": 0.1989190081348257,
+    "new": 0.20087481493948162,
+    "old_mae": 0.317858087828641,
+    "new_mae": 0.3144759004963825,
+    "change_pct": 0.9832176537549975,
+    "count": 1919400,
+    "revision_blocked": 0.20633188143054573
+  },
+  "judge": "inconclusive",
+  "interaction": "e_plus_r_plus_e_times_r",
+  "additive": null,
+  "product": null
+}

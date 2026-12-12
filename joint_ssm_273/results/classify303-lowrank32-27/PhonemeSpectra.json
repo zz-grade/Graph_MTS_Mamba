@@ -1,0 +1,1502 @@
+[
+  {
+    "core": "linoss_im",
+    "dataset": "PhonemeSpectra",
+    "dense_trainable": 129567,
+    "fixed": 206,
+    "frozen271": {
+      "accuracy": 0.24396063226960932,
+      "correct": 818,
+      "loss": 2.6330478191375732,
+      "n": 3353
+    },
+    "groups": 2,
+    "harmed": 185,
+    "pure": {
+      "accuracy": 0.226066209364748,
+      "correct": 758,
+      "loss": 2.689342975616455,
+      "n": 3353
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.25022368028631076,
+        "correct": 839,
+        "loss": 2.6310107707977295,
+        "n": 3353
+      },
+      "best_epoch": 25,
+      "config": "b2d077008e2248f0bc5653227a482e084f0fa7e42090af668d6818b35a28bfce",
+      "data": {
+        "TEST": "24f1f7b85759334501bcf5a96fde497faec0c456f1d247c62d850be9329ea261",
+        "TRAIN": "395e370dc1d2e6f34483b5fcf981b1aa9516772abfeefe5ea16c63919dffd1b7"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 35,
+      "frozen_state": "20bc5ebe9651427d34bf79125df77cb740945a10fcb18b934cb3b8d01df1c8e5",
+      "graph": "2c2713c7ce11cbc35e316574e099026925524b62bda1c3aeea8f64fff77c113e",
+      "initial": "0eb5733b5a5e6b293b4fb63455e9d42c271706fd29870ce7588a7e51d43fa158",
+      "kind": "linoss_im",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 136999,
+      "parent_best_epoch": 26,
+      "parent_checkpoint": "cacb8fa195f291908364f97f4a6108c6b179952a55067b91680f076285590c8e",
+      "protocol": "303-271matched-r32-27",
+      "seed": 0,
+      "sha256": "784135416f817f43030c6e423944f07381f6d84758168418a6c9c0b397452f73",
+      "source": "bfcdfb7e67d95f70f745b817112521b1d0ea58593d153851a9713fe5516995f6",
+      "trainable": 107039,
+      "training_flow": 0,
+      "whole_init": "337d56a9d3c817463e76911b60108ad1d2a3b4bed9ea23afedf2653616e8fb8b"
+    },
+    "seed": 0
+  },
+  {
+    "core": "lrc_real",
+    "dataset": "PhonemeSpectra",
+    "dense_trainable": 129567,
+    "fixed": 155,
+    "frozen271": {
+      "accuracy": 0.23471518043543096,
+      "correct": 787,
+      "loss": 2.5933761596679688,
+      "n": 3353
+    },
+    "groups": 2,
+    "harmed": 187,
+    "pure": {
+      "accuracy": 0.21145243065911123,
+      "correct": 709,
+      "loss": 2.6823782920837402,
+      "n": 3353
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.22517148821950492,
+        "correct": 755,
+        "loss": 2.6301774978637695,
+        "n": 3353
+      },
+      "best_epoch": 10,
+      "config": "8bea4d73fba27c641c594ec9dcd5e74ea1733339583ef54da0a7d45ec69a9579",
+      "data": {
+        "TEST": "24f1f7b85759334501bcf5a96fde497faec0c456f1d247c62d850be9329ea261",
+        "TRAIN": "395e370dc1d2e6f34483b5fcf981b1aa9516772abfeefe5ea16c63919dffd1b7"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 20,
+      "frozen_state": "0e4f9695e7bd318f1523a4af918e9de771d25f4c5e89b12c20422b99ff9fce9d",
+      "graph": "2c2713c7ce11cbc35e316574e099026925524b62bda1c3aeea8f64fff77c113e",
+      "initial": "f302b0f593810412aeceaa11ab933cf09a566c859f2061d888f8aa7138b919e3",
+      "kind": "lrc_real",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 154407,
+      "parent_best_epoch": 53,
+      "parent_checkpoint": "3f24333d0cbd9bfc31fd891646a02e7a18c92cfebc74a978e8e8eb2e2096fff3",
+      "protocol": "303-271matched-r32-27",
+      "seed": 0,
+      "sha256": "10dcb6ae0dd70058f539701dd28730ab66963d9a844e8c1e16bcbcf4b27fb4a9",
+      "source": "d5386bb1a459126291d778cd6f893db838f9d89ab1300be02e90dbfb6cb08543",
+      "trainable": 107039,
+      "training_flow": 0,
+      "whole_init": "e19a3119a075716842f672211b28ff6af724a82410d2f93dcb0a3aef29e41260"
+    },
+    "seed": 0
+  },
+  {
+    "core": "lru",
+    "dataset": "PhonemeSpectra",
+    "dense_trainable": 129567,
+    "fixed": 58,
+    "frozen271": {
+      "accuracy": 0.24843423799582465,
+      "correct": 833,
+      "loss": 2.597005844116211,
+      "n": 3353
+    },
+    "groups": 2,
+    "harmed": 64,
+    "pure": {
+      "accuracy": 0.2391887861616463,
+      "correct": 802,
+      "loss": 2.665433406829834,
+      "n": 3353
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.2466447957053385,
+        "correct": 827,
+        "loss": 2.5956690311431885,
+        "n": 3353
+      },
+      "best_epoch": 12,
+      "config": "73bf8f3ddc5d7f516f72293853689bb130c43edeb55d649b8f56722c164452c3",
+      "data": {
+        "TEST": "24f1f7b85759334501bcf5a96fde497faec0c456f1d247c62d850be9329ea261",
+        "TRAIN": "395e370dc1d2e6f34483b5fcf981b1aa9516772abfeefe5ea16c63919dffd1b7"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 22,
+      "frozen_state": "1c9a4785b1d4fafa0e86e00f6b023ad45d13fa07e34c5e3ce02f22134e3236c2",
+      "graph": "2c2713c7ce11cbc35e316574e099026925524b62bda1c3aeea8f64fff77c113e",
+      "initial": "f0c9fa6901cc418971fd5b489702df82cc8fa614a2528a581a4cecdfa4ac9996",
+      "kind": "lru",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 186407,
+      "parent_best_epoch": 33,
+      "parent_checkpoint": "18d85ed7d3bfb4b3561fed6fc310f79551820198148375c7457758b32e05559c",
+      "protocol": "303-271matched-r32-27",
+      "seed": 0,
+      "sha256": "8689a6e16b86189008635f43d2c2287ece846e3458e71123e2142ff939c7990a",
+      "source": "810eb96a40d57791311cb1790a352c5f3061aa2ce93b201e0a7162ea2cea42d3",
+      "trainable": 107039,
+      "training_flow": 0,
+      "whole_init": "2fcb9203aa8ea7245b59a1eb14f56804f8ec04c5dab168581bd3c0be411233d5"
+    },
+    "seed": 0
+  },
+  {
+    "core": "mamba2",
+    "dataset": "PhonemeSpectra",
+    "dense_trainable": 129567,
+    "fixed": 92,
+    "frozen271": {
+      "accuracy": 0.29018789144050106,
+      "correct": 973,
+      "loss": 2.394181489944458,
+      "n": 3353
+    },
+    "groups": 2,
+    "harmed": 83,
+    "pure": {
+      "accuracy": 0.27438115120787354,
+      "correct": 920,
+      "loss": 2.4388985633850098,
+      "n": 3353
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.29287205487623025,
+        "correct": 982,
+        "loss": 2.4023587703704834,
+        "n": 3353
+      },
+      "best_epoch": 13,
+      "config": "d6de76f6103ddaf7ea8f4c67008311829ff30656140e49e61799769fb4f97e01",
+      "data": {
+        "TEST": "24f1f7b85759334501bcf5a96fde497faec0c456f1d247c62d850be9329ea261",
+        "TRAIN": "395e370dc1d2e6f34483b5fcf981b1aa9516772abfeefe5ea16c63919dffd1b7"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 23,
+      "frozen_state": "39328fb638eed38b61f15356fa7e4141abcbb25bb15276f941a42ad9f72e7331",
+      "graph": "2c2713c7ce11cbc35e316574e099026925524b62bda1c3aeea8f64fff77c113e",
+      "initial": "696c69bdd8f0cfedccd39139da3ddc54299b0f182041463cbe6ac507192d3e73",
+      "kind": "mamba2",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 238271,
+      "parent_best_epoch": 14,
+      "parent_checkpoint": "959fdc6f21a6ecc934382be0e935a256a9b4ffbbede68fbb964e4f1ed55be079",
+      "protocol": "303-271matched-r32-27",
+      "seed": 0,
+      "sha256": "8f685b2e7282ba4002dcbe8f2359ec452441960be474a0324c43daf058fc5985",
+      "source": "89d3287718de9c142b84ef3622f2825c1564c6fb4ee18de61a885a84489b521e",
+      "trainable": 107039,
+      "training_flow": 0,
+      "whole_init": "e8a26b9250a82a358437eab3590caa5a3ac11c79aafe291cbc84698b37d71fc3"
+    },
+    "seed": 0
+  },
+  {
+    "core": "mamba3",
+    "dataset": "PhonemeSpectra",
+    "dense_trainable": 129567,
+    "fixed": 123,
+    "frozen271": {
+      "accuracy": 0.258574410975246,
+      "correct": 867,
+      "loss": 2.5002546310424805,
+      "n": 3353
+    },
+    "groups": 2,
+    "harmed": 124,
+    "pure": {
+      "accuracy": 0.24455711303310468,
+      "correct": 820,
+      "loss": 2.5604407787323,
+      "n": 3353
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.25827617059349833,
+        "correct": 866,
+        "loss": 2.5000557899475098,
+        "n": 3353
+      },
+      "best_epoch": 12,
+      "config": "7c9a4703ff4f04c1a96d7678a91ee9f6de0b8486b187d7d355f03f3b8448f52c",
+      "data": {
+        "TEST": "24f1f7b85759334501bcf5a96fde497faec0c456f1d247c62d850be9329ea261",
+        "TRAIN": "395e370dc1d2e6f34483b5fcf981b1aa9516772abfeefe5ea16c63919dffd1b7"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 22,
+      "frozen_state": "f3c8a791c8e69e75aad801347536f33b548896c31bf0b872c9b374fe7140bbb3",
+      "graph": "2c2713c7ce11cbc35e316574e099026925524b62bda1c3aeea8f64fff77c113e",
+      "initial": "40682460f291ddc88808cc3b8cdf8aa85f0f911440d383c02151b956df6e563a",
+      "kind": "mamba3",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 241335,
+      "parent_best_epoch": 14,
+      "parent_checkpoint": "cc317c3b8a059e989774bbf47f1218d7e86b6d3e68eea6477d3f317f489f12bb",
+      "protocol": "303-271matched-r32-27",
+      "seed": 0,
+      "sha256": "908db3faf357749b4cfd316498ad8db447da15aea494b026169020f058584320",
+      "source": "2303ddbec817bff0a406d8bb6bf35b9916fe6adfc8f1502cc3e4e75728c4738e",
+      "trainable": 107039,
+      "training_flow": 0,
+      "whole_init": "41b59d1864bff3e45dba13f6c07fac26aaaa28187d44e1f3ffc33995274c1e4a"
+    },
+    "seed": 0
+  },
+  {
+    "core": "linoss_im",
+    "dataset": "PhonemeSpectra",
+    "dense_trainable": 129567,
+    "fixed": 118,
+    "frozen271": {
+      "accuracy": 0.2391887861616463,
+      "correct": 802,
+      "loss": 2.7196731567382812,
+      "n": 3353
+    },
+    "groups": 2,
+    "harmed": 112,
+    "pure": {
+      "accuracy": 0.23322397852669252,
+      "correct": 782,
+      "loss": 2.7328641414642334,
+      "n": 3353
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.24097822845213243,
+        "correct": 808,
+        "loss": 2.7098228931427,
+        "n": 3353
+      },
+      "best_epoch": 10,
+      "config": "6fdab74503b8754f13d5548934bd32943297189614c16237f7b86a33e58c6443",
+      "data": {
+        "TEST": "24f1f7b85759334501bcf5a96fde497faec0c456f1d247c62d850be9329ea261",
+        "TRAIN": "395e370dc1d2e6f34483b5fcf981b1aa9516772abfeefe5ea16c63919dffd1b7"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 20,
+      "frozen_state": "bcbcffe78bc078d0eee8e6ad03686d53c1b4d2c3d9e60abcd65f26d1d982b016",
+      "graph": "2c2713c7ce11cbc35e316574e099026925524b62bda1c3aeea8f64fff77c113e",
+      "initial": "0cc31ebd0d6f2c0251f706fb0cdcd2e84faacefc75ee2006b877b1ef8b2e9067",
+      "kind": "linoss_im",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 136999,
+      "parent_best_epoch": 31,
+      "parent_checkpoint": "be11096d42199c0f16863e37378e3fade40bac655421b1a07b96643f4bc73c92",
+      "protocol": "303-271matched-r32-27",
+      "seed": 1,
+      "sha256": "c7a4b817dbb21f527833cce69be0bfaf553073eb0a0230fd0038fab72a904e8c",
+      "source": "0c290fd97543d3ab3f4be0e3e6c3b8c870b76ec01ba6a89073b601adc52fa559",
+      "trainable": 107039,
+      "training_flow": 1,
+      "whole_init": "79956516d08abc2e93853d893efd292e2bf3a183bc6e4eec844a03e99778a817"
+    },
+    "seed": 1
+  },
+  {
+    "core": "lrc_real",
+    "dataset": "PhonemeSpectra",
+    "dense_trainable": 129567,
+    "fixed": 125,
+    "frozen271": {
+      "accuracy": 0.2412764688338801,
+      "correct": 809,
+      "loss": 2.5372672080993652,
+      "n": 3353
+    },
+    "groups": 2,
+    "harmed": 138,
+    "pure": {
+      "accuracy": 0.22010140172979423,
+      "correct": 738,
+      "loss": 2.618985176086426,
+      "n": 3353
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.23739934387116016,
+        "correct": 796,
+        "loss": 2.531049966812134,
+        "n": 3353
+      },
+      "best_epoch": 22,
+      "config": "a6b56c266f8cf3e77bb1db377bb054ebc7fd927dd5b1691c346fef953ae136b5",
+      "data": {
+        "TEST": "24f1f7b85759334501bcf5a96fde497faec0c456f1d247c62d850be9329ea261",
+        "TRAIN": "395e370dc1d2e6f34483b5fcf981b1aa9516772abfeefe5ea16c63919dffd1b7"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 32,
+      "frozen_state": "a900a4e219113fcfcc6f22b27be9b2521531405c5feba280e0caa392ad5f8056",
+      "graph": "2c2713c7ce11cbc35e316574e099026925524b62bda1c3aeea8f64fff77c113e",
+      "initial": "67a50c05e4b03dd53e56e5e79eb8f402805673d25adf34f609aa1c64af04054a",
+      "kind": "lrc_real",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 154407,
+      "parent_best_epoch": 78,
+      "parent_checkpoint": "72fe39754d30c7a260d307cf22a6e7e32bf04e32de04d9509655d7816ec5e329",
+      "protocol": "303-271matched-r32-27",
+      "seed": 1,
+      "sha256": "a55dcb08ec3d52bd7a32c7704e5e578be084a76b3d367a1274ecef272dc8af7c",
+      "source": "4cb490eae4f586f6944f0c0eef4838697df861854bdd6fce68ec436c407bc896",
+      "trainable": 107039,
+      "training_flow": 1,
+      "whole_init": "a4d28f9b42c3469ac4f5804f8f9609de6d6107f74dea4758dd11aa5914c22e32"
+    },
+    "seed": 1
+  },
+  {
+    "core": "lru",
+    "dataset": "PhonemeSpectra",
+    "dense_trainable": 129567,
+    "fixed": 92,
+    "frozen271": {
+      "accuracy": 0.2543990456307784,
+      "correct": 853,
+      "loss": 2.5444085597991943,
+      "n": 3353
+    },
+    "groups": 2,
+    "harmed": 95,
+    "pure": {
+      "accuracy": 0.25320608410378764,
+      "correct": 849,
+      "loss": 2.562009334564209,
+      "n": 3353
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.25350432448553534,
+        "correct": 850,
+        "loss": 2.5329654216766357,
+        "n": 3353
+      },
+      "best_epoch": 10,
+      "config": "b2340f2d2f387bc19b198bcf522d4dfb8532ddac2f7dbc80decd628654d63438",
+      "data": {
+        "TEST": "24f1f7b85759334501bcf5a96fde497faec0c456f1d247c62d850be9329ea261",
+        "TRAIN": "395e370dc1d2e6f34483b5fcf981b1aa9516772abfeefe5ea16c63919dffd1b7"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 20,
+      "frozen_state": "7c4f9e8af4285fc7c7a52a3dde59873771cf78432b719bf1d338a246c0fbda63",
+      "graph": "2c2713c7ce11cbc35e316574e099026925524b62bda1c3aeea8f64fff77c113e",
+      "initial": "20daf6eee39ef20357b61e9f67ad20b2e2812b8a8494f29a18feb1cbb3b3ed84",
+      "kind": "lru",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 186407,
+      "parent_best_epoch": 23,
+      "parent_checkpoint": "92e0141b98d965f0a5b49a552254e80d99f1621d9c0190221798a2e26550dcab",
+      "protocol": "303-271matched-r32-27",
+      "seed": 1,
+      "sha256": "8c0da54563c9ed1954c8e71ad4587174adf426b2caebd894b099d075bba89f9c",
+      "source": "76ba79e91533f27d956b267b3caa10dddffffe671cfd6c08cfce0714244efdcc",
+      "trainable": 107039,
+      "training_flow": 1,
+      "whole_init": "9ff0531ff294f4a4f34b330b58649183e5c34cf96f44965cf052ea3338890302"
+    },
+    "seed": 1
+  },
+  {
+    "core": "mamba2",
+    "dataset": "PhonemeSpectra",
+    "dense_trainable": 129567,
+    "fixed": 127,
+    "frozen271": {
+      "accuracy": 0.2636444974649568,
+      "correct": 884,
+      "loss": 2.505999803543091,
+      "n": 3353
+    },
+    "groups": 2,
+    "harmed": 119,
+    "pure": {
+      "accuracy": 0.25529376677602145,
+      "correct": 856,
+      "loss": 2.572549343109131,
+      "n": 3353
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.26603042051893827,
+        "correct": 892,
+        "loss": 2.5097405910491943,
+        "n": 3353
+      },
+      "best_epoch": 7,
+      "config": "5d0090df8a72cc3ecc776a59767a5681fcdb6891ecf51eb1dd23549f6922f2eb",
+      "data": {
+        "TEST": "24f1f7b85759334501bcf5a96fde497faec0c456f1d247c62d850be9329ea261",
+        "TRAIN": "395e370dc1d2e6f34483b5fcf981b1aa9516772abfeefe5ea16c63919dffd1b7"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 17,
+      "frozen_state": "9df94d0ccb358a50bb095425e07c08e1f3113b822946fc85692f066ba5bce160",
+      "graph": "2c2713c7ce11cbc35e316574e099026925524b62bda1c3aeea8f64fff77c113e",
+      "initial": "b8785cae1c30a790c7100cc67ccd705779e2920be9da2482f5421e7335a21d11",
+      "kind": "mamba2",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 238271,
+      "parent_best_epoch": 15,
+      "parent_checkpoint": "3dc4a29e967fc8ba1c084b7938e8659db7e62452a498a1cc2db610a63bd8f36d",
+      "protocol": "303-271matched-r32-27",
+      "seed": 1,
+      "sha256": "96c2c2ec90f711ae3a5322ff98bafc7fe4fc99e7a2d2813eeb0315135509bf28",
+      "source": "537dd816472cd8775af8a4428533169cd0551a11db0c11bb45a770aaf5eff2d3",
+      "trainable": 107039,
+      "training_flow": 1,
+      "whole_init": "57f33ebd48be5ed2ee3c2ccd987b93d2abff951d95fe82ca5c26027e2110c3bd"
+    },
+    "seed": 1
+  },
+  {
+    "core": "mamba3",
+    "dataset": "PhonemeSpectra",
+    "dense_trainable": 129567,
+    "fixed": 132,
+    "frozen271": {
+      "accuracy": 0.2564867283030122,
+      "correct": 860,
+      "loss": 2.4546525478363037,
+      "n": 3353
+    },
+    "groups": 2,
+    "harmed": 138,
+    "pure": {
+      "accuracy": 0.24276767074261854,
+      "correct": 814,
+      "loss": 2.5245678424835205,
+      "n": 3353
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.2546972860125261,
+        "correct": 854,
+        "loss": 2.4566774368286133,
+        "n": 3353
+      },
+      "best_epoch": 6,
+      "config": "f7a4e9facdc5ad0d8024c9c21d302f08906353f89643b961e13af72e074bc43c",
+      "data": {
+        "TEST": "24f1f7b85759334501bcf5a96fde497faec0c456f1d247c62d850be9329ea261",
+        "TRAIN": "395e370dc1d2e6f34483b5fcf981b1aa9516772abfeefe5ea16c63919dffd1b7"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 16,
+      "frozen_state": "a21f8f27e8b392fa8a9a674f385860479046cbc4b539256eed952b6013d77815",
+      "graph": "2c2713c7ce11cbc35e316574e099026925524b62bda1c3aeea8f64fff77c113e",
+      "initial": "0e25c1bd5197e7102d2df1c643b3812b8b08c63194e497c448b2d42a4af5882b",
+      "kind": "mamba3",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 241335,
+      "parent_best_epoch": 14,
+      "parent_checkpoint": "a4da0ff8bd4c1191d9087c68b325668d13927b2cede87f98555e1f42db01be9d",
+      "protocol": "303-271matched-r32-27",
+      "seed": 1,
+      "sha256": "0f1504d50b9d8d3d01b5ac806b4b5714087a91a5be4283b305fdf4d03bca3fa4",
+      "source": "b64fd8873f823d37e90c781b5a866de6a824d5dd4ccb673caf8b844dd4767f29",
+      "trainable": 107039,
+      "training_flow": 1,
+      "whole_init": "72f8120954373a109052f551e4c9a60c4cd4fd2e97b57bb860a1bd74343f28b8"
+    },
+    "seed": 1
+  },
+  {
+    "core": "linoss_im",
+    "dataset": "PhonemeSpectra",
+    "dense_trainable": 129567,
+    "fixed": 169,
+    "frozen271": {
+      "accuracy": 0.23501342081717866,
+      "correct": 788,
+      "loss": 2.8200631141662598,
+      "n": 3353
+    },
+    "groups": 2,
+    "harmed": 161,
+    "pure": {
+      "accuracy": 0.22397852669251417,
+      "correct": 751,
+      "loss": 2.8653714656829834,
+      "n": 3353
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.23739934387116016,
+        "correct": 796,
+        "loss": 2.8332715034484863,
+        "n": 3353
+      },
+      "best_epoch": 22,
+      "config": "51b553642de581dd3457ea88bfe24ad9b149bf20b4ee255170e879442d2493e4",
+      "data": {
+        "TEST": "24f1f7b85759334501bcf5a96fde497faec0c456f1d247c62d850be9329ea261",
+        "TRAIN": "395e370dc1d2e6f34483b5fcf981b1aa9516772abfeefe5ea16c63919dffd1b7"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 32,
+      "frozen_state": "79c4034fc9bfd378cf17cbb6cc0645862797257b6d7bd84b681ee6c27eab98d1",
+      "graph": "2c2713c7ce11cbc35e316574e099026925524b62bda1c3aeea8f64fff77c113e",
+      "initial": "41ad5cb9bf21460eb6aa82457fdc0ee039c6e8db38bc7168118916e727d1b1f2",
+      "kind": "linoss_im",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 136999,
+      "parent_best_epoch": 47,
+      "parent_checkpoint": "08a6d2f79653a73a4d2807726b3cff4532ee6d93f1978667f45643c4d0f6ee0d",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2,
+      "sha256": "effc82b73bae67136a9ee27a4d9eea69bf586f374225756b065fd120806c0c8e",
+      "source": "634263b9256edb93bae38db789b83eead4036065df13bc5d02bc017f90122051",
+      "trainable": 107039,
+      "training_flow": 2,
+      "whole_init": "15437d7682a28cae34d5aa12ec0e040e946ca30376d606a25c29e144e8ae1ea0"
+    },
+    "seed": 2
+  },
+  {
+    "core": "lrc_real",
+    "dataset": "PhonemeSpectra",
+    "dense_trainable": 129567,
+    "fixed": 159,
+    "frozen271": {
+      "accuracy": 0.2469430360870862,
+      "correct": 828,
+      "loss": 2.533616304397583,
+      "n": 3353
+    },
+    "groups": 2,
+    "harmed": 192,
+    "pure": {
+      "accuracy": 0.22248732478377573,
+      "correct": 746,
+      "loss": 2.6414992809295654,
+      "n": 3353
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.23710110348941246,
+        "correct": 795,
+        "loss": 2.5613620281219482,
+        "n": 3353
+      },
+      "best_epoch": 21,
+      "config": "3fcf98fc2bb179dc30b69fffbcb2f35e6047305e6bab0985968c8eb2a2b81658",
+      "data": {
+        "TEST": "24f1f7b85759334501bcf5a96fde497faec0c456f1d247c62d850be9329ea261",
+        "TRAIN": "395e370dc1d2e6f34483b5fcf981b1aa9516772abfeefe5ea16c63919dffd1b7"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 31,
+      "frozen_state": "7eca42e61f3fe90af60d1e7175f5849ce93765090f79c5788e5b0fefa1b08d19",
+      "graph": "2c2713c7ce11cbc35e316574e099026925524b62bda1c3aeea8f64fff77c113e",
+      "initial": "578714378df3f409533c5fd4ed3703c96b68a1daa1dd62ded3cbe1ddcd9f7079",
+      "kind": "lrc_real",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 154407,
+      "parent_best_epoch": 66,
+      "parent_checkpoint": "c44303ca97e5878744e385f8b5b98405f1522f99f745967127ea22c6807cbe75",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2,
+      "sha256": "df281176e2ce8e566e72529b3e25bdd46b3b7ac0c4dbc7e0db303e5ce5af99ef",
+      "source": "a2934c4301ab0ba914a8763b4837171c9994dc40424c7ff809335fc87ca811c9",
+      "trainable": 107039,
+      "training_flow": 2,
+      "whole_init": "170938af03a9c87071ee240b9568eb7a24d740af8af7e0607409c4cbc51d5af0"
+    },
+    "seed": 2
+  },
+  {
+    "core": "lru",
+    "dataset": "PhonemeSpectra",
+    "dense_trainable": 129567,
+    "fixed": 110,
+    "frozen271": {
+      "accuracy": 0.24903071875932,
+      "correct": 835,
+      "loss": 2.6395411491394043,
+      "n": 3353
+    },
+    "groups": 2,
+    "harmed": 95,
+    "pure": {
+      "accuracy": 0.24336415150611393,
+      "correct": 816,
+      "loss": 2.658221960067749,
+      "n": 3353
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.25350432448553534,
+        "correct": 850,
+        "loss": 2.6272876262664795,
+        "n": 3353
+      },
+      "best_epoch": 13,
+      "config": "2545c3ca3b936b4101674405b1ca38a0d68f007d2aced6803774ee4dcab0b1b1",
+      "data": {
+        "TEST": "24f1f7b85759334501bcf5a96fde497faec0c456f1d247c62d850be9329ea261",
+        "TRAIN": "395e370dc1d2e6f34483b5fcf981b1aa9516772abfeefe5ea16c63919dffd1b7"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 23,
+      "frozen_state": "152f1d54ad04f50f74250a2c18745d27bae9aa9cd8304825522e102aabe9e10b",
+      "graph": "2c2713c7ce11cbc35e316574e099026925524b62bda1c3aeea8f64fff77c113e",
+      "initial": "071e1baebbb80aa43b4987de77daafea8a24b1a7542ceb17917b3d967518ac2c",
+      "kind": "lru",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 186407,
+      "parent_best_epoch": 28,
+      "parent_checkpoint": "f4cb028f0506a6c12502d841a116b143a8b09a99a280a5a5f1344598e7de32aa",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2,
+      "sha256": "92edb967f66d1ee8f6f5477d130a5199e5a6fcf54ab40f46072bdf49ccef1111",
+      "source": "5fbab1b280638db842cb5101c06c46aa10224cf0b7379060eece8da514137684",
+      "trainable": 107039,
+      "training_flow": 2,
+      "whole_init": "36569a94c454c5d860e79532d65a23d6b6d37cddc3d3754e665a0abacd7b39cf"
+    },
+    "seed": 2
+  },
+  {
+    "core": "mamba2",
+    "dataset": "PhonemeSpectra",
+    "dense_trainable": 129567,
+    "fixed": 123,
+    "frozen271": {
+      "accuracy": 0.27438115120787354,
+      "correct": 920,
+      "loss": 2.478700876235962,
+      "n": 3353
+    },
+    "groups": 2,
+    "harmed": 130,
+    "pure": {
+      "accuracy": 0.2645392186101998,
+      "correct": 887,
+      "loss": 2.5159265995025635,
+      "n": 3353
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.27229346853563974,
+        "correct": 913,
+        "loss": 2.4746508598327637,
+        "n": 3353
+      },
+      "best_epoch": 4,
+      "config": "a7b836847991a4d8ca626ca7991dbcbbb59da5022039805c96a7d9d0997730ae",
+      "data": {
+        "TEST": "24f1f7b85759334501bcf5a96fde497faec0c456f1d247c62d850be9329ea261",
+        "TRAIN": "395e370dc1d2e6f34483b5fcf981b1aa9516772abfeefe5ea16c63919dffd1b7"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 14,
+      "frozen_state": "eda10e3de1c3a1ddeb3e2e21755cbffafde4418675b29c7889518f946610552a",
+      "graph": "2c2713c7ce11cbc35e316574e099026925524b62bda1c3aeea8f64fff77c113e",
+      "initial": "a4f01e3caf1ae7398f5f2582289dd6d1884c2bb9c8fe6b9fabf67111e494bd43",
+      "kind": "mamba2",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 238271,
+      "parent_best_epoch": 15,
+      "parent_checkpoint": "5e648f2590ceeea66dd42e73e54883adc2ff252134dc5d09f21d339c4eecc68f",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2,
+      "sha256": "33a6585eed7b7b76688a431398a3fb6691249f7178daf21b83b126a8815d40b2",
+      "source": "654f69553edf5dfe35a113d0ff1c8a0440bd15d346d023b1c1f68ef1bf1bdaf7",
+      "trainable": 107039,
+      "training_flow": 2,
+      "whole_init": "461c9e9e8b41efd11246bea0f5320ad55d85a7bc30035a8ddb5260a73de7e065"
+    },
+    "seed": 2
+  },
+  {
+    "core": "mamba3",
+    "dataset": "PhonemeSpectra",
+    "dense_trainable": 129567,
+    "fixed": 132,
+    "frozen271": {
+      "accuracy": 0.25022368028631076,
+      "correct": 839,
+      "loss": 2.6471080780029297,
+      "n": 3353
+    },
+    "groups": 2,
+    "harmed": 124,
+    "pure": {
+      "accuracy": 0.2415747092156278,
+      "correct": 810,
+      "loss": 2.7153995037078857,
+      "n": 3353
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.25260960334029225,
+        "correct": 847,
+        "loss": 2.6421420574188232,
+        "n": 3353
+      },
+      "best_epoch": 7,
+      "config": "76147f0ddffa9a4d93cd22726288b9593735b853568db199863a63819c92ca07",
+      "data": {
+        "TEST": "24f1f7b85759334501bcf5a96fde497faec0c456f1d247c62d850be9329ea261",
+        "TRAIN": "395e370dc1d2e6f34483b5fcf981b1aa9516772abfeefe5ea16c63919dffd1b7"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 17,
+      "frozen_state": "2efb9f8bc39dbebbfe6a8a6dde7d7134d884e5a3a3ee491347881e9dacd1b2a1",
+      "graph": "2c2713c7ce11cbc35e316574e099026925524b62bda1c3aeea8f64fff77c113e",
+      "initial": "7bc0463f0a119494b4163c873575832149c9ff2a9f73c05c879822b170834bf2",
+      "kind": "mamba3",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 241335,
+      "parent_best_epoch": 22,
+      "parent_checkpoint": "60fe38df772a67fb9d79833433ac9f3104d4603d941b818c7cb3b3653142cf07",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2,
+      "sha256": "522a6f3cf01c92d81a027255b17f40c5c4e0bf46a582a6926ba8e3de5556aadb",
+      "source": "0e25e4fc5899efcf117fad9ee421beefcd0c4c0bf6aa53605b67bce2b26a5c2e",
+      "trainable": 107039,
+      "training_flow": 2,
+      "whole_init": "730e136df215406d9f76657296c32271cd00aa97443415f7065c4f8740cf7cce"
+    },
+    "seed": 2
+  },
+  {
+    "core": "linoss_im",
+    "dataset": "PhonemeSpectra",
+    "dense_trainable": 129567,
+    "fixed": 164,
+    "frozen271": {
+      "accuracy": 0.25111840143155384,
+      "correct": 842,
+      "loss": 2.628056764602661,
+      "n": 3353
+    },
+    "groups": 2,
+    "harmed": 201,
+    "pure": {
+      "accuracy": 0.23352221890844022,
+      "correct": 783,
+      "loss": 2.702826738357544,
+      "n": 3353
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.24008350730688935,
+        "correct": 805,
+        "loss": 2.627640962600708,
+        "n": 3353
+      },
+      "best_epoch": 23,
+      "config": "d819e3959286080e3a0bb7bc99fd2d6df9b64672f9cc1a0cdf6f99211ad69079",
+      "data": {
+        "TEST": "24f1f7b85759334501bcf5a96fde497faec0c456f1d247c62d850be9329ea261",
+        "TRAIN": "395e370dc1d2e6f34483b5fcf981b1aa9516772abfeefe5ea16c63919dffd1b7"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 33,
+      "frozen_state": "886bbd1e6c58f166df471507b0e1724f05ae47c74879004739d9c697c95f4cf4",
+      "graph": "2c2713c7ce11cbc35e316574e099026925524b62bda1c3aeea8f64fff77c113e",
+      "initial": "c13a70f3f89974de4f7a26f32644968ba037a642ba6026c05d1f6fff2e28beb3",
+      "kind": "linoss_im",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 136999,
+      "parent_best_epoch": 29,
+      "parent_checkpoint": "9a0e38359e937a7c75e027ad79a96f6f407a5ee881d7223e18369f0b948ad02e",
+      "protocol": "303-271matched-r32-27",
+      "seed": 42,
+      "sha256": "146dda7006ce0626f61477bbde784f9fd5cfa28902bd05ed8f1ac6971bc91706",
+      "source": "874529e495ae36bd36cd0c0301a8e36e756a837a5bcb6dee1d97f7a451224698",
+      "trainable": 107039,
+      "training_flow": 42,
+      "whole_init": "875338e93e46ad0b565bf0ba36a280a587a470e71e859ab946c690565e7796f1"
+    },
+    "seed": 42
+  },
+  {
+    "core": "lrc_real",
+    "dataset": "PhonemeSpectra",
+    "dense_trainable": 129567,
+    "fixed": 128,
+    "frozen271": {
+      "accuracy": 0.25290784372203995,
+      "correct": 848,
+      "loss": 2.517162322998047,
+      "n": 3353
+    },
+    "groups": 2,
+    "harmed": 155,
+    "pure": {
+      "accuracy": 0.23560990158067402,
+      "correct": 790,
+      "loss": 2.5588772296905518,
+      "n": 3353
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.24485535341485237,
+        "correct": 821,
+        "loss": 2.5260565280914307,
+        "n": 3353
+      },
+      "best_epoch": 8,
+      "config": "30bedbaa9b3ad7150d85b9968f2b916703bf0527a6dbe295d8e090f9456e12b7",
+      "data": {
+        "TEST": "24f1f7b85759334501bcf5a96fde497faec0c456f1d247c62d850be9329ea261",
+        "TRAIN": "395e370dc1d2e6f34483b5fcf981b1aa9516772abfeefe5ea16c63919dffd1b7"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 18,
+      "frozen_state": "cd307ad9b2c5d2a6a96dc3bc8b33c69f9ce963318ba0f9df79a4a3a21d396923",
+      "graph": "2c2713c7ce11cbc35e316574e099026925524b62bda1c3aeea8f64fff77c113e",
+      "initial": "3ce0186d2767f92016578cf8f96a87a65946f052000f6e36ac2ea1922e483e98",
+      "kind": "lrc_real",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 154407,
+      "parent_best_epoch": 100,
+      "parent_checkpoint": "742cf305702e0d8de33655707a98a0239d42b8ed6d93faf43c4923f45f04decc",
+      "protocol": "303-271matched-r32-27",
+      "seed": 42,
+      "sha256": "41ee1fb6a2a33fd0743bd8531566ef10603dcebeace81bad69389df67aba1b1a",
+      "source": "8f659f004d8f0c442a63fe8092123e5974313d0771bb69a965262af9f414e47a",
+      "trainable": 107039,
+      "training_flow": 42,
+      "whole_init": "3ae8dbb6258ae144de1b34bd78d52f4b4ec2d9c185f6b3b8dd17fcdad4a284e3"
+    },
+    "seed": 42
+  },
+  {
+    "core": "lru",
+    "dataset": "PhonemeSpectra",
+    "dense_trainable": 129567,
+    "fixed": 91,
+    "frozen271": {
+      "accuracy": 0.2517148821950492,
+      "correct": 844,
+      "loss": 2.5471479892730713,
+      "n": 3353
+    },
+    "groups": 2,
+    "harmed": 91,
+    "pure": {
+      "accuracy": 0.24724127646883387,
+      "correct": 829,
+      "loss": 2.5816752910614014,
+      "n": 3353
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.2517148821950492,
+        "correct": 844,
+        "loss": 2.54616379737854,
+        "n": 3353
+      },
+      "best_epoch": 10,
+      "config": "93207b371408d0a762625c189997dd0c23793b98f4b72c06a7458ec7b230f29b",
+      "data": {
+        "TEST": "24f1f7b85759334501bcf5a96fde497faec0c456f1d247c62d850be9329ea261",
+        "TRAIN": "395e370dc1d2e6f34483b5fcf981b1aa9516772abfeefe5ea16c63919dffd1b7"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 20,
+      "frozen_state": "1b8e3879ebfef114db294de451ae44faa8143f39927a75fe2f7ed2bf63f66aea",
+      "graph": "2c2713c7ce11cbc35e316574e099026925524b62bda1c3aeea8f64fff77c113e",
+      "initial": "9949033d3abd82fda17072c7a822ba944d1309cc691f76f9ea674ca1aad8a22c",
+      "kind": "lru",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 186407,
+      "parent_best_epoch": 28,
+      "parent_checkpoint": "36e41f52e30d31b9fe7cbde8d215b68757afa6c410cd33d3930d052a5fdef56c",
+      "protocol": "303-271matched-r32-27",
+      "seed": 42,
+      "sha256": "cd80496b3c321456ea6a60b782f9d0edf1300b5379684cc05790e06cc841270f",
+      "source": "b77dc411a81ca34bd07d01e7948dcca53c4362aca63560422dd730734fe66f95",
+      "trainable": 107039,
+      "training_flow": 42,
+      "whole_init": "61f46737ed72f9d14a7ee1dc56b043a22051f5c6c05c4ba80c27110faf7e7675"
+    },
+    "seed": 42
+  },
+  {
+    "core": "mamba2",
+    "dataset": "PhonemeSpectra",
+    "dense_trainable": 129567,
+    "fixed": 139,
+    "frozen271": {
+      "accuracy": 0.2830301222785565,
+      "correct": 949,
+      "loss": 2.415963649749756,
+      "n": 3353
+    },
+    "groups": 2,
+    "harmed": 145,
+    "pure": {
+      "accuracy": 0.27139874739039666,
+      "correct": 910,
+      "loss": 2.4404962062835693,
+      "n": 3353
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.2812406799880704,
+        "correct": 943,
+        "loss": 2.4224228858947754,
+        "n": 3353
+      },
+      "best_epoch": 11,
+      "config": "9a4fc96405daf6dae8248b81fa19100b42abf145d552c177df9e34071c936e9a",
+      "data": {
+        "TEST": "24f1f7b85759334501bcf5a96fde497faec0c456f1d247c62d850be9329ea261",
+        "TRAIN": "395e370dc1d2e6f34483b5fcf981b1aa9516772abfeefe5ea16c63919dffd1b7"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 21,
+      "frozen_state": "a9f9fd29ca13e25ac532677e7f9e5277a46e107ee2aba7a6e744d9ed7f077b1c",
+      "graph": "2c2713c7ce11cbc35e316574e099026925524b62bda1c3aeea8f64fff77c113e",
+      "initial": "117659ab45c8b5424c61729b03e22e3ff19c0b51a318fea53580ca2fbf20cdf9",
+      "kind": "mamba2",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 238271,
+      "parent_best_epoch": 13,
+      "parent_checkpoint": "97634a99c30364bf2496df35debb24c5f160ae2448c5d2e3829b0f447ca5afe5",
+      "protocol": "303-271matched-r32-27",
+      "seed": 42,
+      "sha256": "04191d90e5085bc870842ac220502a692958812b9d8cebf5a570e60b8d88259b",
+      "source": "b48900ee45f7f4500ced0844c98b018a3836c0ba3a9822e0fd5f7c749d560c4d",
+      "trainable": 107039,
+      "training_flow": 42,
+      "whole_init": "7910b24ab7bd34d57621af17c20af35594ed5915d3d6268279bbdbfdfdc9bb9d"
+    },
+    "seed": 42
+  },
+  {
+    "core": "mamba3",
+    "dataset": "PhonemeSpectra",
+    "dense_trainable": 129567,
+    "fixed": 113,
+    "frozen271": {
+      "accuracy": 0.25111840143155384,
+      "correct": 842,
+      "loss": 2.620147228240967,
+      "n": 3353
+    },
+    "groups": 2,
+    "harmed": 113,
+    "pure": {
+      "accuracy": 0.24545183417834776,
+      "correct": 823,
+      "loss": 2.6717052459716797,
+      "n": 3353
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.25111840143155384,
+        "correct": 842,
+        "loss": 2.6301512718200684,
+        "n": 3353
+      },
+      "best_epoch": 8,
+      "config": "ed15f7a774878df92e01b4505d6b7c1bad4bd4a73a022a572d17470c4b6ff836",
+      "data": {
+        "TEST": "24f1f7b85759334501bcf5a96fde497faec0c456f1d247c62d850be9329ea261",
+        "TRAIN": "395e370dc1d2e6f34483b5fcf981b1aa9516772abfeefe5ea16c63919dffd1b7"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 18,
+      "frozen_state": "de8c8716fb5f92fd150dfb6cd0e78ec79d2232a15c9e498ec1ece8b51e7389f4",
+      "graph": "2c2713c7ce11cbc35e316574e099026925524b62bda1c3aeea8f64fff77c113e",
+      "initial": "79fe5e556a17c82eae4e2dbcb96e62035c0b7f45312c7bcbd179cb85b15ce5f1",
+      "kind": "mamba3",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 241335,
+      "parent_best_epoch": 22,
+      "parent_checkpoint": "09e5142285f785cd8c2bd94dc06a46f963bdcd81f2627d186011edba29a9d42c",
+      "protocol": "303-271matched-r32-27",
+      "seed": 42,
+      "sha256": "e025c4bf456a2643107c6e49394fafdc9f609900eb5e3b63f88cffc649c8eb9e",
+      "source": "77c858e48815512ea91c4c4b99e84a7bedec076e91974d0042257d9aabe07838",
+      "trainable": 107039,
+      "training_flow": 42,
+      "whole_init": "a38339389e851d1a0cf050776b7262620bebaa7fbcc26d343a2c7ad0534a10f5"
+    },
+    "seed": 42
+  },
+  {
+    "core": "linoss_im",
+    "dataset": "PhonemeSpectra",
+    "dense_trainable": 129567,
+    "fixed": 122,
+    "frozen271": {
+      "accuracy": 0.24246943036087087,
+      "correct": 813,
+      "loss": 2.8202240467071533,
+      "n": 3353
+    },
+    "groups": 2,
+    "harmed": 133,
+    "pure": {
+      "accuracy": 0.23232925738144944,
+      "correct": 779,
+      "loss": 2.8505842685699463,
+      "n": 3353
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.2391887861616463,
+        "correct": 802,
+        "loss": 2.8431756496429443,
+        "n": 3353
+      },
+      "best_epoch": 16,
+      "config": "984af1a12c6ce7b91a6fc564db0b610a882bc83182d555996ae6564f7eca12f4",
+      "data": {
+        "TEST": "24f1f7b85759334501bcf5a96fde497faec0c456f1d247c62d850be9329ea261",
+        "TRAIN": "395e370dc1d2e6f34483b5fcf981b1aa9516772abfeefe5ea16c63919dffd1b7"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 26,
+      "frozen_state": "dc68f181d93d33c3b18f9592a9f53169f678a62849ed218396520c15fca4cfb5",
+      "graph": "2c2713c7ce11cbc35e316574e099026925524b62bda1c3aeea8f64fff77c113e",
+      "initial": "aab0f1901e64328ca21dd997d548c086ad826e828e61d9267ba227c0315c6b1a",
+      "kind": "linoss_im",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 136999,
+      "parent_best_epoch": 47,
+      "parent_checkpoint": "dd3f8c7a75cb157a64cd7cbe20e00f820126c0e802637b1aa1356767c37abcde",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2021,
+      "sha256": "c21edccac3b5f0abd8574a641a103658f92097ff08f57a12b6204d66c45b9183",
+      "source": "981a2d837a1f3c056f55ca39266fbcbee4f67fddc425c338473a74586cba9def",
+      "trainable": 107039,
+      "training_flow": 2021,
+      "whole_init": "da43de710a48ed8609bfd29f5a113fe0e00cc850fd79187c6fda0e66766cf9e2"
+    },
+    "seed": 2021
+  },
+  {
+    "core": "lrc_real",
+    "dataset": "PhonemeSpectra",
+    "dense_trainable": 129567,
+    "fixed": 168,
+    "frozen271": {
+      "accuracy": 0.23710110348941246,
+      "correct": 795,
+      "loss": 2.574660539627075,
+      "n": 3353
+    },
+    "groups": 2,
+    "harmed": 180,
+    "pure": {
+      "accuracy": 0.22218908440202803,
+      "correct": 745,
+      "loss": 2.6605899333953857,
+      "n": 3353
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.23352221890844022,
+        "correct": 783,
+        "loss": 2.6075191497802734,
+        "n": 3353
+      },
+      "best_epoch": 7,
+      "config": "e85f6087f85dd91161ead3ca5b0209b071338cd1f377a470d9fb8dbe8fdc9182",
+      "data": {
+        "TEST": "24f1f7b85759334501bcf5a96fde497faec0c456f1d247c62d850be9329ea261",
+        "TRAIN": "395e370dc1d2e6f34483b5fcf981b1aa9516772abfeefe5ea16c63919dffd1b7"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 17,
+      "frozen_state": "b467c954114915292f9e15e606d51892f84aefe340a2b1669c7abc368063df1e",
+      "graph": "2c2713c7ce11cbc35e316574e099026925524b62bda1c3aeea8f64fff77c113e",
+      "initial": "b0ecb57c6d8f1e69a5de211baaa11066c86c0e7110d53067e95eeb0f9d228975",
+      "kind": "lrc_real",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 154407,
+      "parent_best_epoch": 76,
+      "parent_checkpoint": "4ce1a7ffd553a1c323209e8198f7e6ce1b9161e07339a1bf385bf65fc54ef6be",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2021,
+      "sha256": "6a4e6ac73f03c94ae858b55111cd9c1900336455d736bd7e728d6b1de56bb3ef",
+      "source": "ea061469a453c94711f24d98d6269b57cbf2a0247348f1c54463c0e932460109",
+      "trainable": 107039,
+      "training_flow": 2021,
+      "whole_init": "68df5beff925337d8805d8fd0571cd63a743df0bcf1f06ef1db909c4753baa06"
+    },
+    "seed": 2021
+  },
+  {
+    "core": "lru",
+    "dataset": "PhonemeSpectra",
+    "dense_trainable": 129567,
+    "fixed": 79,
+    "frozen271": {
+      "accuracy": 0.2591708917387414,
+      "correct": 869,
+      "loss": 2.526684045791626,
+      "n": 3353
+    },
+    "groups": 2,
+    "harmed": 95,
+    "pure": {
+      "accuracy": 0.24783775723232926,
+      "correct": 831,
+      "loss": 2.5694446563720703,
+      "n": 3353
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.2543990456307784,
+        "correct": 853,
+        "loss": 2.528759002685547,
+        "n": 3353
+      },
+      "best_epoch": 15,
+      "config": "4fc4ac0b9d716899dcfad2f0ed7590a6e351e6a887aabeb64292c485544f191c",
+      "data": {
+        "TEST": "24f1f7b85759334501bcf5a96fde497faec0c456f1d247c62d850be9329ea261",
+        "TRAIN": "395e370dc1d2e6f34483b5fcf981b1aa9516772abfeefe5ea16c63919dffd1b7"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 25,
+      "frozen_state": "f8b684a6f686a5145594ad7d7515cb459bb234c95aee7d348dac19cf54948af3",
+      "graph": "2c2713c7ce11cbc35e316574e099026925524b62bda1c3aeea8f64fff77c113e",
+      "initial": "f9cca14a13cc089121b1b1a1873ddb1a302f9dbe31a92c44bc10825c356d2fa8",
+      "kind": "lru",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 186407,
+      "parent_best_epoch": 23,
+      "parent_checkpoint": "10c66049e2d008dea577baa6a22ba780f2131f7693fe7a7670cfaefb99a47306",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2021,
+      "sha256": "2ab462957542f0f80c1d99c5ceca6fbf27f3b6c62a98d2ff18e427fc59ef4567",
+      "source": "d64cf03de2eb46a55119cf9fac946e8f9392adc00868003160bebcce1815d958",
+      "trainable": 107039,
+      "training_flow": 2021,
+      "whole_init": "53385877fd4a5d830c2ae1fa6f9cafe157227b87cedeb4ef4a6adee161695293"
+    },
+    "seed": 2021
+  },
+  {
+    "core": "mamba2",
+    "dataset": "PhonemeSpectra",
+    "dense_trainable": 129567,
+    "fixed": 134,
+    "frozen271": {
+      "accuracy": 0.27199522815389204,
+      "correct": 912,
+      "loss": 2.443535327911377,
+      "n": 3353
+    },
+    "groups": 2,
+    "harmed": 139,
+    "pure": {
+      "accuracy": 0.2600656128839845,
+      "correct": 872,
+      "loss": 2.478184938430786,
+      "n": 3353
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.2705040262451536,
+        "correct": 907,
+        "loss": 2.4459598064422607,
+        "n": 3353
+      },
+      "best_epoch": 10,
+      "config": "1a322527f0d7a4fe0626f7053d33e562da7edd71ae1bb485dac637305f18caf9",
+      "data": {
+        "TEST": "24f1f7b85759334501bcf5a96fde497faec0c456f1d247c62d850be9329ea261",
+        "TRAIN": "395e370dc1d2e6f34483b5fcf981b1aa9516772abfeefe5ea16c63919dffd1b7"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 20,
+      "frozen_state": "647a179d862dd128f4b6a315982bbb1c641537ddbada1bc7925011721a211bc6",
+      "graph": "2c2713c7ce11cbc35e316574e099026925524b62bda1c3aeea8f64fff77c113e",
+      "initial": "37447b2a53cb9f23682f3b192a0bbe3c7df501cc4a833ae4b6f535afb344858f",
+      "kind": "mamba2",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 238271,
+      "parent_best_epoch": 11,
+      "parent_checkpoint": "a41f5732510315d5d825ca9f2d6061fe32e6b021add686a6da6d38ba36393664",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2021,
+      "sha256": "d096cf77867949562f34a39b50cd2a27c581f26befe0c002a3ec3bdc3fbbd2ad",
+      "source": "93671bec0d85d2f4c28060898780081abde1e53beb3602079f2859f43e50b84e",
+      "trainable": 107039,
+      "training_flow": 2021,
+      "whole_init": "ea1e5b4f589c3a772d093a36a7033a699183a6c080b0525148857a2514454d3f"
+    },
+    "seed": 2021
+  },
+  {
+    "core": "mamba3",
+    "dataset": "PhonemeSpectra",
+    "dense_trainable": 129567,
+    "fixed": 43,
+    "frozen271": {
+      "accuracy": 0.2657321801371906,
+      "correct": 891,
+      "loss": 2.4955315589904785,
+      "n": 3353
+    },
+    "groups": 2,
+    "harmed": 46,
+    "pure": {
+      "accuracy": 0.24604831494184312,
+      "correct": 825,
+      "loss": 2.5439090728759766,
+      "n": 3353
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.2648374589919475,
+        "correct": 888,
+        "loss": 2.4890923500061035,
+        "n": 3353
+      },
+      "best_epoch": 2,
+      "config": "ef30a7976ee8d38332dd2ac2ed00cd3ace1a85764b40fb95a7eb45642147192d",
+      "data": {
+        "TEST": "24f1f7b85759334501bcf5a96fde497faec0c456f1d247c62d850be9329ea261",
+        "TRAIN": "395e370dc1d2e6f34483b5fcf981b1aa9516772abfeefe5ea16c63919dffd1b7"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 12,
+      "frozen_state": "4d2e493ef158e7c05a6ae557f1be5737790a0f54faccfa274d2f59b0151dbc47",
+      "graph": "2c2713c7ce11cbc35e316574e099026925524b62bda1c3aeea8f64fff77c113e",
+      "initial": "d85b197b43cccd0a2f3cdbca1c4afbc9d9790c0a3c7b88da43ea723d1759a757",
+      "kind": "mamba3",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 241335,
+      "parent_best_epoch": 17,
+      "parent_checkpoint": "5a2bcf2149e363cb04d07eaebde000f8a7bed7334187266bfc5b2630b9a35cae",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2021,
+      "sha256": "855206f53afc454c8b442477b75f544bd50550558df53a3117c52150d31e3660",
+      "source": "2fb5e9bd4d2fc4424620c91b2a759ad61ba04ee9070e04ae978894a4275f668d",
+      "trainable": 107039,
+      "training_flow": 2021,
+      "whole_init": "4352109d36ac4089214755fdd7d7e83f8ef4979edc747f590856a6e94073b354"
+    },
+    "seed": 2021
+  }
+]

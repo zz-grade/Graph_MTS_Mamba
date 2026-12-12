@@ -1,0 +1,827 @@
+[
+  {
+    "arm": "interaction8",
+    "baseline": "7cc6a0c9ae17672e5037fe28738af171a503abbd796439a21f264adce6f7ba17",
+    "best_epoch": 6,
+    "core": "linoss_im",
+    "dataset": "DuckDuckGeese",
+    "epochs": 16,
+    "fixed": 1,
+    "full": {
+      "accuracy": 0.66,
+      "correct": 33,
+      "loss": 0.864908754825592,
+      "n": 50
+    },
+    "full_sha": "cb46d565d1f9e4f01ef4c0deb88a165e5b5ea395e6a58c048134f1edc347d4d3",
+    "harmed": 1,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.66,
+      "correct": 33,
+      "loss": 0.8799416422843933,
+      "n": 50
+    },
+    "original_sha": "41b6d17f2b80e3920312eed108de99cc4f509b9adceb8d616f95da2a5bd9a547",
+    "pure": {
+      "accuracy": 0.66,
+      "correct": 33,
+      "loss": 0.8888107538223267,
+      "n": 50
+    },
+    "pure_sha": "b27563f1b87ed9c1151d5f147e858eb8d45d031641d0f28d6a19f3f41dd08fa5",
+    "seed": 0
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "a2a0433ae1652749a568367ffa4f17002f7d8e22a126f4d376de79757b7d7681",
+    "best_epoch": 1,
+    "core": "lrc_real",
+    "dataset": "DuckDuckGeese",
+    "epochs": 11,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.62,
+      "correct": 31,
+      "loss": 1.0136278867721558,
+      "n": 50
+    },
+    "full_sha": "63c03e5425f7802b7158917fc74e5bc9aaf20528208b1f5151b78a9e333f7dcb",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.62,
+      "correct": 31,
+      "loss": 1.0136278867721558,
+      "n": 50
+    },
+    "original_sha": "c97b33942cf93162241e69d69cb48a3035b946d0f7cbc6aa0a341e0988b443b0",
+    "pure": {
+      "accuracy": 0.62,
+      "correct": 31,
+      "loss": 1.0135174989700317,
+      "n": 50
+    },
+    "pure_sha": "8d9ad07278af9e321d63980f8062b273160568071979710e128c842926a51219",
+    "seed": 0
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "f3e5a0833d6e84a0b00d173f74d31906908b4b4e795c267869015bcf23689539",
+    "best_epoch": 9,
+    "core": "lru",
+    "dataset": "DuckDuckGeese",
+    "epochs": 19,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.74,
+      "correct": 37,
+      "loss": 0.8081985712051392,
+      "n": 50
+    },
+    "full_sha": "110049525e791031cf2531a29430218594b8fb956aa5edd7e917f9faa3050d91",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.74,
+      "correct": 37,
+      "loss": 0.8417538404464722,
+      "n": 50
+    },
+    "original_sha": "a42c394fdd9f9939dbf8281f8379057329bcb68c71c8dd4cf829be56dacf2ab9",
+    "pure": {
+      "accuracy": 0.72,
+      "correct": 36,
+      "loss": 0.8589796423912048,
+      "n": 50
+    },
+    "pure_sha": "a7dea412422091986ffbc7c7b253ec0044f6508161b664f7262434b1c7180fb2",
+    "seed": 0
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "2850163a090f84cd5d00c74acf08a375cddac135d9cd2814097d084385c47ef0",
+    "best_epoch": 4,
+    "core": "mamba2",
+    "dataset": "DuckDuckGeese",
+    "epochs": 14,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.62,
+      "correct": 31,
+      "loss": 0.9257820844650269,
+      "n": 50
+    },
+    "full_sha": "5f2b15d4484868a4281b0397b6f251637b831dc516e33270d4496ad7ffdd9eb6",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.62,
+      "correct": 31,
+      "loss": 0.926734209060669,
+      "n": 50
+    },
+    "original_sha": "6232c837fe8542540da871eb1e85cf9cebf8342f579930402ec730fe8bf5a177",
+    "pure": {
+      "accuracy": 0.62,
+      "correct": 31,
+      "loss": 0.9380894303321838,
+      "n": 50
+    },
+    "pure_sha": "b0299c865d15b9737e50a6ea08a4781f9dbc752cf220ee3e30c54dc7dedd2a4f",
+    "seed": 0
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "8bc50c972fd1b6a872c485c0bbc75c1cef22ef5856b2ceb52c0ad55b5a67ddb3",
+    "best_epoch": 1,
+    "core": "mamba3",
+    "dataset": "DuckDuckGeese",
+    "epochs": 11,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.6,
+      "correct": 30,
+      "loss": 1.0469224452972412,
+      "n": 50
+    },
+    "full_sha": "46649fa7d6182e5e14760238816544a352d0b8ccb1d8d4e47b80c3a03817ff33",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.6,
+      "correct": 30,
+      "loss": 1.0468366146087646,
+      "n": 50
+    },
+    "original_sha": "14fe0b9d931978bb64b7a4273a99d328576b14f87db652b7651dc80fa694f6cf",
+    "pure": {
+      "accuracy": 0.6,
+      "correct": 30,
+      "loss": 1.0427234172821045,
+      "n": 50
+    },
+    "pure_sha": "64196be107b2952b33a25f893aa52480b8f44bbc372d3d2d7471065d97344bd3",
+    "seed": 0
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "cd40dbdfc1f7ac688cb9b6194614f3312f82d139a233260a0a224106d130716c",
+    "best_epoch": 10,
+    "core": "linoss_im",
+    "dataset": "DuckDuckGeese",
+    "epochs": 20,
+    "fixed": 1,
+    "full": {
+      "accuracy": 0.7,
+      "correct": 35,
+      "loss": 0.7690001130104065,
+      "n": 50
+    },
+    "full_sha": "3c7d2a38acda634f0bf54808e00de9dc8ad1dce01e4049e0af8b341b54b314cd",
+    "harmed": 1,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.7,
+      "correct": 35,
+      "loss": 0.7897865176200867,
+      "n": 50
+    },
+    "original_sha": "cf93914beadca6be6d43a8b662e086dfc6ff99ad3f2758d5c5e6fa7d6af63d7b",
+    "pure": {
+      "accuracy": 0.64,
+      "correct": 32,
+      "loss": 0.7997631430625916,
+      "n": 50
+    },
+    "pure_sha": "ab529276e1d0e3aa47dd291efe557deed3d729cee062b82b80699267643b931b",
+    "seed": 1
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "0416fefdd46bc55830d44ccb0dc5749eb0ac9f4acbeada71773f9652e06c76e3",
+    "best_epoch": 18,
+    "core": "lrc_real",
+    "dataset": "DuckDuckGeese",
+    "epochs": 28,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.68,
+      "correct": 34,
+      "loss": 0.9058605432510376,
+      "n": 50
+    },
+    "full_sha": "e76032fb3e7152810d6009bda1630ef8a2e4649a6be2df41a0a6a95a0d0f0469",
+    "harmed": 1,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.7,
+      "correct": 35,
+      "loss": 0.8911584615707397,
+      "n": 50
+    },
+    "original_sha": "f34173b76cbca222c2bb49f6038d444dda513aac945a12ae5ed24b41593c1d27",
+    "pure": {
+      "accuracy": 0.66,
+      "correct": 33,
+      "loss": 0.8968722820281982,
+      "n": 50
+    },
+    "pure_sha": "4dea02373c601a6163a056075fcc368bc9fa576255bfd84adf15ec948d6ebe3b",
+    "seed": 1
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "dcb10325d0b945ef2be3aa109098cb5e9a4af4bcf7e1d9ad883ca02780fd90a5",
+    "best_epoch": 2,
+    "core": "lru",
+    "dataset": "DuckDuckGeese",
+    "epochs": 12,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.72,
+      "correct": 36,
+      "loss": 0.8301403522491455,
+      "n": 50
+    },
+    "full_sha": "c9fd4999585a2615391ab666a39fcbe5a7f29cea8a5604a8635f49bbe7c92e84",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.72,
+      "correct": 36,
+      "loss": 0.83016037940979,
+      "n": 50
+    },
+    "original_sha": "fa581c83b2a80b573088222a7201463b212619df1a1d7eef857bc14aa3f466d6",
+    "pure": {
+      "accuracy": 0.72,
+      "correct": 36,
+      "loss": 0.8313541412353516,
+      "n": 50
+    },
+    "pure_sha": "fc4e8892240f84758e6156843d2428814fbc8b8dcf14b3439bcb06ff7a44a488",
+    "seed": 1
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "1e10adf9992e68af1acd31141438c36bb9c700186363c622c2081eced055bb5b",
+    "best_epoch": 4,
+    "core": "mamba2",
+    "dataset": "DuckDuckGeese",
+    "epochs": 14,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.7,
+      "correct": 35,
+      "loss": 0.8310996890068054,
+      "n": 50
+    },
+    "full_sha": "064ad6722c6b17c86730db255bd6dc57e1bafb4146fc0961039f50e91fa48b5c",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.7,
+      "correct": 35,
+      "loss": 0.8268864154815674,
+      "n": 50
+    },
+    "original_sha": "f10c7d7780ea34284ec741f19e0b5ade59fd5269b204ef44dd494ce3d4fd1f44",
+    "pure": {
+      "accuracy": 0.66,
+      "correct": 33,
+      "loss": 0.8191888332366943,
+      "n": 50
+    },
+    "pure_sha": "059b8671c8ba2b510275c41cb957a58554bbc1912e2d88672da2290c7b24ba7e",
+    "seed": 1
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "947ed53d1f1d88019bf6f41300c05f354580ee6e545706c510b43baf289fce7d",
+    "best_epoch": 8,
+    "core": "mamba3",
+    "dataset": "DuckDuckGeese",
+    "epochs": 18,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.62,
+      "correct": 31,
+      "loss": 0.9848884344100952,
+      "n": 50
+    },
+    "full_sha": "85fdde059be99060fef4169d5254d2977b6c1d8e81ac5badb847fed5fc25791c",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.62,
+      "correct": 31,
+      "loss": 0.9862818717956543,
+      "n": 50
+    },
+    "original_sha": "ccb2ff32eeb00959fa540aadf03032d9c87d64cce21df6bc4c40fbccdb94381f",
+    "pure": {
+      "accuracy": 0.56,
+      "correct": 28,
+      "loss": 0.9514194130897522,
+      "n": 50
+    },
+    "pure_sha": "f1f390e879b66eddfef9448802aef5c9d7804b16bd954fc2394d2ba3fdcc69ec",
+    "seed": 1
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "0572b867816a0deee6473607e7b66aa29f7be9b0ab71c35a9b9a69b2db78f358",
+    "best_epoch": 9,
+    "core": "linoss_im",
+    "dataset": "DuckDuckGeese",
+    "epochs": 19,
+    "fixed": 1,
+    "full": {
+      "accuracy": 0.72,
+      "correct": 36,
+      "loss": 0.7330895662307739,
+      "n": 50
+    },
+    "full_sha": "45931d25022f8e43a79a920759e2e7ce09dcf9649c58d1121416f5278d94210f",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.7,
+      "correct": 35,
+      "loss": 0.7427994012832642,
+      "n": 50
+    },
+    "original_sha": "8a448e94a5daa74bed6bbddf0751e0cd24b72bdb9b8fbf1f7b577fd556a0f720",
+    "pure": {
+      "accuracy": 0.68,
+      "correct": 34,
+      "loss": 0.7735074758529663,
+      "n": 50
+    },
+    "pure_sha": "81e9979cbd7042a26e9b6b469179615ac5f5caf47f851f23aae77bc3542981a9",
+    "seed": 2
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "99b918466e3d0ddddbd531f88faaea1d1f58949c29daf24afb191583093d9f67",
+    "best_epoch": 1,
+    "core": "lrc_real",
+    "dataset": "DuckDuckGeese",
+    "epochs": 11,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.64,
+      "correct": 32,
+      "loss": 0.9368414282798767,
+      "n": 50
+    },
+    "full_sha": "bd529dbde1f60ac36c54db3920ba43b44ff8e74a14c88f7379191f3d5b28a1a8",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.64,
+      "correct": 32,
+      "loss": 0.9368415474891663,
+      "n": 50
+    },
+    "original_sha": "e9b645c957db44ff079b4dfa520a5f6a9f9cfe29157d103567c21760553c39fd",
+    "pure": {
+      "accuracy": 0.64,
+      "correct": 32,
+      "loss": 0.9372324347496033,
+      "n": 50
+    },
+    "pure_sha": "b35570be3a49fbb78e47424309b14494c69d95f90e159681e265633cd077346f",
+    "seed": 2
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "41be2c56f548246af2eb05cca31c50748779e0326812156647e64c47fa20e906",
+    "best_epoch": 2,
+    "core": "lru",
+    "dataset": "DuckDuckGeese",
+    "epochs": 12,
+    "fixed": 2,
+    "full": {
+      "accuracy": 0.7,
+      "correct": 35,
+      "loss": 0.862226128578186,
+      "n": 50
+    },
+    "full_sha": "e0d5b9e25b8138f91453b357bc14197d28a5409ab97b4c3099ca9f378abf45a3",
+    "harmed": 2,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.7,
+      "correct": 35,
+      "loss": 0.8531802296638489,
+      "n": 50
+    },
+    "original_sha": "399a8fb246a2a2fcc831170c5fdc0160d852fa341e0fea3b01b608d12aaac0ba",
+    "pure": {
+      "accuracy": 0.7,
+      "correct": 35,
+      "loss": 0.8645466566085815,
+      "n": 50
+    },
+    "pure_sha": "c62b49b6065dd6e3abad52418f1e1cb6d9f7a74cc6f0b45acc5faa3f3c7bc526",
+    "seed": 2
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "d2545d6514d9d3f70e6cfcb0d0aaf9edea02c68589f27919e370f46d7ee9f27c",
+    "best_epoch": 3,
+    "core": "mamba2",
+    "dataset": "DuckDuckGeese",
+    "epochs": 13,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.58,
+      "correct": 29,
+      "loss": 0.986819863319397,
+      "n": 50
+    },
+    "full_sha": "8dc7ee211f513c98cc071016976ee11d0fdbf7ca2c56951b3a3e276593573139",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.58,
+      "correct": 29,
+      "loss": 0.9853386282920837,
+      "n": 50
+    },
+    "original_sha": "d5c07cf7a41fd6b8f9d19fbe93c6f32b542a541d1cd2cb234d1dd8be4e523ddd",
+    "pure": {
+      "accuracy": 0.58,
+      "correct": 29,
+      "loss": 0.989359438419342,
+      "n": 50
+    },
+    "pure_sha": "940ac92fa1d93bf4a0cd25cd8185208ed467256ecc0466a011b5af56c01ea4f1",
+    "seed": 2
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "c68c99474fa5fce07ba968abdd404b3990014994e786b876ad7b66b6a1967684",
+    "best_epoch": 1,
+    "core": "mamba3",
+    "dataset": "DuckDuckGeese",
+    "epochs": 11,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.6,
+      "correct": 30,
+      "loss": 1.0156110525131226,
+      "n": 50
+    },
+    "full_sha": "414b6f1537954c93fdaacba3b24da54fa91816d6bd201af2a5aa037680405e31",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.6,
+      "correct": 30,
+      "loss": 1.0156108140945435,
+      "n": 50
+    },
+    "original_sha": "b8d84082892c7378bd8e37ff5e3b401e0ac1ab7b7b793653f2d702cda2d8e4ba",
+    "pure": {
+      "accuracy": 0.6,
+      "correct": 30,
+      "loss": 1.015121579170227,
+      "n": 50
+    },
+    "pure_sha": "3afc0bb0e99c883713e7248c5c2d7fb586a281df14c3e14fcc31c87cbded3055",
+    "seed": 2
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "412ff79677b01ecb5eb8da64ad9c86a2e1bf849b0aed60001569d5e2aef7c49f",
+    "best_epoch": 26,
+    "core": "linoss_im",
+    "dataset": "DuckDuckGeese",
+    "epochs": 36,
+    "fixed": 7,
+    "full": {
+      "accuracy": 0.7,
+      "correct": 35,
+      "loss": 0.6739627718925476,
+      "n": 50
+    },
+    "full_sha": "4fff7c34ec143a20b32667e7530ba3e3d3ef6d045c5418087cc17766fa05fb6b",
+    "harmed": 4,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.64,
+      "correct": 32,
+      "loss": 0.7321819067001343,
+      "n": 50
+    },
+    "original_sha": "ed07147ad0afce62ea7b89c27b0630f4fd51011129a7a2e4622236536cacfa64",
+    "pure": {
+      "accuracy": 0.64,
+      "correct": 32,
+      "loss": 0.7321614623069763,
+      "n": 50
+    },
+    "pure_sha": "135eca66a4d61b70153aa952ecb1da0e8f373692e8585b01f3151f6e61df24a1",
+    "seed": 42
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "5ccabd79a0db89544eb9137491e666be7f4f021e572b2402c77176381d1d8c7a",
+    "best_epoch": 3,
+    "core": "lrc_real",
+    "dataset": "DuckDuckGeese",
+    "epochs": 13,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.66,
+      "correct": 33,
+      "loss": 0.9313727617263794,
+      "n": 50
+    },
+    "full_sha": "1f88d0a7edc7fb3840fda040b61f8f8560939ea453c6c969182f6ac865176e9a",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.66,
+      "correct": 33,
+      "loss": 0.9310752153396606,
+      "n": 50
+    },
+    "original_sha": "8e70de03ef38dcfe3d5037965d48cdd2e09ce6bd16ecf85fcb47d0b7dffb972d",
+    "pure": {
+      "accuracy": 0.64,
+      "correct": 32,
+      "loss": 0.9293069243431091,
+      "n": 50
+    },
+    "pure_sha": "bdededa19f9b1186c74d228c6cea0ed95e6893250b7a8da2c02a56b211bf67e0",
+    "seed": 42
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "bbc1ee63ed40450f6a619640c4018931e354356d96cb2122e26672ffd7702362",
+    "best_epoch": 4,
+    "core": "lru",
+    "dataset": "DuckDuckGeese",
+    "epochs": 14,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.7,
+      "correct": 35,
+      "loss": 0.8724014163017273,
+      "n": 50
+    },
+    "full_sha": "d9b44edb7524ed89c127182bf38bb370ec8955abf0ccf23fa152ca03a59cc0a6",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.7,
+      "correct": 35,
+      "loss": 0.87018221616745,
+      "n": 50
+    },
+    "original_sha": "e466d38c299dbe01bc2248765c0a2d30ebf5b9c74e63cb7e71ad950ec7619474",
+    "pure": {
+      "accuracy": 0.7,
+      "correct": 35,
+      "loss": 0.8803422451019287,
+      "n": 50
+    },
+    "pure_sha": "badbea15142b5a4300354a68faf9aeb4c1f9c0fa7d978a39ce70d84f323f1335",
+    "seed": 42
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "2f5eb5865e0bd069278339ccedec8091a95cf13f65b4076caaab9c1a133e1550",
+    "best_epoch": 10,
+    "core": "mamba2",
+    "dataset": "DuckDuckGeese",
+    "epochs": 20,
+    "fixed": 2,
+    "full": {
+      "accuracy": 0.66,
+      "correct": 33,
+      "loss": 0.8170089721679688,
+      "n": 50
+    },
+    "full_sha": "f75cf39480e2a6a3a887d4e9e80bd51b3aeb811ceec85870506886beaa34184e",
+    "harmed": 2,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.66,
+      "correct": 33,
+      "loss": 0.8192498683929443,
+      "n": 50
+    },
+    "original_sha": "6ccccaa41bdcddb1161c2890f5257e95e5da968bb1a2c0ffd08ef45628fc4fa4",
+    "pure": {
+      "accuracy": 0.66,
+      "correct": 33,
+      "loss": 0.8298609256744385,
+      "n": 50
+    },
+    "pure_sha": "04cbba0d9f097406c56b7003d82919d3afb63a8872f34ad59e7da358f0fccd2b",
+    "seed": 42
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "41e11a7ea1a7b4963cc45c4673114cd4812025d8695cf56d15899016f2e06ae7",
+    "best_epoch": 8,
+    "core": "mamba3",
+    "dataset": "DuckDuckGeese",
+    "epochs": 18,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.58,
+      "correct": 29,
+      "loss": 1.0063800811767578,
+      "n": 50
+    },
+    "full_sha": "bdf6cbb0d410114b3ceb6160f78757b13a480311aa04f0fd0432f6150a5a51be",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.58,
+      "correct": 29,
+      "loss": 1.0058406591415405,
+      "n": 50
+    },
+    "original_sha": "2e6e71a485c6f63eec49864ec015329cc3f055c38c886e423de6628d128929a8",
+    "pure": {
+      "accuracy": 0.58,
+      "correct": 29,
+      "loss": 1.0301249027252197,
+      "n": 50
+    },
+    "pure_sha": "2193a81f4b8ec962ea932e95cbdeb20c107232aa2a53dec130b4cf487f30c178",
+    "seed": 42
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "a5a78dcb2cb1b7b6a83f81501bf1d3d3f480bea13316fa56b718b34369e3d093",
+    "best_epoch": 8,
+    "core": "linoss_im",
+    "dataset": "DuckDuckGeese",
+    "epochs": 18,
+    "fixed": 1,
+    "full": {
+      "accuracy": 0.68,
+      "correct": 34,
+      "loss": 0.8589420318603516,
+      "n": 50
+    },
+    "full_sha": "672081c1bea30772e2eeff7dcbbed37a515400b6d5786e18b53590fa3615005a",
+    "harmed": 2,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.7,
+      "correct": 35,
+      "loss": 0.9183677434921265,
+      "n": 50
+    },
+    "original_sha": "2563e818acf6d46b45852f6f250a474407ca7a2b89eae00cb1a6ed4b1b565d05",
+    "pure": {
+      "accuracy": 0.68,
+      "correct": 34,
+      "loss": 0.8812605142593384,
+      "n": 50
+    },
+    "pure_sha": "8ac19e1badfc717fdb3827997952e5a8688c852e58d36e5562d0f1cd2a898fa3",
+    "seed": 2021
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "52ff5a512278fcf7440175f84017bebed1d7023a7ebd0f14fd36747748214d3d",
+    "best_epoch": 7,
+    "core": "lrc_real",
+    "dataset": "DuckDuckGeese",
+    "epochs": 17,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.66,
+      "correct": 33,
+      "loss": 0.9074891805648804,
+      "n": 50
+    },
+    "full_sha": "3d7bbcdcee33772af955a8399813bc2e999caebf8b190f209ea6242f757dd801",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.66,
+      "correct": 33,
+      "loss": 0.9080773591995239,
+      "n": 50
+    },
+    "original_sha": "6f97e8ff346f5d6280baf62c7cf1f4581e3fc6f41fc350222cb77e7c1b432b92",
+    "pure": {
+      "accuracy": 0.66,
+      "correct": 33,
+      "loss": 0.907921314239502,
+      "n": 50
+    },
+    "pure_sha": "ff47499a33ac6c00591809afa4795da23462813379ce48a4f6bc1f47601abd4a",
+    "seed": 2021
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "47ea21e6629c0ea9285f0662558076a0c8d6ffb0d59295d0c9e4acbd1f9f3ea0",
+    "best_epoch": 2,
+    "core": "lru",
+    "dataset": "DuckDuckGeese",
+    "epochs": 12,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.66,
+      "correct": 33,
+      "loss": 0.7963520288467407,
+      "n": 50
+    },
+    "full_sha": "e407a1c6099fd923fa40904366ad0b4f857aa727dea8d442d41f2304ce5cdeed",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.66,
+      "correct": 33,
+      "loss": 0.7964004278182983,
+      "n": 50
+    },
+    "original_sha": "64a89f2a3c0fe8b85b7bbc5ada62081ce5a25f2cda2582e5fe281f2291b8c64b",
+    "pure": {
+      "accuracy": 0.68,
+      "correct": 34,
+      "loss": 0.7996599078178406,
+      "n": 50
+    },
+    "pure_sha": "3813ca68f034e05a1d7c87780393944860a24924a83954b31fd64cacb66ab52b",
+    "seed": 2021
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "f356fb8fb2a21047b9ceb4275a1cec20274547c95642bdd34cf4844ec56a61d9",
+    "best_epoch": 2,
+    "core": "mamba2",
+    "dataset": "DuckDuckGeese",
+    "epochs": 12,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.64,
+      "correct": 32,
+      "loss": 1.038423776626587,
+      "n": 50
+    },
+    "full_sha": "9bdcd001073f2b14b7d4394f174a2512b5d67f0a758130fe25fc4974c5eb60a2",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.64,
+      "correct": 32,
+      "loss": 1.0382461547851562,
+      "n": 50
+    },
+    "original_sha": "ea26a026843265a1c9b34ac4f06590681dae4d2e1c45dc9b16bf3f2606d7baaa",
+    "pure": {
+      "accuracy": 0.62,
+      "correct": 31,
+      "loss": 1.0341676473617554,
+      "n": 50
+    },
+    "pure_sha": "2f4a8da47785ff2078ab756435410f07c707d760a3054e56fd08f82c7e9e4f6d",
+    "seed": 2021
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "4b809fc41e16fdeea1bd2b9d2f7d4f265f4e806bdd6de3a029ecbefacf56a371",
+    "best_epoch": 2,
+    "core": "mamba3",
+    "dataset": "DuckDuckGeese",
+    "epochs": 12,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.6,
+      "correct": 30,
+      "loss": 1.0187642574310303,
+      "n": 50
+    },
+    "full_sha": "2ea55d916b88ee27444ed011f3c75d15ed1be636da8ef1fb141ae97d610214cf",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.6,
+      "correct": 30,
+      "loss": 1.0187385082244873,
+      "n": 50
+    },
+    "original_sha": "3d7f3fe95dcf046754a33c38670d4f2f18f4d558ddb1cce7f99c5d5cf81a8e78",
+    "pure": {
+      "accuracy": 0.6,
+      "correct": 30,
+      "loss": 1.0191296339035034,
+      "n": 50
+    },
+    "pure_sha": "ce6ad1dd61a01053fb264e5e168c26dd4e43542e7af48b8772b5a7b71c3e327d",
+    "seed": 2021
+  }
+]

@@ -1,0 +1,1502 @@
+[
+  {
+    "core": "linoss_im",
+    "dataset": "FaceDetection",
+    "dense_trainable": 1809341,
+    "fixed": 161,
+    "frozen271": {
+      "accuracy": 0.6793416572077186,
+      "correct": 2394,
+      "loss": 0.6197231411933899,
+      "n": 3524
+    },
+    "groups": 3,
+    "harmed": 161,
+    "pure": {
+      "accuracy": 0.6790578887627696,
+      "correct": 2393,
+      "loss": 0.6117613911628723,
+      "n": 3524
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.6793416572077186,
+        "correct": 2394,
+        "loss": 0.6129470467567444,
+        "n": 3524
+      },
+      "best_epoch": 1,
+      "config": "99757f418f0c163f86038ff0cf2ab4ee9c1f7d192a438b7ebf20a712e81fc756",
+      "data": {
+        "TEST": "070529a75e0c8c94d9c7e48a145ad441012d09dcd94e4c8da0cba537248dccd4",
+        "TRAIN": "afaed1f9f315f71369c591ac8ae7981c7424eaec639ee620fd91a9b26cf19499"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 11,
+      "frozen_state": "839e0f516e36135919c854c62026296f90ac7af8aa666c88105cb94e945a931d",
+      "graph": "c6d96ffa3faa48cd60e0baf49d8729e3d105c93335cbf0b892a73cc8cc767cec",
+      "initial": "e40ba887f870000259c9456bc124df086a73614b33573e7050ebe8dff5544a65",
+      "kind": "linoss_im",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 1145541,
+      "parent_best_epoch": 3,
+      "parent_checkpoint": "f25cf0fbab18f6bb840f225fb76d0a0a50076e72b6f8126e47b747762e375d8d",
+      "protocol": "303-271matched-r32-27",
+      "seed": 0,
+      "sha256": "fa2dff329cfd2a9a8ea327716d184d8dd84417ee4fd8063c8e16ad8fc68ec382",
+      "source": "24a19fc10a11c4b212a8520ddf43f5047d9674ba0c455e28723de8070ea3d7cd",
+      "trainable": 1072061,
+      "training_flow": 0,
+      "whole_init": "77af487425d5f0adc278c62bfc25a01e4d5068bb853527e8e5b2efa375b8cbbc"
+    },
+    "seed": 0
+  },
+  {
+    "core": "lrc_real",
+    "dataset": "FaceDetection",
+    "dense_trainable": 1809341,
+    "fixed": 73,
+    "frozen271": {
+      "accuracy": 0.5885357548240636,
+      "correct": 2074,
+      "loss": 0.6882953643798828,
+      "n": 3524
+    },
+    "groups": 3,
+    "harmed": 93,
+    "pure": {
+      "accuracy": 0.5831441543700341,
+      "correct": 2055,
+      "loss": 0.6875008344650269,
+      "n": 3524
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.5828603859250852,
+        "correct": 2054,
+        "loss": 0.6917888522148132,
+        "n": 3524
+      },
+      "best_epoch": 2,
+      "config": "30fd4bbc7852bbcf451db1c83dd4c2965d950e50730850ace774e4569f05d120",
+      "data": {
+        "TEST": "070529a75e0c8c94d9c7e48a145ad441012d09dcd94e4c8da0cba537248dccd4",
+        "TRAIN": "afaed1f9f315f71369c591ac8ae7981c7424eaec639ee620fd91a9b26cf19499"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 12,
+      "frozen_state": "c18c15bbb73fff60dd9e3d04792eb0195e08375b4a14c8f477c418c782d68e85",
+      "graph": "c6d96ffa3faa48cd60e0baf49d8729e3d105c93335cbf0b892a73cc8cc767cec",
+      "initial": "a8d1b91a3824728ed5aa1cd48e39c2eec20f86cb7f6c6bcd5b2a42fc0c707718",
+      "kind": "lrc_real",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 1162949,
+      "parent_best_epoch": 13,
+      "parent_checkpoint": "8f402623ba4bd6d9c61fc7a871d0a14cfff05ffaabe9a29b34c18a52c9bd513c",
+      "protocol": "303-271matched-r32-27",
+      "seed": 0,
+      "sha256": "44c0e929db13ebcc7d49437a533797630fc7006e08d1a72f8266441d6f58a186",
+      "source": "6b8b68e1e4b6423b9bd0c6f201211010917d09ef60fff2588bd9f2844755b93d",
+      "trainable": 1072061,
+      "training_flow": 0,
+      "whole_init": "dce2cdd0bdd0c45ed3a5a4d448a2daa4e01483d7a42fc04e5bcbb33555db7180"
+    },
+    "seed": 0
+  },
+  {
+    "core": "lru",
+    "dataset": "FaceDetection",
+    "dense_trainable": 1809341,
+    "fixed": 175,
+    "frozen271": {
+      "accuracy": 0.6807604994324631,
+      "correct": 2399,
+      "loss": 0.6283899545669556,
+      "n": 3524
+    },
+    "groups": 3,
+    "harmed": 151,
+    "pure": {
+      "accuracy": 0.6756526674233825,
+      "correct": 2381,
+      "loss": 0.6457584500312805,
+      "n": 3524
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.6875709421112373,
+        "correct": 2423,
+        "loss": 0.6218984723091125,
+        "n": 3524
+      },
+      "best_epoch": 1,
+      "config": "92f61629f59db4c5ca342173f517244dbb19b509a961eb0fd6fa3214e1b496c4",
+      "data": {
+        "TEST": "070529a75e0c8c94d9c7e48a145ad441012d09dcd94e4c8da0cba537248dccd4",
+        "TRAIN": "afaed1f9f315f71369c591ac8ae7981c7424eaec639ee620fd91a9b26cf19499"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 11,
+      "frozen_state": "5da228236d64e4f1a1fb2a4f8a605b3ecb4ef8881db0619facd68455a78d8254",
+      "graph": "c6d96ffa3faa48cd60e0baf49d8729e3d105c93335cbf0b892a73cc8cc767cec",
+      "initial": "2c04e76ec16549154ca43f63a93a1dadad444e905f9876fee2c1bb52b02c3b64",
+      "kind": "lru",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 1194949,
+      "parent_best_epoch": 6,
+      "parent_checkpoint": "7c7cb7181ea3b6538e85d023c15d1ee6690776fc37d906b5148378e6adf0730c",
+      "protocol": "303-271matched-r32-27",
+      "seed": 0,
+      "sha256": "435181da792597bce3ea6ac27cb0ac50b83fff69e40f7aff81c62f1773308e8b",
+      "source": "5b9efa44fc583a84b736a8b4af0180f22a58583e9d6069c8c714c3a0f36121d8",
+      "trainable": 1072061,
+      "training_flow": 0,
+      "whole_init": "a2391b6b04211c426905c0d80d9fc946c1ab52cccc37e381716159271a582e5f"
+    },
+    "seed": 0
+  },
+  {
+    "core": "mamba2",
+    "dataset": "FaceDetection",
+    "dense_trainable": 1809341,
+    "fixed": 255,
+    "frozen271": {
+      "accuracy": 0.6654370034052214,
+      "correct": 2345,
+      "loss": 0.721788763999939,
+      "n": 3524
+    },
+    "groups": 3,
+    "harmed": 264,
+    "pure": {
+      "accuracy": 0.6549375709421112,
+      "correct": 2308,
+      "loss": 0.7321839928627014,
+      "n": 3524
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.662883087400681,
+        "correct": 2336,
+        "loss": 0.7313763499259949,
+        "n": 3524
+      },
+      "best_epoch": 7,
+      "config": "93db908c2319f1c85a3f60b07fda4ade69e7315bd742d125f34794c7af0c3efe",
+      "data": {
+        "TEST": "070529a75e0c8c94d9c7e48a145ad441012d09dcd94e4c8da0cba537248dccd4",
+        "TRAIN": "afaed1f9f315f71369c591ac8ae7981c7424eaec639ee620fd91a9b26cf19499"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 17,
+      "frozen_state": "cf64360f83403be6bd440967de61e768f65fee5a887381a1bfd827953d3cb1a3",
+      "graph": "c6d96ffa3faa48cd60e0baf49d8729e3d105c93335cbf0b892a73cc8cc767cec",
+      "initial": "08c21a69df5ea6be5c14541c3c0ddc78e9f30e44e8770d67e563533034b47bac",
+      "kind": "mamba2",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 1246813,
+      "parent_best_epoch": 4,
+      "parent_checkpoint": "ff7bf88620caa77dc1d595c21a2ca33e751ed2fa8d90d2c6e59c80d0ce294476",
+      "protocol": "303-271matched-r32-27",
+      "seed": 0,
+      "sha256": "a527ba4b6a7e75e7223bc47bd5a26fc030068e762a3993f72957ccb040296a6b",
+      "source": "ca14f79434b41cad4a990587208417c902baca3cbe2fbff61329f74aef4d675e",
+      "trainable": 1072061,
+      "training_flow": 0,
+      "whole_init": "5fbb663f75d304f9375a7d6fd76830b830eb8189f8b346b34af6fc0ba64b0f1c"
+    },
+    "seed": 0
+  },
+  {
+    "core": "mamba3",
+    "dataset": "FaceDetection",
+    "dense_trainable": 1809341,
+    "fixed": 292,
+    "frozen271": {
+      "accuracy": 0.6543700340522134,
+      "correct": 2306,
+      "loss": 0.6895791888237,
+      "n": 3524
+    },
+    "groups": 3,
+    "harmed": 266,
+    "pure": {
+      "accuracy": 0.6540862656072645,
+      "correct": 2305,
+      "loss": 0.7065421342849731,
+      "n": 3524
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.6617480136208853,
+        "correct": 2332,
+        "loss": 0.7118791341781616,
+        "n": 3524
+      },
+      "best_epoch": 10,
+      "config": "d8c2d11ace95cbd57aa41c2ef6c5f16e387268f7dd1a07dba98e8e9100d45c8d",
+      "data": {
+        "TEST": "070529a75e0c8c94d9c7e48a145ad441012d09dcd94e4c8da0cba537248dccd4",
+        "TRAIN": "afaed1f9f315f71369c591ac8ae7981c7424eaec639ee620fd91a9b26cf19499"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 20,
+      "frozen_state": "d9cc77519bd8e693db4e8dc0074f298ec79e17d3dde13f4c3bb2cb7007c2b382",
+      "graph": "c6d96ffa3faa48cd60e0baf49d8729e3d105c93335cbf0b892a73cc8cc767cec",
+      "initial": "33cc25a0d7d694257d805c5870d3372680597dba8e8fb12a262a249de5080960",
+      "kind": "mamba3",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 1249877,
+      "parent_best_epoch": 4,
+      "parent_checkpoint": "f76e2574706903925201dfd39f580ede930fef6987f8550ade24beb8e52c07ad",
+      "protocol": "303-271matched-r32-27",
+      "seed": 0,
+      "sha256": "0b5e07bf65958b1f878752e357f19f91295e09b08beb24eee2e1d96e5541cd49",
+      "source": "6fc989003a396f6d9626e12c4d815e8d54f99c6eb77db8569e93d7edec939c4c",
+      "trainable": 1072061,
+      "training_flow": 0,
+      "whole_init": "728129ec1f6aac73f1cff8520fd3b4bba99b92661bce154e1da4b6296e49155a"
+    },
+    "seed": 0
+  },
+  {
+    "core": "linoss_im",
+    "dataset": "FaceDetection",
+    "dense_trainable": 1809341,
+    "fixed": 171,
+    "frozen271": {
+      "accuracy": 0.6821793416572077,
+      "correct": 2404,
+      "loss": 0.6594077944755554,
+      "n": 3524
+    },
+    "groups": 3,
+    "harmed": 178,
+    "pure": {
+      "accuracy": 0.6728149829738933,
+      "correct": 2371,
+      "loss": 0.6426270604133606,
+      "n": 3524
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.6801929625425652,
+        "correct": 2397,
+        "loss": 0.6436266899108887,
+        "n": 3524
+      },
+      "best_epoch": 1,
+      "config": "04282d3766f7f5fcbb742de8e6a433f5b50423bf4cd93951b183b727e26a4bd7",
+      "data": {
+        "TEST": "070529a75e0c8c94d9c7e48a145ad441012d09dcd94e4c8da0cba537248dccd4",
+        "TRAIN": "afaed1f9f315f71369c591ac8ae7981c7424eaec639ee620fd91a9b26cf19499"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 11,
+      "frozen_state": "464f4f0e5ea905d04dec5ae147bfd7136e13baad021798348b7ff86189dd52c0",
+      "graph": "c6d96ffa3faa48cd60e0baf49d8729e3d105c93335cbf0b892a73cc8cc767cec",
+      "initial": "7ef6a705909d550c806e3c4a1a20779b277d8fdebff8347587f2ee82640b8648",
+      "kind": "linoss_im",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 1145541,
+      "parent_best_epoch": 6,
+      "parent_checkpoint": "b0d4c54218fd4d5c45095ccc213388af3ad32002cbdbb6228f9ef99cb51cf026",
+      "protocol": "303-271matched-r32-27",
+      "seed": 1,
+      "sha256": "78649aed66f74fa3d6c7499d6683daaa44909ab97e8ea7a99bba6c73c6384af2",
+      "source": "17e172b17c449306b3baf196d4d7716ac27881f34ec5bec644f3995b1e6c55ea",
+      "trainable": 1072061,
+      "training_flow": 1,
+      "whole_init": "b69a17592c9ab10184e353f078c36db292ed89e7092ea7002310e75837fef365"
+    },
+    "seed": 1
+  },
+  {
+    "core": "lrc_real",
+    "dataset": "FaceDetection",
+    "dense_trainable": 1809341,
+    "fixed": 148,
+    "frozen271": {
+      "accuracy": 0.6041430192962542,
+      "correct": 2129,
+      "loss": 0.8916202187538147,
+      "n": 3524
+    },
+    "groups": 3,
+    "harmed": 161,
+    "pure": {
+      "accuracy": 0.5967650397275823,
+      "correct": 2103,
+      "loss": 0.9201240539550781,
+      "n": 3524
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.6004540295119183,
+        "correct": 2116,
+        "loss": 0.8617256879806519,
+        "n": 3524
+      },
+      "best_epoch": 2,
+      "config": "2bae33b3d03e22fee417d7fa7810a18f20d1bc87a9adc41bfe5d5bb25a360c36",
+      "data": {
+        "TEST": "070529a75e0c8c94d9c7e48a145ad441012d09dcd94e4c8da0cba537248dccd4",
+        "TRAIN": "afaed1f9f315f71369c591ac8ae7981c7424eaec639ee620fd91a9b26cf19499"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 12,
+      "frozen_state": "9009a399b00d123617a5573b65babfc67e2c96fbbe0b0ed0646dbdc471d21975",
+      "graph": "c6d96ffa3faa48cd60e0baf49d8729e3d105c93335cbf0b892a73cc8cc767cec",
+      "initial": "407a4c81a945a2df688d00a8224228e18a0cd12aa2f63a20f5346cbe9322333c",
+      "kind": "lrc_real",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 1162949,
+      "parent_best_epoch": 21,
+      "parent_checkpoint": "096deb4dfa39d8970f8423573fd108262f7e366ac2907d512a9a8f2b3e973832",
+      "protocol": "303-271matched-r32-27",
+      "seed": 1,
+      "sha256": "d249dd01c4d426c16904e9b8ae75f2132affc6c9fe7bf8ad54309c7455f7edcb",
+      "source": "61a3858ad125c364844d7555ad96196041e628743f896a221ed62fb90bf04ffb",
+      "trainable": 1072061,
+      "training_flow": 1,
+      "whole_init": "487720f538d73a177d68c222035295ea76febe189724dc5d837e114ed4f35419"
+    },
+    "seed": 1
+  },
+  {
+    "core": "lru",
+    "dataset": "FaceDetection",
+    "dense_trainable": 1809341,
+    "fixed": 129,
+    "frozen271": {
+      "accuracy": 0.6685584562996595,
+      "correct": 2356,
+      "loss": 0.7408297657966614,
+      "n": 3524
+    },
+    "groups": 3,
+    "harmed": 109,
+    "pure": {
+      "accuracy": 0.666572077185017,
+      "correct": 2349,
+      "loss": 0.7497258186340332,
+      "n": 3524
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.674233825198638,
+        "correct": 2376,
+        "loss": 0.7369226813316345,
+        "n": 3524
+      },
+      "best_epoch": 1,
+      "config": "ba0589914e955dcd2d436fe18a10888d8a6e241925029add4c168df4dab6d421",
+      "data": {
+        "TEST": "070529a75e0c8c94d9c7e48a145ad441012d09dcd94e4c8da0cba537248dccd4",
+        "TRAIN": "afaed1f9f315f71369c591ac8ae7981c7424eaec639ee620fd91a9b26cf19499"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 11,
+      "frozen_state": "e47596098469915a7771d9df877b35a12e5a7410a319481af7bcd7f115c8553a",
+      "graph": "c6d96ffa3faa48cd60e0baf49d8729e3d105c93335cbf0b892a73cc8cc767cec",
+      "initial": "e365c6731dfae671b88b9aa0b7d17f9ce4a85b7d84aba399ce9759054db6c673",
+      "kind": "lru",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 1194949,
+      "parent_best_epoch": 9,
+      "parent_checkpoint": "2990bc388ff499c8c16393db90c27c9f959d7bd852c8369913472ab9cdeea3d1",
+      "protocol": "303-271matched-r32-27",
+      "seed": 1,
+      "sha256": "9ae3f4420e16c21e3b98b802bdd5158eee9bb4050a6d6547d327170f4f2bd731",
+      "source": "7aa39be5826285b71d828ed591b6d3cdc2624a6482fec36e1c9266ce873e6a0c",
+      "trainable": 1072061,
+      "training_flow": 1,
+      "whole_init": "d1bbffd5c741d29c3d08d808916128880a5eccc131dc26c4cddf04311574b420"
+    },
+    "seed": 1
+  },
+  {
+    "core": "mamba2",
+    "dataset": "FaceDetection",
+    "dense_trainable": 1809341,
+    "fixed": 179,
+    "frozen271": {
+      "accuracy": 0.6719636776390465,
+      "correct": 2368,
+      "loss": 0.6260765790939331,
+      "n": 3524
+    },
+    "groups": 3,
+    "harmed": 164,
+    "pure": {
+      "accuracy": 0.662883087400681,
+      "correct": 2336,
+      "loss": 0.6381033658981323,
+      "n": 3524
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.6762202043132803,
+        "correct": 2383,
+        "loss": 0.6210696697235107,
+        "n": 3524
+      },
+      "best_epoch": 1,
+      "config": "c1b5bba4e7852b852f80bbf11b7a4f5befec46feb2d8f1746f28121ab022e77d",
+      "data": {
+        "TEST": "070529a75e0c8c94d9c7e48a145ad441012d09dcd94e4c8da0cba537248dccd4",
+        "TRAIN": "afaed1f9f315f71369c591ac8ae7981c7424eaec639ee620fd91a9b26cf19499"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 11,
+      "frozen_state": "b83b795e6b1863d1df4d9e0eb139a59768156e37ee87fd59ef63f4d458882ce8",
+      "graph": "c6d96ffa3faa48cd60e0baf49d8729e3d105c93335cbf0b892a73cc8cc767cec",
+      "initial": "fac13b5248f26af07b0dd11f29dfd1332c2fd8c20957175fae38ca67391697ea",
+      "kind": "mamba2",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 1246813,
+      "parent_best_epoch": 2,
+      "parent_checkpoint": "785008f8c8ad81ee14098d7047ffec70d9cff34168a0da2ae07d018fbb85098c",
+      "protocol": "303-271matched-r32-27",
+      "seed": 1,
+      "sha256": "a47c60d5c96faa4fad7d3ebd898e4bddeb38168c016e505c66170f4d80656ae4",
+      "source": "497d3b2dd7fe0486c27070e0f49513e9827e3dec2485d1fcb4af22ec842e8e7b",
+      "trainable": 1072061,
+      "training_flow": 1,
+      "whole_init": "cd88df0a3a4694c322d8c6fe38b6a2fb131b0eeab0d0b83ecf92f251924cb976"
+    },
+    "seed": 1
+  },
+  {
+    "core": "mamba3",
+    "dataset": "FaceDetection",
+    "dense_trainable": 1809341,
+    "fixed": 186,
+    "frozen271": {
+      "accuracy": 0.6634506242905789,
+      "correct": 2338,
+      "loss": 0.6643725633621216,
+      "n": 3524
+    },
+    "groups": 3,
+    "harmed": 160,
+    "pure": {
+      "accuracy": 0.6625993189557321,
+      "correct": 2335,
+      "loss": 0.6663330793380737,
+      "n": 3524
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.6708286038592508,
+        "correct": 2364,
+        "loss": 0.6635437607765198,
+        "n": 3524
+      },
+      "best_epoch": 3,
+      "config": "7bdf8ceadf940eda362513911da5af0d30caa0dd9c32762d1bc8565bf54136a3",
+      "data": {
+        "TEST": "070529a75e0c8c94d9c7e48a145ad441012d09dcd94e4c8da0cba537248dccd4",
+        "TRAIN": "afaed1f9f315f71369c591ac8ae7981c7424eaec639ee620fd91a9b26cf19499"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 13,
+      "frozen_state": "b34fcad49fbdf7ab8869095864ddc374dec1052dbe3c39337f830d4996b2bb4c",
+      "graph": "c6d96ffa3faa48cd60e0baf49d8729e3d105c93335cbf0b892a73cc8cc767cec",
+      "initial": "a714f28e9e8d37f112a10206b81b6980da6f236f6d5cecb52fccd3184cd89be8",
+      "kind": "mamba3",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 1249877,
+      "parent_best_epoch": 3,
+      "parent_checkpoint": "60dcf271865ba4cd9dceafb0149c0f9d49dfd604e0a9171d5e17aefaacdbfb3c",
+      "protocol": "303-271matched-r32-27",
+      "seed": 1,
+      "sha256": "82ee279134c94794542d91d5bc41a94c80fb2e8ab4210a2b40831b8e709d8dd9",
+      "source": "deaeacb2b4ec7028419f51be55ff47c378169601c92d6f89bc77ad8f05950369",
+      "trainable": 1072061,
+      "training_flow": 1,
+      "whole_init": "7ba3db7f90f290729e93ef116e86b3107a7e330ac8d9c1fa352e984a5159cc98"
+    },
+    "seed": 1
+  },
+  {
+    "core": "linoss_im",
+    "dataset": "FaceDetection",
+    "dense_trainable": 1809341,
+    "fixed": 149,
+    "frozen271": {
+      "accuracy": 0.6745175936435869,
+      "correct": 2377,
+      "loss": 0.6472207307815552,
+      "n": 3524
+    },
+    "groups": 3,
+    "harmed": 113,
+    "pure": {
+      "accuracy": 0.6813280363223609,
+      "correct": 2401,
+      "loss": 0.6435778737068176,
+      "n": 3524
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.684733257661748,
+        "correct": 2413,
+        "loss": 0.6386767029762268,
+        "n": 3524
+      },
+      "best_epoch": 2,
+      "config": "f39893e0d540bb070423939343a682829bc077cb66c7c375fea93151743a99dc",
+      "data": {
+        "TEST": "070529a75e0c8c94d9c7e48a145ad441012d09dcd94e4c8da0cba537248dccd4",
+        "TRAIN": "afaed1f9f315f71369c591ac8ae7981c7424eaec639ee620fd91a9b26cf19499"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 12,
+      "frozen_state": "653c1c36f04b476f5765b93c61be1b8d4973ff0a5d56b64b0ed8ae599253a1b0",
+      "graph": "c6d96ffa3faa48cd60e0baf49d8729e3d105c93335cbf0b892a73cc8cc767cec",
+      "initial": "f91a6faebedaeacbec7c22c5714b24c66c347a0462fa4a642130573e0e7bb263",
+      "kind": "linoss_im",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 1145541,
+      "parent_best_epoch": 5,
+      "parent_checkpoint": "ed981519b75016fe1460f524eda63d7f63acd2bde5ea1c2e8ad470ec1cd84c35",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2,
+      "sha256": "a89bc1237529dd24cedec6a1c033f96eff2aa48c88bc6d77f7ca2b4576df0a60",
+      "source": "0727d9b9d33a8a0d1b74d2a7bc431b57fe1bcd3a9e8248636c9ffb254cb6b562",
+      "trainable": 1072061,
+      "training_flow": 2,
+      "whole_init": "05683d20abedaebc398fe72240bca61e8b49da6be914952626e92d1eb9f12238"
+    },
+    "seed": 2
+  },
+  {
+    "core": "lrc_real",
+    "dataset": "FaceDetection",
+    "dense_trainable": 1809341,
+    "fixed": 124,
+    "frozen271": {
+      "accuracy": 0.5891032917139614,
+      "correct": 2076,
+      "loss": 0.6935111284255981,
+      "n": 3524
+    },
+    "groups": 3,
+    "harmed": 122,
+    "pure": {
+      "accuracy": 0.5865493757094211,
+      "correct": 2067,
+      "loss": 0.6926405429840088,
+      "n": 3524
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.5896708286038592,
+        "correct": 2078,
+        "loss": 0.6948849558830261,
+        "n": 3524
+      },
+      "best_epoch": 4,
+      "config": "750be1b88da61c2083cbe60437e06bf16571bf2896aacdb8f9ad27f36d054e0d",
+      "data": {
+        "TEST": "070529a75e0c8c94d9c7e48a145ad441012d09dcd94e4c8da0cba537248dccd4",
+        "TRAIN": "afaed1f9f315f71369c591ac8ae7981c7424eaec639ee620fd91a9b26cf19499"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 14,
+      "frozen_state": "d0de937bc0b4c233de675430e9c0198fa7ed38508efd2c3249232f9a3f4c4f37",
+      "graph": "c6d96ffa3faa48cd60e0baf49d8729e3d105c93335cbf0b892a73cc8cc767cec",
+      "initial": "2a250ba71c9f261c37c3b6bc1b99a82c3526b39d525b9aea965edead342ac61d",
+      "kind": "lrc_real",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 1162949,
+      "parent_best_epoch": 13,
+      "parent_checkpoint": "f62ed6ed2f28844a2f1e6950f9f67b266a482199149e195ff7f2ee7da5d15a15",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2,
+      "sha256": "2cd5b4d3d760f748de8603a3960daa823ce10476583ad9cde547a7f4ae23a068",
+      "source": "71ed2a815a7dceb9e5baa899625f542133a3b1f363e81d71a44801f475b526e2",
+      "trainable": 1072061,
+      "training_flow": 2,
+      "whole_init": "002428d81a0c513bd59cbe6018b0bf7bc462300b581bcf6450d99fb0abfc87bc"
+    },
+    "seed": 2
+  },
+  {
+    "core": "lru",
+    "dataset": "FaceDetection",
+    "dense_trainable": 1809341,
+    "fixed": 124,
+    "frozen271": {
+      "accuracy": 0.6762202043132803,
+      "correct": 2383,
+      "loss": 0.6412780284881592,
+      "n": 3524
+    },
+    "groups": 3,
+    "harmed": 150,
+    "pure": {
+      "accuracy": 0.6759364358683314,
+      "correct": 2382,
+      "loss": 0.6471213698387146,
+      "n": 3524
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.6688422247446084,
+        "correct": 2357,
+        "loss": 0.6453685760498047,
+        "n": 3524
+      },
+      "best_epoch": 1,
+      "config": "b4c2513a40c686c8b1612fc96df641512c8b0c1dc9bf5f3f7871d9d43a6dbe1d",
+      "data": {
+        "TEST": "070529a75e0c8c94d9c7e48a145ad441012d09dcd94e4c8da0cba537248dccd4",
+        "TRAIN": "afaed1f9f315f71369c591ac8ae7981c7424eaec639ee620fd91a9b26cf19499"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 11,
+      "frozen_state": "08bb813eef8818ef683fa98b141e354b47765d745cbb80d1bd243ab0368083b8",
+      "graph": "c6d96ffa3faa48cd60e0baf49d8729e3d105c93335cbf0b892a73cc8cc767cec",
+      "initial": "c8340ceefbb8e3825f0568ffd569497d5ddddf2c923c390379fe5d012170a109",
+      "kind": "lru",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 1194949,
+      "parent_best_epoch": 4,
+      "parent_checkpoint": "aced8bd6da745a240915b387130821beddd097445497916935c78985e08fd9ea",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2,
+      "sha256": "8a0aca964c9322f7f2d5c5abd67d09f4b33f65b3fba687efcd0b7961d0e4bf15",
+      "source": "b8d1e7a9bc815df10973d8e1f9773017e08893b8da897a40d18a12612cff7015",
+      "trainable": 1072061,
+      "training_flow": 2,
+      "whole_init": "5201994ddcdde718ff7a15b23dc3621085b3049d85222527a864856d64e37add"
+    },
+    "seed": 2
+  },
+  {
+    "core": "mamba2",
+    "dataset": "FaceDetection",
+    "dense_trainable": 1809341,
+    "fixed": 232,
+    "frozen271": {
+      "accuracy": 0.6608967082860386,
+      "correct": 2329,
+      "loss": 0.6420065760612488,
+      "n": 3524
+    },
+    "groups": 3,
+    "harmed": 221,
+    "pure": {
+      "accuracy": 0.6552213393870602,
+      "correct": 2309,
+      "loss": 0.6533936262130737,
+      "n": 3524
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.6640181611804767,
+        "correct": 2340,
+        "loss": 0.6381192207336426,
+        "n": 3524
+      },
+      "best_epoch": 3,
+      "config": "3e445da14470cd99ce8fc9a42bb8fe8da2046b98dd97938ab0cd4e49136bcd4f",
+      "data": {
+        "TEST": "070529a75e0c8c94d9c7e48a145ad441012d09dcd94e4c8da0cba537248dccd4",
+        "TRAIN": "afaed1f9f315f71369c591ac8ae7981c7424eaec639ee620fd91a9b26cf19499"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 13,
+      "frozen_state": "1ab96492e5a2bf416bb9186a854ec068802724363f251bac0e3576f9784dffd5",
+      "graph": "c6d96ffa3faa48cd60e0baf49d8729e3d105c93335cbf0b892a73cc8cc767cec",
+      "initial": "b1217648e34f3582febcbba5d0123bfbfe2862fbf0e91b24dcb84defccb9fc78",
+      "kind": "mamba2",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 1246813,
+      "parent_best_epoch": 2,
+      "parent_checkpoint": "ce49a5dc0e6ccd2b83c245e09174354bacc23f8d19b64be9b5c16da1b99f7aa1",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2,
+      "sha256": "8f71dd321817e575a9fff7486b43939521f180aec18d14c18c5e1b6de96f7c34",
+      "source": "2f27502eafd740b83812f9256d8332939a4f8b68cce595f30dfd74261ed282d7",
+      "trainable": 1072061,
+      "training_flow": 2,
+      "whole_init": "9937db2a36615d1b4699c82d0325824adb776d0516849bde690797d0eb224e42"
+    },
+    "seed": 2
+  },
+  {
+    "core": "mamba3",
+    "dataset": "FaceDetection",
+    "dense_trainable": 1809341,
+    "fixed": 145,
+    "frozen271": {
+      "accuracy": 0.6503972758229285,
+      "correct": 2292,
+      "loss": 0.8378440141677856,
+      "n": 3524
+    },
+    "groups": 3,
+    "harmed": 140,
+    "pure": {
+      "accuracy": 0.6501135073779796,
+      "correct": 2291,
+      "loss": 0.8189833760261536,
+      "n": 3524
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.6518161180476731,
+        "correct": 2297,
+        "loss": 0.8324475884437561,
+        "n": 3524
+      },
+      "best_epoch": 1,
+      "config": "b35fbe8929077369864a04c2f18587329ae5806190d8a4ba78d3447f4b3f4dde",
+      "data": {
+        "TEST": "070529a75e0c8c94d9c7e48a145ad441012d09dcd94e4c8da0cba537248dccd4",
+        "TRAIN": "afaed1f9f315f71369c591ac8ae7981c7424eaec639ee620fd91a9b26cf19499"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 11,
+      "frozen_state": "649c66857d50d4d9973b9f4d380d5acadf3815a6040ce9e2d7e33c192428c0d5",
+      "graph": "c6d96ffa3faa48cd60e0baf49d8729e3d105c93335cbf0b892a73cc8cc767cec",
+      "initial": "7790b57094a4c84b7c9d468cdb5d9aa4fa4059b0d8b66ccadc385b09527f269a",
+      "kind": "mamba3",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 1249877,
+      "parent_best_epoch": 6,
+      "parent_checkpoint": "2fe802b09462ba9a7de5e87b81ea1ea534818ca754e8567dd4d485bd50c2d6fe",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2,
+      "sha256": "8718676bb7c8fe2397a23aa91a158dab37bc6ccf32fcdf7c5e909be80b9e313b",
+      "source": "cd65f9be43196d7baf7ff6d5319a85dcb162a396981062fa466197f3070fde74",
+      "trainable": 1072061,
+      "training_flow": 2,
+      "whole_init": "80c0bf79288794c465d513ce723fc68e38d1da5094db150056811691c2db1f5b"
+    },
+    "seed": 2
+  },
+  {
+    "core": "linoss_im",
+    "dataset": "FaceDetection",
+    "dense_trainable": 1809341,
+    "fixed": 176,
+    "frozen271": {
+      "accuracy": 0.6784903518728718,
+      "correct": 2391,
+      "loss": 0.6387185454368591,
+      "n": 3524
+    },
+    "groups": 3,
+    "harmed": 176,
+    "pure": {
+      "accuracy": 0.673950056753689,
+      "correct": 2375,
+      "loss": 0.6357091665267944,
+      "n": 3524
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.6784903518728718,
+        "correct": 2391,
+        "loss": 0.6391976475715637,
+        "n": 3524
+      },
+      "best_epoch": 3,
+      "config": "43fe65ffb316611ce92d95d82f588d4538c249c6d44ac083535b9342024f5e61",
+      "data": {
+        "TEST": "070529a75e0c8c94d9c7e48a145ad441012d09dcd94e4c8da0cba537248dccd4",
+        "TRAIN": "afaed1f9f315f71369c591ac8ae7981c7424eaec639ee620fd91a9b26cf19499"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 13,
+      "frozen_state": "25853cbcd66747da237c7cbe9f0d972e9b3803d1080dfa55a423b5c4e66ae47d",
+      "graph": "c6d96ffa3faa48cd60e0baf49d8729e3d105c93335cbf0b892a73cc8cc767cec",
+      "initial": "98c8b39390fd4906051de81e26462aac5faad7b5bcbb736410a32c293f224d4e",
+      "kind": "linoss_im",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 1145541,
+      "parent_best_epoch": 4,
+      "parent_checkpoint": "dbdec94658f5502a6ea634415d3dc275c87fdfb8cc03aa2312ede6fe54b9ad8f",
+      "protocol": "303-271matched-r32-27",
+      "seed": 42,
+      "sha256": "ee3b533ea76a1614a21db3b8bb37844ba464004781294dc5e340ecca4599bb97",
+      "source": "c60a8ede17abc978ca4a0b6cba66d9b532216a68d8249f23928161e99cbfdc23",
+      "trainable": 1072061,
+      "training_flow": 42,
+      "whole_init": "83873aa0da0b2c8c2b9cc99b3a8ca885df0ecaf81a696cc64b6e2dac1d9a9be1"
+    },
+    "seed": 42
+  },
+  {
+    "core": "lrc_real",
+    "dataset": "FaceDetection",
+    "dense_trainable": 1809341,
+    "fixed": 148,
+    "frozen271": {
+      "accuracy": 0.5930760499432464,
+      "correct": 2090,
+      "loss": 0.6871769428253174,
+      "n": 3524
+    },
+    "groups": 3,
+    "harmed": 147,
+    "pure": {
+      "accuracy": 0.5919409761634506,
+      "correct": 2086,
+      "loss": 0.6808254718780518,
+      "n": 3524
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.5933598183881952,
+        "correct": 2091,
+        "loss": 0.6819815635681152,
+        "n": 3524
+      },
+      "best_epoch": 1,
+      "config": "0ba1f4b0438d1f344654249036b874af8cffd1f8d42ffec302dfaea2ad71e8ce",
+      "data": {
+        "TEST": "070529a75e0c8c94d9c7e48a145ad441012d09dcd94e4c8da0cba537248dccd4",
+        "TRAIN": "afaed1f9f315f71369c591ac8ae7981c7424eaec639ee620fd91a9b26cf19499"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 11,
+      "frozen_state": "d56352ab460497767710eb3d736374707b7e1e0ff826759aff7f7f6cddec4257",
+      "graph": "c6d96ffa3faa48cd60e0baf49d8729e3d105c93335cbf0b892a73cc8cc767cec",
+      "initial": "9c370cdc7d5a81b4db9fe7e4abe0ff112ff48380ed1b882afabf4905295f6633",
+      "kind": "lrc_real",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 1162949,
+      "parent_best_epoch": 12,
+      "parent_checkpoint": "d609c97606f667a2fb9a332609ae5a4e8f35ee11d4f801d263fa7121f17ce30a",
+      "protocol": "303-271matched-r32-27",
+      "seed": 42,
+      "sha256": "c5cdd72e83124c3783b838ef8e1396beecfee0435582b9b2f84b5d4f7b20a6f2",
+      "source": "a7cebb30664e591cf411870bc20c4083e61e6ed8b47e371146379c6e803f59a2",
+      "trainable": 1072061,
+      "training_flow": 42,
+      "whole_init": "a66eabcc0fc92bb5446743dd4a472d066ddf51fe9cad2fcb7b06cd8803edc33f"
+    },
+    "seed": 42
+  },
+  {
+    "core": "lru",
+    "dataset": "FaceDetection",
+    "dense_trainable": 1809341,
+    "fixed": 244,
+    "frozen271": {
+      "accuracy": 0.673950056753689,
+      "correct": 2375,
+      "loss": 0.7470303773880005,
+      "n": 3524
+    },
+    "groups": 3,
+    "harmed": 222,
+    "pure": {
+      "accuracy": 0.6716799091940976,
+      "correct": 2367,
+      "loss": 0.7622350454330444,
+      "n": 3524
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.6801929625425652,
+        "correct": 2397,
+        "loss": 0.770496129989624,
+        "n": 3524
+      },
+      "best_epoch": 7,
+      "config": "df2372392e084b3fb5d20d3a1a894d50a08aef11f83dab128aa4bdc11950cc59",
+      "data": {
+        "TEST": "070529a75e0c8c94d9c7e48a145ad441012d09dcd94e4c8da0cba537248dccd4",
+        "TRAIN": "afaed1f9f315f71369c591ac8ae7981c7424eaec639ee620fd91a9b26cf19499"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 17,
+      "frozen_state": "5ead62dd133751db539c91a4eeb491d222fc0040ba27726b578e1f7c537a55ee",
+      "graph": "c6d96ffa3faa48cd60e0baf49d8729e3d105c93335cbf0b892a73cc8cc767cec",
+      "initial": "a4a766c9ffba55613694af726c64f9cc9fe8f4dd698b4e64163ebdb2e263aa2d",
+      "kind": "lru",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 1194949,
+      "parent_best_epoch": 10,
+      "parent_checkpoint": "af54baa24ccda140af2cc685cd6838e517414bfd12373f0e52f753964fbcac2b",
+      "protocol": "303-271matched-r32-27",
+      "seed": 42,
+      "sha256": "cf1875454653deb9774f9b3fbc53912f7d93197af3f09ffe965aedd85ccb7ca1",
+      "source": "db9ce2d4b84a64f6c7e06b78c56496b02e54390a0af4dcb536842ccafd50adba",
+      "trainable": 1072061,
+      "training_flow": 42,
+      "whole_init": "9bf2a24029a5e7e6efa4cbd1b831ed8815c61875b6e01509f94caf68caf7bc4c"
+    },
+    "seed": 42
+  },
+  {
+    "core": "mamba2",
+    "dataset": "FaceDetection",
+    "dense_trainable": 1809341,
+    "fixed": 225,
+    "frozen271": {
+      "accuracy": 0.6730987514188422,
+      "correct": 2372,
+      "loss": 0.6363165378570557,
+      "n": 3524
+    },
+    "groups": 3,
+    "harmed": 228,
+    "pure": {
+      "accuracy": 0.677639046538025,
+      "correct": 2388,
+      "loss": 0.6342283487319946,
+      "n": 3524
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.6722474460839954,
+        "correct": 2369,
+        "loss": 0.6452195048332214,
+        "n": 3524
+      },
+      "best_epoch": 4,
+      "config": "6fd85c6d4dd7f4a419f193fd522ee68c8e0326f95417b515d5121d67baec1a36",
+      "data": {
+        "TEST": "070529a75e0c8c94d9c7e48a145ad441012d09dcd94e4c8da0cba537248dccd4",
+        "TRAIN": "afaed1f9f315f71369c591ac8ae7981c7424eaec639ee620fd91a9b26cf19499"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 14,
+      "frozen_state": "d33e509821c2317c3642f9daa9eb14bb004c3373f2f41ddc6e669223e06f4a93",
+      "graph": "c6d96ffa3faa48cd60e0baf49d8729e3d105c93335cbf0b892a73cc8cc767cec",
+      "initial": "0d7f6e184ad56d5cc3b23dd8d6a943429632684d852d56b1b7eeeabe801f18f6",
+      "kind": "mamba2",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 1246813,
+      "parent_best_epoch": 3,
+      "parent_checkpoint": "16c88d0a6bd5aaa79ba8945eca9ed9250e59ed6bdb548f9a8ecfb6bcec65958e",
+      "protocol": "303-271matched-r32-27",
+      "seed": 42,
+      "sha256": "953a9a92d54b50d22afc52ad8a5c04ee099ad9afa440264ae1a785e697887570",
+      "source": "e594f9366ef31870a3f2c7910145b40d9f399a1a4eaf74dc44aa16ac71f55cc8",
+      "trainable": 1072061,
+      "training_flow": 42,
+      "whole_init": "205811ffc2282bc2b3ea7af42085be7f94da249c382d470cdc9ff5945d066bc6"
+    },
+    "seed": 42
+  },
+  {
+    "core": "mamba3",
+    "dataset": "FaceDetection",
+    "dense_trainable": 1809341,
+    "fixed": 194,
+    "frozen271": {
+      "accuracy": 0.6662883087400681,
+      "correct": 2348,
+      "loss": 0.6140941977500916,
+      "n": 3524
+    },
+    "groups": 3,
+    "harmed": 201,
+    "pure": {
+      "accuracy": 0.6589103291713961,
+      "correct": 2322,
+      "loss": 0.639146625995636,
+      "n": 3524
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.6643019296254257,
+        "correct": 2341,
+        "loss": 0.6152667999267578,
+        "n": 3524
+      },
+      "best_epoch": 3,
+      "config": "19c3c11d09c9e378c196ca5ba583d3a27b22acbc24fe00fcf608f9dda3bf3a3c",
+      "data": {
+        "TEST": "070529a75e0c8c94d9c7e48a145ad441012d09dcd94e4c8da0cba537248dccd4",
+        "TRAIN": "afaed1f9f315f71369c591ac8ae7981c7424eaec639ee620fd91a9b26cf19499"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 13,
+      "frozen_state": "2eedf053c2660b58069ec6156e40bbc156e19611df353aeb61311e0e1bd544fb",
+      "graph": "c6d96ffa3faa48cd60e0baf49d8729e3d105c93335cbf0b892a73cc8cc767cec",
+      "initial": "4be35bcbc83f67743c59490f7046b2a4bce239f00936479bdb1f1f77a3f8c246",
+      "kind": "mamba3",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 1249877,
+      "parent_best_epoch": 2,
+      "parent_checkpoint": "647414501028bac81c237ea66a7582211e38f811be6f4a4dfab5ad552ee599d4",
+      "protocol": "303-271matched-r32-27",
+      "seed": 42,
+      "sha256": "e33fddc70e91d3a40188bc803084cb5917bd1870a7ce98eedbf86eb87d5cc96d",
+      "source": "95382d9ff9fc30ed21de36eef25ae61f2435d9d615b5d00ce8b1ec5b4df75b37",
+      "trainable": 1072061,
+      "training_flow": 42,
+      "whole_init": "c1ede356b54ae30878ed9fa9f54a542d937e51692f3675a437b6157931b448f1"
+    },
+    "seed": 42
+  },
+  {
+    "core": "linoss_im",
+    "dataset": "FaceDetection",
+    "dense_trainable": 1809341,
+    "fixed": 107,
+    "frozen271": {
+      "accuracy": 0.6762202043132803,
+      "correct": 2383,
+      "loss": 0.6223489046096802,
+      "n": 3524
+    },
+    "groups": 3,
+    "harmed": 95,
+    "pure": {
+      "accuracy": 0.6827468785471056,
+      "correct": 2406,
+      "loss": 0.6200937032699585,
+      "n": 3524
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.6796254256526674,
+        "correct": 2395,
+        "loss": 0.6179770827293396,
+        "n": 3524
+      },
+      "best_epoch": 1,
+      "config": "e7215b59eb999e74fd20538b2e7583485228a9d0bfd02e64e97cb9477ac18040",
+      "data": {
+        "TEST": "070529a75e0c8c94d9c7e48a145ad441012d09dcd94e4c8da0cba537248dccd4",
+        "TRAIN": "afaed1f9f315f71369c591ac8ae7981c7424eaec639ee620fd91a9b26cf19499"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 11,
+      "frozen_state": "d150064de9c365c3e373dd2cced6c925ba48d94930b4e96b958a54983882e300",
+      "graph": "c6d96ffa3faa48cd60e0baf49d8729e3d105c93335cbf0b892a73cc8cc767cec",
+      "initial": "8724693f266e08bfb4d99e6b5eb6539fddd7ef70a8ba9c56bab58001a2af0c7f",
+      "kind": "linoss_im",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 1145541,
+      "parent_best_epoch": 4,
+      "parent_checkpoint": "c0330178542d950663d37915e500d61cdcc2b7a757824773d8f53c54bbe868a0",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2021,
+      "sha256": "521b744df1fa2d86d77e1be8651686cf75fa5b97dbe08d0f07814c64b4ec8425",
+      "source": "45bc9dc75d684e94f02ae934b7c08ef8dd97f6328808839a0377f1e1b59793d7",
+      "trainable": 1072061,
+      "training_flow": 2021,
+      "whole_init": "4e9c0ed30b217926a8f562cb0eb65350dd8741976adb212183fc8eda42f51edc"
+    },
+    "seed": 2021
+  },
+  {
+    "core": "lrc_real",
+    "dataset": "FaceDetection",
+    "dense_trainable": 1809341,
+    "fixed": 101,
+    "frozen271": {
+      "accuracy": 0.5698070374574348,
+      "correct": 2008,
+      "loss": 0.6943724155426025,
+      "n": 3524
+    },
+    "groups": 3,
+    "harmed": 101,
+    "pure": {
+      "accuracy": 0.5703745743473326,
+      "correct": 2010,
+      "loss": 0.6926866173744202,
+      "n": 3524
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.5698070374574348,
+        "correct": 2008,
+        "loss": 0.6938683986663818,
+        "n": 3524
+      },
+      "best_epoch": 2,
+      "config": "af34156b561c0842a573409072fb2ee2a1aa9151ad8ff19b82c08e2d19f0f5a0",
+      "data": {
+        "TEST": "070529a75e0c8c94d9c7e48a145ad441012d09dcd94e4c8da0cba537248dccd4",
+        "TRAIN": "afaed1f9f315f71369c591ac8ae7981c7424eaec639ee620fd91a9b26cf19499"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 12,
+      "frozen_state": "f33ba82d2abb6a3cfc7fcc126c2d6c8f223b49cba28911a078f92c1e75f806eb",
+      "graph": "c6d96ffa3faa48cd60e0baf49d8729e3d105c93335cbf0b892a73cc8cc767cec",
+      "initial": "89f1c0972a549c6deaccddaf8fcbe07b7889e253d0bcfa573ff22c787c79114a",
+      "kind": "lrc_real",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 1162949,
+      "parent_best_epoch": 12,
+      "parent_checkpoint": "4467ba27a3e71aa6de3790f5445d3dc78dbd52c601f6b2d28f959bf056f80564",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2021,
+      "sha256": "130d0f07cf7b9a1af3eeb7dd3c1929159bff40cf9372590daf874f291179f43d",
+      "source": "d35c1c606b4e5fbcf565f75736f37629d5fe684fb6dae054402f2cff61b95480",
+      "trainable": 1072061,
+      "training_flow": 2021,
+      "whole_init": "cd27477dd045512b45d723cc23619c5f0099dc1821e9a3136ba3a64a41312202"
+    },
+    "seed": 2021
+  },
+  {
+    "core": "lru",
+    "dataset": "FaceDetection",
+    "dense_trainable": 1809341,
+    "fixed": 213,
+    "frozen271": {
+      "accuracy": 0.6765039727582293,
+      "correct": 2384,
+      "loss": 0.6476555466651917,
+      "n": 3524
+    },
+    "groups": 3,
+    "harmed": 212,
+    "pure": {
+      "accuracy": 0.681044267877412,
+      "correct": 2400,
+      "loss": 0.640629768371582,
+      "n": 3524
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.6767877412031782,
+        "correct": 2385,
+        "loss": 0.648953378200531,
+        "n": 3524
+      },
+      "best_epoch": 5,
+      "config": "b399fe3e8f002ed47518b89174b88b1a9e627a29fba770d50733da2c0048f092",
+      "data": {
+        "TEST": "070529a75e0c8c94d9c7e48a145ad441012d09dcd94e4c8da0cba537248dccd4",
+        "TRAIN": "afaed1f9f315f71369c591ac8ae7981c7424eaec639ee620fd91a9b26cf19499"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 15,
+      "frozen_state": "0cce2c0297ba86b0d84adae987f8a8141ba5a6b1b52b9d804687b06df62ced25",
+      "graph": "c6d96ffa3faa48cd60e0baf49d8729e3d105c93335cbf0b892a73cc8cc767cec",
+      "initial": "a04922a919610a4c7d76771372ab2a44d7d17f4202b85979cd135214e5ea302a",
+      "kind": "lru",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 1194949,
+      "parent_best_epoch": 6,
+      "parent_checkpoint": "10a3a2ac16bdd5a559b11b927f1acbbc330801c8e77cbeee67064e51913d238e",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2021,
+      "sha256": "b2663f2c8a97675e61ba7382f7509337ad7dac7c6e7e6659447ad7d4e6d208a0",
+      "source": "0c5585068c6d081d15789d64fea118a8b97def2f223dec985924ffbefc36a6db",
+      "trainable": 1072061,
+      "training_flow": 2021,
+      "whole_init": "176707c05cf98d06fa23a6329a59e29b9175aa9b9e3c548606d9be2312ee09b6"
+    },
+    "seed": 2021
+  },
+  {
+    "core": "mamba2",
+    "dataset": "FaceDetection",
+    "dense_trainable": 1809341,
+    "fixed": 213,
+    "frozen271": {
+      "accuracy": 0.6762202043132803,
+      "correct": 2383,
+      "loss": 0.645333468914032,
+      "n": 3524
+    },
+    "groups": 3,
+    "harmed": 230,
+    "pure": {
+      "accuracy": 0.6603291713961408,
+      "correct": 2327,
+      "loss": 0.6576656699180603,
+      "n": 3524
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.6713961407491487,
+        "correct": 2366,
+        "loss": 0.6368833780288696,
+        "n": 3524
+      },
+      "best_epoch": 1,
+      "config": "f08d1a781c72f9f793345b9b33a473a9efc96c75e181fe0d47e7ecc36fb5fbcc",
+      "data": {
+        "TEST": "070529a75e0c8c94d9c7e48a145ad441012d09dcd94e4c8da0cba537248dccd4",
+        "TRAIN": "afaed1f9f315f71369c591ac8ae7981c7424eaec639ee620fd91a9b26cf19499"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 11,
+      "frozen_state": "850cffedc89b6ea6440b2bef3fe68fa7b1d6f9bfc701798007791016b0e50c88",
+      "graph": "c6d96ffa3faa48cd60e0baf49d8729e3d105c93335cbf0b892a73cc8cc767cec",
+      "initial": "294ee25c2fb9e2d030f9d773754e1d2e31431711a3229f5971f68d83d573850e",
+      "kind": "mamba2",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 1246813,
+      "parent_best_epoch": 3,
+      "parent_checkpoint": "c45d799ba984406a7659566983a55915eee05f9506c92417f3b07cbdfc6515ed",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2021,
+      "sha256": "55e4e3efbe3bca5c6f594008cdb5a6ef7e4243f7f8a8175625193520c08c3e73",
+      "source": "f3e158331c83ee9941e9d9c0a90daebe90d86de47d1e937df35021b173c2ff98",
+      "trainable": 1072061,
+      "training_flow": 2021,
+      "whole_init": "90f254e0b0add23cd89324173affb8d1ae48df0b2beeeff876d49463388ce440"
+    },
+    "seed": 2021
+  },
+  {
+    "core": "mamba3",
+    "dataset": "FaceDetection",
+    "dense_trainable": 1809341,
+    "fixed": 219,
+    "frozen271": {
+      "accuracy": 0.6469920544835415,
+      "correct": 2280,
+      "loss": 0.6521008014678955,
+      "n": 3524
+    },
+    "groups": 3,
+    "harmed": 201,
+    "pure": {
+      "accuracy": 0.6444381384790011,
+      "correct": 2271,
+      "loss": 0.6513392925262451,
+      "n": 3524
+    },
+    "rank": 32,
+    "result": {
+      "arm": "B",
+      "best": {
+        "accuracy": 0.6520998864926221,
+        "correct": 2298,
+        "loss": 0.6530793309211731,
+        "n": 3524
+      },
+      "best_epoch": 3,
+      "config": "0fdae3edaa14e1a715cc9c0dbd4caab6362ef5e8abed69b677f77d2ae662fded",
+      "data": {
+        "TEST": "070529a75e0c8c94d9c7e48a145ad441012d09dcd94e4c8da0cba537248dccd4",
+        "TRAIN": "afaed1f9f315f71369c591ac8ae7981c7424eaec639ee620fd91a9b26cf19499"
+      },
+      "dims": [
+        16,
+        32,
+        128
+      ],
+      "dropout": "frozen_native_eval",
+      "epochs": 13,
+      "frozen_state": "c7b30989000d75c04d1cbacb5d06d7dcd3204c6c4e47b833e32556421dce6972",
+      "graph": "c6d96ffa3faa48cd60e0baf49d8729e3d105c93335cbf0b892a73cc8cc767cec",
+      "initial": "8f1d2761a84f971f359bf1a45353241366ce516826e878635e4b4ac32126577b",
+      "kind": "mamba3",
+      "micro": 16,
+      "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+      "parameters": 1249877,
+      "parent_best_epoch": 2,
+      "parent_checkpoint": "58eaf3d5047d707a65c7e75ec3e6747788b498fe280abbd8c02c1131dc4386be",
+      "protocol": "303-271matched-r32-27",
+      "seed": 2021,
+      "sha256": "b730972506e59ef198933ea10b2a92b23f7424c98597688cb814b4e146cbac4e",
+      "source": "ba9d0fb1e66e5e42f07a3074b0aa09ac17c37af9824c5da9893767eb438c5210",
+      "trainable": 1072061,
+      "training_flow": 2021,
+      "whole_init": "3bde302ab46864cbecff87c7ffa54b2c299fd5ea9cf17069538e2a524c7dd448"
+    },
+    "seed": 2021
+  }
+]

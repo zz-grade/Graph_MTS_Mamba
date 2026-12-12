@@ -1,0 +1,35 @@
+{
+  "dataset": "Weather",
+  "graph_sha": "22df2d246ef872c1439cb09f18d890608b500b87c948b4f84f743344702d114d",
+  "task": "impute",
+  "core": "linoss_im",
+  "seed": 2021,
+  "pure_sha": "79470ee14e58fc948df6b877b18b750de8d1a96ae2798eb724453a337bceb2ce",
+  "old_sha": "4de763abac4775ae21b24bf5b62f26bb66823967309512d83e80edb112c7f6af",
+  "new_sha": "fc4b6b8a6a9b10471a8675c2ad33b8cccbbde15f0621429d54b791ec92dd3056",
+  "parameters_added": 768,
+  "val": {
+    "pure": 0.10278913408109949,
+    "old": 0.09453657451946827,
+    "new": 0.09532035423501622,
+    "old_mae": 0.11167436128011526,
+    "new_mae": 0.11126541247329513,
+    "change_pct": 0.8290756456238446,
+    "count": 2608200,
+    "revision_blocked": 0.13182374518247061
+  },
+  "test": {
+    "pure": 0.04101440313744401,
+    "old": 0.03656122304338911,
+    "new": 0.0367269830020854,
+    "old_mae": 0.0882068391585227,
+    "new_mae": 0.08774704580017398,
+    "change_pct": 0.4533764051043221,
+    "count": 5263776,
+    "revision_blocked": 0.07211322035689086
+  },
+  "judge": "inconclusive",
+  "interaction": "e_plus_r_plus_e_times_r",
+  "additive": null,
+  "product": null
+}

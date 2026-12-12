@@ -1,0 +1,827 @@
+[
+  {
+    "arm": "interaction8",
+    "baseline": "62c25578850a0cf73f57bcc4941cb2f822e43b0c48437e084941200e79aa6757",
+    "best_epoch": 19,
+    "core": "linoss_im",
+    "dataset": "Handwriting",
+    "epochs": 29,
+    "fixed": 5,
+    "full": {
+      "accuracy": 0.4788235294117647,
+      "correct": 407,
+      "loss": 2.454130172729492,
+      "n": 850
+    },
+    "full_sha": "2cad6bbd6a943b99429ca34b102ad3439754a6b9196330ce6b6d6bbeade8f648",
+    "harmed": 4,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.4776470588235294,
+      "correct": 406,
+      "loss": 2.447694778442383,
+      "n": 850
+    },
+    "original_sha": "bde80e822ac36a77f4cdef7609201937d127134075213524de3ed78b0f6c2664",
+    "pure": {
+      "accuracy": 0.47058823529411764,
+      "correct": 400,
+      "loss": 2.465006113052368,
+      "n": 850
+    },
+    "pure_sha": "94cd8c3fe423a8f484ebbf1d23d3c7285794eb87db0803a280c37bf0caf1ca55",
+    "seed": 0
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "04199e179d05b8d7a3ca298d97c577e705f0ea5dfbfdb1ef0a82e8c1450fe7ab",
+    "best_epoch": 37,
+    "core": "lrc_real",
+    "dataset": "Handwriting",
+    "epochs": 47,
+    "fixed": 10,
+    "full": {
+      "accuracy": 0.07647058823529412,
+      "correct": 65,
+      "loss": 3.2729506492614746,
+      "n": 850
+    },
+    "full_sha": "c159d20badb05444df2f1c0c626eae969bbecc16ae9da6cb69deeec31cb408b2",
+    "harmed": 4,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.06941176470588235,
+      "correct": 59,
+      "loss": 3.279503107070923,
+      "n": 850
+    },
+    "original_sha": "b777d934159c0e1870a07d987d3a9d2325c6adf6638fb2117497e825d9409b46",
+    "pure": {
+      "accuracy": 0.05058823529411765,
+      "correct": 43,
+      "loss": 3.304121732711792,
+      "n": 850
+    },
+    "pure_sha": "dfaea8de7f7e08369aeb192446cc1c6beb5783e20b47b5cf202149bce42efd36",
+    "seed": 0
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "1e8685d33150f4ce06bdb826d433dd594401f81e63d96602b1ca54d9bf0ad857",
+    "best_epoch": 3,
+    "core": "lru",
+    "dataset": "Handwriting",
+    "epochs": 13,
+    "fixed": 25,
+    "full": {
+      "accuracy": 0.29058823529411765,
+      "correct": 247,
+      "loss": 2.77117919921875,
+      "n": 850
+    },
+    "full_sha": "5915afbf0be59ec0f44da0d6463325d5a40b79296e7950bd0283b1b8444706e7",
+    "harmed": 32,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.2988235294117647,
+      "correct": 254,
+      "loss": 2.776688814163208,
+      "n": 850
+    },
+    "original_sha": "07ae4eaaeab72c04400629966b95a9efd87d5fee63a0f587b18b1bc8426cd2ed",
+    "pure": {
+      "accuracy": 0.29058823529411765,
+      "correct": 247,
+      "loss": 2.7778685092926025,
+      "n": 850
+    },
+    "pure_sha": "016088cc57b4c4c2d83465361e59299fcfa5c41191d1eb388afe0bc2352055a0",
+    "seed": 0
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "a666371fbce78f7ced38f2f2feaf51efde6dffd43642aa8847618e3d03598efb",
+    "best_epoch": 4,
+    "core": "mamba2",
+    "dataset": "Handwriting",
+    "epochs": 14,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.4023529411764706,
+      "correct": 342,
+      "loss": 2.2926852703094482,
+      "n": 850
+    },
+    "full_sha": "687bd0926fbb08b2305f5fb5ab65448b291d960c673e3f3a5c743b4273cbc797",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.4023529411764706,
+      "correct": 342,
+      "loss": 2.2927327156066895,
+      "n": 850
+    },
+    "original_sha": "08a0cfba04e8948478fc96e767b026545faea6873d8165a1789d93bbb34864c6",
+    "pure": {
+      "accuracy": 0.4,
+      "correct": 340,
+      "loss": 2.2951204776763916,
+      "n": 850
+    },
+    "pure_sha": "b4e543c5b7bd3400890d76d45054fde38ba8408a352744c314bead308e19b1a5",
+    "seed": 0
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "c96315a201259c362e59ed0090ce2deacce2c5b5514fb78c3582034e096ef05e",
+    "best_epoch": 3,
+    "core": "mamba3",
+    "dataset": "Handwriting",
+    "epochs": 13,
+    "fixed": 2,
+    "full": {
+      "accuracy": 0.5023529411764706,
+      "correct": 427,
+      "loss": 1.98732590675354,
+      "n": 850
+    },
+    "full_sha": "4421c2493acd47db8a990dbc14f6ec8da99e509f55f255f884d48a288b30e4b3",
+    "harmed": 2,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.5023529411764706,
+      "correct": 427,
+      "loss": 1.9832837581634521,
+      "n": 850
+    },
+    "original_sha": "5daf3f1ea8f6989f6fb5e5bbfcb217a8bc3a90302e1db6bac7a6127b21d33333",
+    "pure": {
+      "accuracy": 0.5023529411764706,
+      "correct": 427,
+      "loss": 1.9971414804458618,
+      "n": 850
+    },
+    "pure_sha": "96eab0474cf59711ad3f7c7ae070c10ed22adda59d02f4e86716c3be6cb486a6",
+    "seed": 0
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "5b88dbc316ad32b7242e45003b31015bdda35c73ad8962fb90d0b39743b9f07a",
+    "best_epoch": 29,
+    "core": "linoss_im",
+    "dataset": "Handwriting",
+    "epochs": 39,
+    "fixed": 15,
+    "full": {
+      "accuracy": 0.5658823529411765,
+      "correct": 481,
+      "loss": 1.8532288074493408,
+      "n": 850
+    },
+    "full_sha": "c9f487312424e32f326d27d5e552c4526f56905e07bb42a5e21b72ff725ca164",
+    "harmed": 17,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.5682352941176471,
+      "correct": 483,
+      "loss": 1.8495326042175293,
+      "n": 850
+    },
+    "original_sha": "e175020abfc4fa3064992262e9b0dac5943f395e9d0eb700cab56433e06be4f7",
+    "pure": {
+      "accuracy": 0.5552941176470588,
+      "correct": 472,
+      "loss": 1.8554693460464478,
+      "n": 850
+    },
+    "pure_sha": "9e692aea0a9db403dd98a98455b5f0b528bd7f5e8cebdd6aa2038453e4ef9713",
+    "seed": 1
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "c010635343c3959d316a629b12ed25694249cc5c42d2dc07caeb11e2117db41d",
+    "best_epoch": 19,
+    "core": "lrc_real",
+    "dataset": "Handwriting",
+    "epochs": 29,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.06941176470588235,
+      "correct": 59,
+      "loss": 3.304119825363159,
+      "n": 850
+    },
+    "full_sha": "8e09966e5408ceae75e11b12854ad9b5969d7a291c74941483988321d9f9a355",
+    "harmed": 1,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.07058823529411765,
+      "correct": 60,
+      "loss": 3.303365707397461,
+      "n": 850
+    },
+    "original_sha": "0feb3106fd0177b747cdaf3f52631a812264ffd8cd846cf187e88f21c9c47919",
+    "pure": {
+      "accuracy": 0.05058823529411765,
+      "correct": 43,
+      "loss": 3.3116774559020996,
+      "n": 850
+    },
+    "pure_sha": "43484f19166f67492a555d09f56c5fd128e653f388ee962daab4319f25de2941",
+    "seed": 1
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "f179eee290ac8efbe6139d01f285b1fa62be31a9229dfe3aeb235b7e7dfd9e00",
+    "best_epoch": 12,
+    "core": "lru",
+    "dataset": "Handwriting",
+    "epochs": 22,
+    "fixed": 8,
+    "full": {
+      "accuracy": 0.3164705882352941,
+      "correct": 269,
+      "loss": 2.5852537155151367,
+      "n": 850
+    },
+    "full_sha": "6a8fff20d7cb2795b2e5681cc2a79b925e42c1d242218256819b86bbae4ded7c",
+    "harmed": 7,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.31529411764705884,
+      "correct": 268,
+      "loss": 2.581998109817505,
+      "n": 850
+    },
+    "original_sha": "f582fe0e39a8a559aaa8f9ab1b953f15652393322aa5bbeed7e2f4aec8ddb99c",
+    "pure": {
+      "accuracy": 0.31058823529411766,
+      "correct": 264,
+      "loss": 2.5963785648345947,
+      "n": 850
+    },
+    "pure_sha": "737d6c732df8458424fcc6735a4b96932ba36956e3db7f08f0eab17a5f41ef73",
+    "seed": 1
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "ca4ed500c7a83d85095cb3b852486cf077577eabde47ee5eee7cf342a67ae061",
+    "best_epoch": 13,
+    "core": "mamba2",
+    "dataset": "Handwriting",
+    "epochs": 23,
+    "fixed": 2,
+    "full": {
+      "accuracy": 0.38941176470588235,
+      "correct": 331,
+      "loss": 2.3066842555999756,
+      "n": 850
+    },
+    "full_sha": "ab5e7c4a8a3a5b82ef96a92b2bcdb2c9961097228ab2772c6d87a8e7cc2cb31c",
+    "harmed": 1,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.38823529411764707,
+      "correct": 330,
+      "loss": 2.308136463165283,
+      "n": 850
+    },
+    "original_sha": "1b47cfce761b0cb618f79f3e3ee651dd6a0fcefd2ccb32e528ba493ae2477db0",
+    "pure": {
+      "accuracy": 0.3811764705882353,
+      "correct": 324,
+      "loss": 2.332702875137329,
+      "n": 850
+    },
+    "pure_sha": "5e3121c96e921bcd3616268ba465e0d2ffda0f6687149ce683562480c65bacbe",
+    "seed": 1
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "c100f1e7d950fea85f45fb455a1d491eb21404c9e74cd14312e8e89b218e4be5",
+    "best_epoch": 1,
+    "core": "mamba3",
+    "dataset": "Handwriting",
+    "epochs": 11,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.4576470588235294,
+      "correct": 389,
+      "loss": 2.128244161605835,
+      "n": 850
+    },
+    "full_sha": "57db813ad7e46e2c29ab91434c2218e158b2f43a568297b236d1439276539fc1",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.4576470588235294,
+      "correct": 389,
+      "loss": 2.1282384395599365,
+      "n": 850
+    },
+    "original_sha": "b26b79739e3b91dabab6795de1f8c4307fc4029a97e5e82bc1bda849e081f174",
+    "pure": {
+      "accuracy": 0.4576470588235294,
+      "correct": 389,
+      "loss": 2.1284687519073486,
+      "n": 850
+    },
+    "pure_sha": "b95e5996fe6c84596433918c71f458de1839f57d529590d2526158d896c34bdc",
+    "seed": 1
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "baf92775ff199a24c1204a72b1f268b119d1eb7c0bf572a5cfe49f661f802c6c",
+    "best_epoch": 1,
+    "core": "linoss_im",
+    "dataset": "Handwriting",
+    "epochs": 11,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.5858823529411765,
+      "correct": 498,
+      "loss": 1.7423405647277832,
+      "n": 850
+    },
+    "full_sha": "204844cd19a0fca307c070789e2b61a8676eeb7bdae32cc685336fa3e9bf8205",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.5858823529411765,
+      "correct": 498,
+      "loss": 1.742340326309204,
+      "n": 850
+    },
+    "original_sha": "b6178439cc401fda6d2c7147456b15bd91b683e66f24b7bbe728f08354135c14",
+    "pure": {
+      "accuracy": 0.5870588235294117,
+      "correct": 499,
+      "loss": 1.7432348728179932,
+      "n": 850
+    },
+    "pure_sha": "a378845d9a20bff2856160926dad7812db3b3d9d693a70befc11d92852881b4f",
+    "seed": 2
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "075487c8fe3ae7708e02e0e361ac4c7ac5397fcc6a80f8d2f3002757d3d47d80",
+    "best_epoch": 62,
+    "core": "lrc_real",
+    "dataset": "Handwriting",
+    "epochs": 72,
+    "fixed": 13,
+    "full": {
+      "accuracy": 0.09058823529411765,
+      "correct": 77,
+      "loss": 3.2489514350891113,
+      "n": 850
+    },
+    "full_sha": "83034fdcb99a4ff1f9f75e5ecd47511dc5914629cc2aececfe1bfdc14d802bd9",
+    "harmed": 17,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.09529411764705882,
+      "correct": 81,
+      "loss": 3.2502808570861816,
+      "n": 850
+    },
+    "original_sha": "93d54396feaaef8cc95eeb30ebdd71aa8a7088f0abbfac84f70b94806d9a3087",
+    "pure": {
+      "accuracy": 0.05058823529411765,
+      "correct": 43,
+      "loss": 3.296793222427368,
+      "n": 850
+    },
+    "pure_sha": "b0d799e1709310626682a08c638862baaedc6a7a3b701ff29b7597b896f6bf07",
+    "seed": 2
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "afc3482bfed434563b3ece51bfb1ddba059c86b4ccb8d29cfe1b3f71af43150b",
+    "best_epoch": 1,
+    "core": "lru",
+    "dataset": "Handwriting",
+    "epochs": 11,
+    "fixed": 1,
+    "full": {
+      "accuracy": 0.39647058823529413,
+      "correct": 337,
+      "loss": 2.2835922241210938,
+      "n": 850
+    },
+    "full_sha": "7ed0238acfec95e201c14992ea6dc7534158616804f8932c20717471d57d9cb6",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.3952941176470588,
+      "correct": 336,
+      "loss": 2.283590078353882,
+      "n": 850
+    },
+    "original_sha": "839dfd8f4d44c1c9354ecfde77bfa041a3b5b4080708f8a248ffa055373cd1de",
+    "pure": {
+      "accuracy": 0.3976470588235294,
+      "correct": 338,
+      "loss": 2.2841312885284424,
+      "n": 850
+    },
+    "pure_sha": "bebfaf2478019755c5ddeff4d39dce2ff5e9a8b31debd1b147b2fee4cb479308",
+    "seed": 2
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "deff67bbbf7614ed229d68c4b30e5bda873aca90fdb223c42b6514b6c3a16698",
+    "best_epoch": 2,
+    "core": "mamba2",
+    "dataset": "Handwriting",
+    "epochs": 12,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.3235294117647059,
+      "correct": 275,
+      "loss": 2.6951544284820557,
+      "n": 850
+    },
+    "full_sha": "fd19b9cc9105cd3efe4d7add335b5a57b9874e7597e8e6428558ae1178df6009",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.3235294117647059,
+      "correct": 275,
+      "loss": 2.6951544284820557,
+      "n": 850
+    },
+    "original_sha": "f8e65c4c466f2de1ec4e93f7b11e3e0778770fa685c41f033dab0d67b2d29ae3",
+    "pure": {
+      "accuracy": 0.32235294117647056,
+      "correct": 274,
+      "loss": 2.694659471511841,
+      "n": 850
+    },
+    "pure_sha": "9df907b708303550d2d2504c5e265364c949c0b5bf9abd4aedaf5bc281dcf103",
+    "seed": 2
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "870c3bcf13726a60094217da9fcc60e077003a1297608f66b8e125d0a24a7567",
+    "best_epoch": 5,
+    "core": "mamba3",
+    "dataset": "Handwriting",
+    "epochs": 15,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.48705882352941177,
+      "correct": 414,
+      "loss": 2.061811923980713,
+      "n": 850
+    },
+    "full_sha": "7aa4f9b3411e4c2ee6df3aefc760244d35df3343176b0bcfc38328527498c6a4",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.48705882352941177,
+      "correct": 414,
+      "loss": 2.061875581741333,
+      "n": 850
+    },
+    "original_sha": "12a8f6133ff41e0d5c719d6e3becd1e4e3577c4f26025af5957eb6856e950f90",
+    "pure": {
+      "accuracy": 0.4858823529411765,
+      "correct": 413,
+      "loss": 2.067901611328125,
+      "n": 850
+    },
+    "pure_sha": "7e2410ce6763119ba614a9235a347d389365ce7ac7287a9bbc30640464f52366",
+    "seed": 2
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "b5812046a321876d545c417d72038bf7ef7ddcae3c2d61f43a00baed0beefc89",
+    "best_epoch": 3,
+    "core": "linoss_im",
+    "dataset": "Handwriting",
+    "epochs": 13,
+    "fixed": 8,
+    "full": {
+      "accuracy": 0.5341176470588235,
+      "correct": 454,
+      "loss": 1.9958182573318481,
+      "n": 850
+    },
+    "full_sha": "182f56d6347750724571d2c01960527633436c4b097584a1a4c438a2757bf9b1",
+    "harmed": 8,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.5341176470588235,
+      "correct": 454,
+      "loss": 1.9914019107818604,
+      "n": 850
+    },
+    "original_sha": "1a9de0a0ec8776dac1b14d15f40cf470442c27f3b6d773d8b4bb042ae2424717",
+    "pure": {
+      "accuracy": 0.5305882352941177,
+      "correct": 451,
+      "loss": 1.9980868101119995,
+      "n": 850
+    },
+    "pure_sha": "6f44c91a1596e92cde1b9c8af1ab59c52a9c39cd7a8f5058a8cef04af0086ddc",
+    "seed": 42
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "0030ace487895ca9b135591272feff185d5402a141d9a2d2ea418993ff86d7cc",
+    "best_epoch": 24,
+    "core": "lrc_real",
+    "dataset": "Handwriting",
+    "epochs": 34,
+    "fixed": 3,
+    "full": {
+      "accuracy": 0.06705882352941177,
+      "correct": 57,
+      "loss": 3.296757459640503,
+      "n": 850
+    },
+    "full_sha": "255d0eae4e5ed5e4a23ce4044891e5bb7cfc3047e6b50a92f6db7c1754f83070",
+    "harmed": 1,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.06470588235294118,
+      "correct": 55,
+      "loss": 3.2975962162017822,
+      "n": 850
+    },
+    "original_sha": "3363f889fbd0393a2131b13afdd992f4bf33529333943a5a4f0ec59e0005a545",
+    "pure": {
+      "accuracy": 0.05058823529411765,
+      "correct": 43,
+      "loss": 3.299520969390869,
+      "n": 850
+    },
+    "pure_sha": "1114ba644f9e1959dc412c38decf3c1c327296ee93668bcdb28314fae17137ac",
+    "seed": 42
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "478b9276de32a6bf321d1f4af99cc8336d6f43759d91897d576e56663cb5294a",
+    "best_epoch": 1,
+    "core": "lru",
+    "dataset": "Handwriting",
+    "epochs": 11,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.34,
+      "correct": 289,
+      "loss": 2.421431541442871,
+      "n": 850
+    },
+    "full_sha": "b712c55c12d492f4bc86a5e7a454e3d27b9cc15f58b95b0f54df956d1249e4b4",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.34,
+      "correct": 289,
+      "loss": 2.4214329719543457,
+      "n": 850
+    },
+    "original_sha": "22983ed18c02f4d4383a3e922c5f25e3378c8c7625bd29ff1d8ec72b4ce768b5",
+    "pure": {
+      "accuracy": 0.34,
+      "correct": 289,
+      "loss": 2.4216654300689697,
+      "n": 850
+    },
+    "pure_sha": "5cca78ae2935ad4021a436b52a2415eb97efab838327b46fbae1c48ee46ddfec",
+    "seed": 42
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "b4359deb83d41b9de8b3d09badcea76f7251776d4c97867d8c1781785f1c8321",
+    "best_epoch": 3,
+    "core": "mamba2",
+    "dataset": "Handwriting",
+    "epochs": 13,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.42705882352941177,
+      "correct": 363,
+      "loss": 2.7162256240844727,
+      "n": 850
+    },
+    "full_sha": "81bd284b5f3ec5ee995aac7324c6925d3362938d6d4d4e5f237d7bfcc3564c24",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.42705882352941177,
+      "correct": 363,
+      "loss": 2.716215133666992,
+      "n": 850
+    },
+    "original_sha": "e204e22f6fcb58a8bd88688f72694162bcccd31d5e8c55388e3221219fc3afcb",
+    "pure": {
+      "accuracy": 0.42470588235294116,
+      "correct": 361,
+      "loss": 2.7127511501312256,
+      "n": 850
+    },
+    "pure_sha": "c6395528f4a8c037cc350abf718e6313e883a6ec4365279a0de6b8d9881f4cb6",
+    "seed": 42
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "a19aaccc691540704ca0f2ffc614139fbe4c3058c39ef392cec5118d8d2404db",
+    "best_epoch": 3,
+    "core": "mamba3",
+    "dataset": "Handwriting",
+    "epochs": 13,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.5058823529411764,
+      "correct": 430,
+      "loss": 1.9215041399002075,
+      "n": 850
+    },
+    "full_sha": "22d5bbca0030226c628809bf261b08df4ea03a045efdc14b5e10aa7022900766",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.5058823529411764,
+      "correct": 430,
+      "loss": 1.9214699268341064,
+      "n": 850
+    },
+    "original_sha": "36af4ff9df66681bbab887813df52084f9ca24b2ee9011a2edd98b0c5d9d835c",
+    "pure": {
+      "accuracy": 0.4976470588235294,
+      "correct": 423,
+      "loss": 1.9218645095825195,
+      "n": 850
+    },
+    "pure_sha": "654dea3bca7f6fe1647d72c766c151b7e0eaccee4a90586ec66c651192c5e4c1",
+    "seed": 42
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "17c387b161ebe782ad7c93d5b27c081e887d0506874eeda5121681e1232297eb",
+    "best_epoch": 18,
+    "core": "linoss_im",
+    "dataset": "Handwriting",
+    "epochs": 28,
+    "fixed": 10,
+    "full": {
+      "accuracy": 0.5694117647058824,
+      "correct": 484,
+      "loss": 1.7880204916000366,
+      "n": 850
+    },
+    "full_sha": "490ab4c4d56660f367ad3565f0e40b64711d2373d5afc6f7ba1040ddcc2bd5f0",
+    "harmed": 9,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.5682352941176471,
+      "correct": 483,
+      "loss": 1.796404242515564,
+      "n": 850
+    },
+    "original_sha": "68c571c075e3fb7fd286506966dcfdc74aa1da6bcb982e7b4880d941bf416b5b",
+    "pure": {
+      "accuracy": 0.5564705882352942,
+      "correct": 473,
+      "loss": 1.8079817295074463,
+      "n": 850
+    },
+    "pure_sha": "3ff4641ab987100609c0e1274b5f7546e8f6817149a9f80a27085a387193bf73",
+    "seed": 2021
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "c20840113886708c226f6c3ff4cd9c82b4f826dabf9ec165b99ff7edb6cbdfef",
+    "best_epoch": 23,
+    "core": "lrc_real",
+    "dataset": "Handwriting",
+    "epochs": 33,
+    "fixed": 3,
+    "full": {
+      "accuracy": 0.05529411764705883,
+      "correct": 47,
+      "loss": 3.2938060760498047,
+      "n": 850
+    },
+    "full_sha": "26d1edd0804ebb097e73dc9be1b4c342753b23339bb0c8e309764d2e85450434",
+    "harmed": 1,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.052941176470588235,
+      "correct": 45,
+      "loss": 3.2946832180023193,
+      "n": 850
+    },
+    "original_sha": "4370a0f47c5867eb2693e59a6e3c8e062c1dce6a127e793444cb10fb7d61ad79",
+    "pure": {
+      "accuracy": 0.05058823529411765,
+      "correct": 43,
+      "loss": 3.2999379634857178,
+      "n": 850
+    },
+    "pure_sha": "118d080f1cf8e8a16acdfeab3b4346ad4be483fd45a3b6f8c27dc0524eb27ebb",
+    "seed": 2021
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "5a134809eb4ffd3ed9c1124bae19153fd29e5357decbf17e9e065db2c38ed043",
+    "best_epoch": 24,
+    "core": "lru",
+    "dataset": "Handwriting",
+    "epochs": 34,
+    "fixed": 27,
+    "full": {
+      "accuracy": 0.11647058823529412,
+      "correct": 99,
+      "loss": 3.2191052436828613,
+      "n": 850
+    },
+    "full_sha": "b22c8fe93749cff97ff8ae1f391b94190eb92f23d3c7b359c25b48bf1f0d7766",
+    "harmed": 50,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.14352941176470588,
+      "correct": 122,
+      "loss": 3.1570780277252197,
+      "n": 850
+    },
+    "original_sha": "9f1f88ec46331e0d4d89ba60baf20be35f4f9fa196a52bc4fc4032b86b94d36b",
+    "pure": {
+      "accuracy": 0.0976470588235294,
+      "correct": 83,
+      "loss": 3.2609009742736816,
+      "n": 850
+    },
+    "pure_sha": "ee5b3eb68b93318ccf526aa28950ce47853c427056b85b5ecbfc84c95d00e0b8",
+    "seed": 2021
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "51899cc32dbf6b25b059bce19765ccd6e9c41ebfc84de7f0e65f4959ad69d394",
+    "best_epoch": 3,
+    "core": "mamba2",
+    "dataset": "Handwriting",
+    "epochs": 13,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.3658823529411765,
+      "correct": 311,
+      "loss": 2.5885279178619385,
+      "n": 850
+    },
+    "full_sha": "63a4ff478208666d8ad7cccd9c0999e53862f478fc57c02ca4fd8d7b3a60b573",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.3658823529411765,
+      "correct": 311,
+      "loss": 2.588672399520874,
+      "n": 850
+    },
+    "original_sha": "132e0cadd7fa30a407915bccc43d147ebb95329615db2f4f9e815ebf522d0c50",
+    "pure": {
+      "accuracy": 0.3564705882352941,
+      "correct": 303,
+      "loss": 2.5935962200164795,
+      "n": 850
+    },
+    "pure_sha": "8a53b8ba61a8b31b307abfeb6e896bf322d95ff62247b764026e752e675b7817",
+    "seed": 2021
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "5fae7c68f790c15743cf471f9f2db54bd291e88091fee72d37dec031503462cd",
+    "best_epoch": 8,
+    "core": "mamba3",
+    "dataset": "Handwriting",
+    "epochs": 18,
+    "fixed": 12,
+    "full": {
+      "accuracy": 0.4435294117647059,
+      "correct": 377,
+      "loss": 2.164287567138672,
+      "n": 850
+    },
+    "full_sha": "244668b9deae7d704cdd5c2be52d531443ba2b05e0825b37e57fbaaad967b5ce",
+    "harmed": 11,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.4423529411764706,
+      "correct": 376,
+      "loss": 2.161040782928467,
+      "n": 850
+    },
+    "original_sha": "0d88e5c8578f96cd77c86c9b63b0851979fd41ba57edc77ac2c39d99aa27fbeb",
+    "pure": {
+      "accuracy": 0.4411764705882353,
+      "correct": 375,
+      "loss": 2.166288137435913,
+      "n": 850
+    },
+    "pure_sha": "cefe7f9a7113ebd379fa67d32f4ec79a041e3a4503a3d4382ea80d896672c47a",
+    "seed": 2021
+  }
+]

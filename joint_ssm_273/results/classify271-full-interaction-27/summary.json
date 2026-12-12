@@ -1,0 +1,45 @@
+{
+  "design_commit": "bc5de9f34cca5538dc8679cb6d4c60bb87238c21",
+  "verified": 675,
+  "planned": 675,
+  "seeds": [
+    0,
+    1,
+    2,
+    42,
+    2021
+  ],
+  "overall": {
+    "pure": 0.7062450732018792,
+    "original271": 0.7276814185329874,
+    "full": 0.7244738585973233
+  },
+  "by_core": {
+    "linoss_im": {
+      "pure": 0.7385560304061984,
+      "original271": 0.7531945562499702,
+      "full": 0.7523782863399399
+    },
+    "lrc_real": {
+      "pure": 0.5795954515184147,
+      "original271": 0.6444156955160505,
+      "full": 0.6298319820206628
+    },
+    "lru": {
+      "pure": 0.7266627204599195,
+      "original271": 0.7351970233468182,
+      "full": 0.735503709891844
+    },
+    "mamba2": {
+      "pure": 0.7407342466612006,
+      "original271": 0.7519829398615369,
+      "full": 0.7508576489483899
+    },
+    "mamba3": {
+      "pure": 0.7456769169636628,
+      "original271": 0.7536168776905613,
+      "full": 0.7537976657857796
+    }
+  },
+  "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate"
+}

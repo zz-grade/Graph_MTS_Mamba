@@ -1,0 +1,35 @@
+{
+  "dataset": "ETTm2",
+  "graph_sha": "7c1a3a0d5d40bf88d3dfe13024da0af755ae842fef1e98e4edd4bba3849df273",
+  "task": "impute",
+  "core": "linoss_im",
+  "seed": 2021,
+  "pure_sha": "c18cb6dfc2a9c9945d0fdaf3469a7730cf81288cdc44538b0fd639c31be09e5c",
+  "old_sha": "e81a8b17a83aebe9071cdf8ba6b85af54e8dbfca7e9e7eb97a0dd60084eba6b3",
+  "new_sha": "f44a62215168f102153e3ee531818c21cfc088df9138b5f7049c6aa59d9fadaa",
+  "parameters_added": 768,
+  "val": {
+    "pure": 0.07720040975740534,
+    "old": 0.05754477569806951,
+    "new": 0.05478958845247833,
+    "old_mae": 0.16723385240201158,
+    "new_mae": 0.1642975888533645,
+    "change_pct": -4.787901616034295,
+    "count": 1919400,
+    "revision_blocked": 0.31406467711506936
+  },
+  "test": {
+    "pure": 0.17328546094071234,
+    "old": 0.14673398197143203,
+    "new": 0.13910109204584728,
+    "old_mae": 0.27809034638808966,
+    "new_mae": 0.27070293006102614,
+    "change_pct": -5.201855645865871,
+    "count": 1919400,
+    "revision_blocked": 0.5665985945920793
+  },
+  "judge": "improved",
+  "interaction": "e_plus_r_plus_e_times_r",
+  "additive": null,
+  "product": null
+}

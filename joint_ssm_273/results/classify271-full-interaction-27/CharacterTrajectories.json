@@ -1,0 +1,827 @@
+[
+  {
+    "arm": "interaction8",
+    "baseline": "edda9fde73139fdac6dd7d22c0b31a6502976cbe9ed916aa660234425572983a",
+    "best_epoch": 19,
+    "core": "linoss_im",
+    "dataset": "CharacterTrajectories",
+    "epochs": 29,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.9965181058495822,
+      "correct": 1431,
+      "loss": 0.027715057134628296,
+      "n": 1436
+    },
+    "full_sha": "514c5c94325b1a5785ae486b9ef9e7a4332ba15ae43eb2d3ef5c95b03e1a6cbf",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9965181058495822,
+      "correct": 1431,
+      "loss": 0.027151448652148247,
+      "n": 1436
+    },
+    "original_sha": "138bdea3fd556c436db78b4441f1055c5ba4ea8caf86bb6be40c25ca3c6366cc",
+    "pure": {
+      "accuracy": 0.9937325905292479,
+      "correct": 1427,
+      "loss": 0.03568778187036514,
+      "n": 1436
+    },
+    "pure_sha": "e7afbb86d3482d199266169ee19c638fdcefe76e7b2c3c891fea676f3fe5c255",
+    "seed": 0
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "cede26b89d582acd4b15dff3389073f3d9177906bd400ac144d4b3221da66d68",
+    "best_epoch": 18,
+    "core": "lrc_real",
+    "dataset": "CharacterTrajectories",
+    "epochs": 28,
+    "fixed": 2,
+    "full": {
+      "accuracy": 0.9637883008356546,
+      "correct": 1384,
+      "loss": 0.10105370730161667,
+      "n": 1436
+    },
+    "full_sha": "766a1e45ecf5a5325b745450a6da6655fa76f2a86e5d8995c3003f205da5ab56",
+    "harmed": 1,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.963091922005571,
+      "correct": 1383,
+      "loss": 0.10113251954317093,
+      "n": 1436
+    },
+    "original_sha": "70fe516ec0bc5b0e4deca3bb1d0ab616d3970e8c216a334122a4488c445c32ee",
+    "pure": {
+      "accuracy": 0.9526462395543176,
+      "correct": 1368,
+      "loss": 0.12720182538032532,
+      "n": 1436
+    },
+    "pure_sha": "45e22e36158235eebb0955a0ba0a367c3239663e1e5ec012b150a3921eea583e",
+    "seed": 0
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "fb42f1e40e352b82e47d59a6f949430949643b2ee22bd262bf35ae633b5582a8",
+    "best_epoch": 18,
+    "core": "lru",
+    "dataset": "CharacterTrajectories",
+    "epochs": 28,
+    "fixed": 1,
+    "full": {
+      "accuracy": 0.9902506963788301,
+      "correct": 1422,
+      "loss": 0.05394642800092697,
+      "n": 1436
+    },
+    "full_sha": "c43c3bb5f5ac96d9691417780147a7ce3e841d7ddb7d89d79224d26270aaa0d4",
+    "harmed": 2,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9909470752089137,
+      "correct": 1423,
+      "loss": 0.054156504571437836,
+      "n": 1436
+    },
+    "original_sha": "3a5119b24f31189d69d07d8d5786e4ddd0b1e28a2720c795693f57542f3da868",
+    "pure": {
+      "accuracy": 0.9867688022284122,
+      "correct": 1417,
+      "loss": 0.06497381627559662,
+      "n": 1436
+    },
+    "pure_sha": "08411afdf41c489f46b1034fe911c0d4a14628c3dec1616f15c1ef9520630b20",
+    "seed": 0
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "18877a4ab1d5c19e23f98f72075d2551bcceb2577231b5cff367b06505d16e5c",
+    "best_epoch": 2,
+    "core": "mamba2",
+    "dataset": "CharacterTrajectories",
+    "epochs": 12,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.9888579387186629,
+      "correct": 1420,
+      "loss": 0.048315662890672684,
+      "n": 1436
+    },
+    "full_sha": "5c37c63c4242cba32b9bb32adf87acee1619d51d07d07a0ecb8579159982267a",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9888579387186629,
+      "correct": 1420,
+      "loss": 0.04833584278821945,
+      "n": 1436
+    },
+    "original_sha": "ac1b09328b9880633e015dff16c5fb12ceb208a868a496b071de6bbb8c4a5290",
+    "pure": {
+      "accuracy": 0.9860724233983287,
+      "correct": 1416,
+      "loss": 0.05390387028455734,
+      "n": 1436
+    },
+    "pure_sha": "39cfb0303032de8f0026997b05b5e96d5b3b6cefd4426a525a92d6f45731ff65",
+    "seed": 0
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "4dd8cabbd7fd0d7c4853c80b026a96c895734687da0428ae4bb615322194cd20",
+    "best_epoch": 16,
+    "core": "mamba3",
+    "dataset": "CharacterTrajectories",
+    "epochs": 26,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.9944289693593314,
+      "correct": 1428,
+      "loss": 0.0240001380443573,
+      "n": 1436
+    },
+    "full_sha": "161bf786804a83b404c7f641d788632a28538db5759fbe3cc5cbbd94a16dc0c8",
+    "harmed": 1,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.995125348189415,
+      "correct": 1429,
+      "loss": 0.02452370896935463,
+      "n": 1436
+    },
+    "original_sha": "ccd8dbce18b669395cefc1c6528c4793eb8b2c93038e22e9be753207f77a0572",
+    "pure": {
+      "accuracy": 0.9916434540389972,
+      "correct": 1424,
+      "loss": 0.030659649521112442,
+      "n": 1436
+    },
+    "pure_sha": "a9af8fce60bc10a88b27718e616e3825b684b1f00a42686979a8631af00363c9",
+    "seed": 0
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "0bd1df5a29c52b559e405d4057c3d3c0973a3415e885fdc77e61ad79650f3080",
+    "best_epoch": 12,
+    "core": "linoss_im",
+    "dataset": "CharacterTrajectories",
+    "epochs": 22,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.9909470752089137,
+      "correct": 1423,
+      "loss": 0.03564156964421272,
+      "n": 1436
+    },
+    "full_sha": "33b9223c4f8ac5e245889c95e46a53888ea0a8ce5479642601682ac09a1f532b",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9909470752089137,
+      "correct": 1423,
+      "loss": 0.034904979169368744,
+      "n": 1436
+    },
+    "original_sha": "92fce6f725e6779372d6b074eb5f940e5e893a178db059c6abdf2a37b5ff1637",
+    "pure": {
+      "accuracy": 0.9916434540389972,
+      "correct": 1424,
+      "loss": 0.0393468476831913,
+      "n": 1436
+    },
+    "pure_sha": "6163595604d29054ed33e0eea75d32261ceb663e664d0f2ca58194e857465a91",
+    "seed": 1
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "3243ac2ec30b2e7003cabe3e4fe277782dfc801463ee3a2571b7ccc86e48ad7d",
+    "best_epoch": 16,
+    "core": "lrc_real",
+    "dataset": "CharacterTrajectories",
+    "epochs": 26,
+    "fixed": 1,
+    "full": {
+      "accuracy": 0.9958217270194986,
+      "correct": 1430,
+      "loss": 0.03961905464529991,
+      "n": 1436
+    },
+    "full_sha": "49f8f476aff21a1c75f80683eed5c9d64756ebddea3ee28aeb2e2006fc35e52d",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.995125348189415,
+      "correct": 1429,
+      "loss": 0.03833503648638725,
+      "n": 1436
+    },
+    "original_sha": "5b446ea6e550de01e03bacc0f412d0ba7d2f6843c3185d67be21f6750b062681",
+    "pure": {
+      "accuracy": 0.9888579387186629,
+      "correct": 1420,
+      "loss": 0.05558474361896515,
+      "n": 1436
+    },
+    "pure_sha": "69de00fe4c0981015bc240e36b22879cc1b9cd434c4c742b131fc9251d281ffa",
+    "seed": 1
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "4b775da3e25d23b0825693f0fa4c1462ec21b40677f8e31f295be73ede080ef3",
+    "best_epoch": 4,
+    "core": "lru",
+    "dataset": "CharacterTrajectories",
+    "epochs": 14,
+    "fixed": 1,
+    "full": {
+      "accuracy": 0.9832869080779945,
+      "correct": 1412,
+      "loss": 0.09283547848463058,
+      "n": 1436
+    },
+    "full_sha": "bf25c13ef2df43830b1364b01838e44240deb9383bd1187aebbe9ea5cf1153a1",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9825905292479109,
+      "correct": 1411,
+      "loss": 0.09237746894359589,
+      "n": 1436
+    },
+    "original_sha": "8d49c522afb9514e28c78d62af6f616101a73ea16b54af449a126f16ca4af2ad",
+    "pure": {
+      "accuracy": 0.9756267409470752,
+      "correct": 1401,
+      "loss": 0.09852921962738037,
+      "n": 1436
+    },
+    "pure_sha": "665e3ebcd41829a954b477939b878cc28df92a1ec935ed562019c3d3052c9dce",
+    "seed": 1
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "30d559a030815df1551e588e155b0cf1a76b399db1339c7e086f6668d396cb8b",
+    "best_epoch": 8,
+    "core": "mamba2",
+    "dataset": "CharacterTrajectories",
+    "epochs": 18,
+    "fixed": 1,
+    "full": {
+      "accuracy": 0.9860724233983287,
+      "correct": 1416,
+      "loss": 0.0583418533205986,
+      "n": 1436
+    },
+    "full_sha": "66932a0a3f9b9595183b635b92700c90a09d841c83c21bf384e646eb82a5f0a5",
+    "harmed": 2,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9867688022284122,
+      "correct": 1417,
+      "loss": 0.059943780303001404,
+      "n": 1436
+    },
+    "original_sha": "8e2a3f4ca02e6989d1f39b8646d6e4509cd9e2449f74001b0f8887dafa0f1388",
+    "pure": {
+      "accuracy": 0.9853760445682451,
+      "correct": 1415,
+      "loss": 0.059351760894060135,
+      "n": 1436
+    },
+    "pure_sha": "db7c84e227c8d2ac01c5118cca48ca18bb938fec7252755664eba85a182638d9",
+    "seed": 1
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "b807e6c3e48cc6a1967eb5a0698b190c82001b2805930156195492a18b6bec9e",
+    "best_epoch": 16,
+    "core": "mamba3",
+    "dataset": "CharacterTrajectories",
+    "epochs": 26,
+    "fixed": 1,
+    "full": {
+      "accuracy": 0.9930362116991643,
+      "correct": 1426,
+      "loss": 0.03288609907031059,
+      "n": 1436
+    },
+    "full_sha": "7cc3d6a86fd99e8a4b6c005fdd1dea90e835c30ee0d3b8965e72cd7dae918eea",
+    "harmed": 1,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9930362116991643,
+      "correct": 1426,
+      "loss": 0.030972030013799667,
+      "n": 1436
+    },
+    "original_sha": "d134f977f21d4bfb770468ff56365ff91b4fe0b9101f8e8a1142c1ebf0387294",
+    "pure": {
+      "accuracy": 0.9895543175487466,
+      "correct": 1421,
+      "loss": 0.038816019892692566,
+      "n": 1436
+    },
+    "pure_sha": "c74744aa6bec4eb321acece27ff3846f2ecf5ebf71c033b694156e93b30d4afa",
+    "seed": 1
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "8c7394a90b9ebf22ebf90c347e928779ba9ad3bf2f93e1626e3919913e1a96c1",
+    "best_epoch": 21,
+    "core": "linoss_im",
+    "dataset": "CharacterTrajectories",
+    "epochs": 31,
+    "fixed": 1,
+    "full": {
+      "accuracy": 0.9923398328690808,
+      "correct": 1425,
+      "loss": 0.04016805440187454,
+      "n": 1436
+    },
+    "full_sha": "586c20d3302e1bdb984d8faa795f204aef87428e3c1b44f5ede4ff2cfecc05b6",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9916434540389972,
+      "correct": 1424,
+      "loss": 0.03976327180862427,
+      "n": 1436
+    },
+    "original_sha": "f4bfc70aa7e485ef8a49b1f50206c2d6318ecd9197944d849b59445d74f24c81",
+    "pure": {
+      "accuracy": 0.9909470752089137,
+      "correct": 1423,
+      "loss": 0.04219035804271698,
+      "n": 1436
+    },
+    "pure_sha": "fed0772b721544e1fc3a4abad13831fbf394ab4e1736bcbb768f8fa708e97c12",
+    "seed": 2
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "47f35251339617700e69f376bb5ae2ac4dde209f2cabf6aba412b4a5cdce3dbb",
+    "best_epoch": 26,
+    "core": "lrc_real",
+    "dataset": "CharacterTrajectories",
+    "epochs": 36,
+    "fixed": 4,
+    "full": {
+      "accuracy": 0.974233983286908,
+      "correct": 1399,
+      "loss": 0.10092650353908539,
+      "n": 1436
+    },
+    "full_sha": "8b031f313ec59f847bc3eca1cc321b5372ddb7f02d6395713a179be8350233b6",
+    "harmed": 11,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.979108635097493,
+      "correct": 1406,
+      "loss": 0.08089648187160492,
+      "n": 1436
+    },
+    "original_sha": "89308e04fccc691fcdeb93d8067378c78cb0ec281883889d25d1a1246ed46eb6",
+    "pure": {
+      "accuracy": 0.9491643454038997,
+      "correct": 1363,
+      "loss": 0.15191209316253662,
+      "n": 1436
+    },
+    "pure_sha": "185b986ec8e4f8d87eea5a803b0d32293e0200e19f685003cd67c1260db3566f",
+    "seed": 2
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "0a41903cccc0a38a1fed86bb8ee0a1518c7a5c1d2678a5c4116d462a6b7a3888",
+    "best_epoch": 4,
+    "core": "lru",
+    "dataset": "CharacterTrajectories",
+    "epochs": 14,
+    "fixed": 5,
+    "full": {
+      "accuracy": 0.9811977715877437,
+      "correct": 1409,
+      "loss": 0.07711659371852875,
+      "n": 1436
+    },
+    "full_sha": "0cd4ffe43f73b970feadac823fee6801f88a0d3ee8018fa11823cff426c87993",
+    "harmed": 6,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9818941504178273,
+      "correct": 1410,
+      "loss": 0.07137103378772736,
+      "n": 1436
+    },
+    "original_sha": "c17715315c92e2072434e83eb57307795d363c5a9975b3c3fdbcad249267ff68",
+    "pure": {
+      "accuracy": 0.9763231197771588,
+      "correct": 1402,
+      "loss": 0.08935624361038208,
+      "n": 1436
+    },
+    "pure_sha": "5bbd40a33ae64bee1e634e8100a466a972e8d7f72010f4c774e0aa1442c7405c",
+    "seed": 2
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "a453d5070206ec28bb3c284fe6263c3dd01c053dc54dcd18a49c9673a13e85da",
+    "best_epoch": 11,
+    "core": "mamba2",
+    "dataset": "CharacterTrajectories",
+    "epochs": 21,
+    "fixed": 1,
+    "full": {
+      "accuracy": 0.9895543175487466,
+      "correct": 1421,
+      "loss": 0.055316612124443054,
+      "n": 1436
+    },
+    "full_sha": "a1278df4b44325f3c862936756cd4d2c6ade14780439f0a605eb8b7b8da05f76",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9888579387186629,
+      "correct": 1420,
+      "loss": 0.05535559728741646,
+      "n": 1436
+    },
+    "original_sha": "605b8bda1bca83eeb514af8ccec5b876133a68aa84f23ecd1ef7eaf969d5c468",
+    "pure": {
+      "accuracy": 0.9860724233983287,
+      "correct": 1416,
+      "loss": 0.058280929923057556,
+      "n": 1436
+    },
+    "pure_sha": "634016e843b64c6a7c9a9e28f10c826033ac3ef0e51038cec15e68718df397df",
+    "seed": 2
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "58f3608585cc6ae4cb5c210a20f68c6043d42072ba554e89db2a3ffa9e15e016",
+    "best_epoch": 22,
+    "core": "mamba3",
+    "dataset": "CharacterTrajectories",
+    "epochs": 32,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.9937325905292479,
+      "correct": 1427,
+      "loss": 0.020414581522345543,
+      "n": 1436
+    },
+    "full_sha": "6d1ad4519173386a43f61de50e1a9b184b772fea988c9a8816a17e63dfb4f665",
+    "harmed": 1,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9944289693593314,
+      "correct": 1428,
+      "loss": 0.020004788413643837,
+      "n": 1436
+    },
+    "original_sha": "5c8b4abbea5c9e832852da2d434f218fd22fd199d371eee2176731ffa5507f18",
+    "pure": {
+      "accuracy": 0.9902506963788301,
+      "correct": 1422,
+      "loss": 0.02911592274904251,
+      "n": 1436
+    },
+    "pure_sha": "d2ab1215f49b98841b867fa891a3d04ac98eaede576b85ff9752f85e8cc5f506",
+    "seed": 2
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "5faa9eec1f8349b817af99b04eee3bf109e7cafc2be127863ee8ba9a78ae97a4",
+    "best_epoch": 7,
+    "core": "linoss_im",
+    "dataset": "CharacterTrajectories",
+    "epochs": 17,
+    "fixed": 2,
+    "full": {
+      "accuracy": 0.9881615598885793,
+      "correct": 1419,
+      "loss": 0.042658038437366486,
+      "n": 1436
+    },
+    "full_sha": "25507df3945935febc8299c15c7e5f2eac241cfcfaef19f64c30511b4753065c",
+    "harmed": 3,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9888579387186629,
+      "correct": 1420,
+      "loss": 0.045985445380210876,
+      "n": 1436
+    },
+    "original_sha": "02d3a2aaf1f5731742bf3026f941a9226d1eff9ed6c6a78bc1db534aebc643a1",
+    "pure": {
+      "accuracy": 0.9888579387186629,
+      "correct": 1420,
+      "loss": 0.048644717782735825,
+      "n": 1436
+    },
+    "pure_sha": "ee7d6d5e952d97b25da58409ca8ba182a4790910a77f36134f7abb857266d108",
+    "seed": 42
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "ecaaca33ab472598cf0a6df97a16fa396e22f724dbac2d23389ec8a65e9c3dd1",
+    "best_epoch": 52,
+    "core": "lrc_real",
+    "dataset": "CharacterTrajectories",
+    "epochs": 62,
+    "fixed": 11,
+    "full": {
+      "accuracy": 0.9846796657381616,
+      "correct": 1414,
+      "loss": 0.05995626375079155,
+      "n": 1436
+    },
+    "full_sha": "fc54e2afe9d8104c4b06e4eae246836f5a8d4e9caefbb65408a7fcc34ac3e4dd",
+    "harmed": 2,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9784122562674095,
+      "correct": 1405,
+      "loss": 0.0806671753525734,
+      "n": 1436
+    },
+    "original_sha": "e31a5daa4c41b570a05b96f6357b92447f39765a0661129b7fb99c4a0e9602ea",
+    "pure": {
+      "accuracy": 0.9777158774373259,
+      "correct": 1404,
+      "loss": 0.07857031375169754,
+      "n": 1436
+    },
+    "pure_sha": "01f911e4ff01ca6c064a050c757c800dfe314306d4fe3074f7db3fa7bb009911",
+    "seed": 42
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "90c68a46f199e057182d4720f8cc0fe550583bae7471e9d7b4c24726f489e715",
+    "best_epoch": 11,
+    "core": "lru",
+    "dataset": "CharacterTrajectories",
+    "epochs": 21,
+    "fixed": 1,
+    "full": {
+      "accuracy": 0.9818941504178273,
+      "correct": 1410,
+      "loss": 0.08230672776699066,
+      "n": 1436
+    },
+    "full_sha": "12f89654819b317ea6ef24675aeb1c27648f43ee44eba517cb18fc2adcb8a5b0",
+    "harmed": 1,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9818941504178273,
+      "correct": 1410,
+      "loss": 0.08243892341852188,
+      "n": 1436
+    },
+    "original_sha": "7b48e7031741477545cf373e90b7d876f6b98b58dccfdf876e48c3cc1890a5bc",
+    "pure": {
+      "accuracy": 0.9770194986072424,
+      "correct": 1403,
+      "loss": 0.105415940284729,
+      "n": 1436
+    },
+    "pure_sha": "cf9c227b5c79da33fa6e06f7f10236da84853d5848a0205cddcd9987c002c175",
+    "seed": 42
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "e593c0049aa42365e9df3305f333c3df476d0bde758e6a757e02983ed17b1638",
+    "best_epoch": 5,
+    "core": "mamba2",
+    "dataset": "CharacterTrajectories",
+    "epochs": 15,
+    "fixed": 4,
+    "full": {
+      "accuracy": 0.9895543175487466,
+      "correct": 1421,
+      "loss": 0.04148855060338974,
+      "n": 1436
+    },
+    "full_sha": "2eca61fb6a1c1d38563ad1356821b02265eecc48e4cb64bd244a83e6126e3632",
+    "harmed": 3,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9888579387186629,
+      "correct": 1420,
+      "loss": 0.051728952676057816,
+      "n": 1436
+    },
+    "original_sha": "0885bcb832531a8a008182bfc805eb586d9536184ae56b7da71b6c11d948b660",
+    "pure": {
+      "accuracy": 0.9874651810584958,
+      "correct": 1418,
+      "loss": 0.05077594518661499,
+      "n": 1436
+    },
+    "pure_sha": "3c04fac76a20d42123b893e881e823534ddd24c0af5235e3b988fe23d71c84b8",
+    "seed": 42
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "e95dbf8bb72a800325f1abcf853479e67525ff146ef871bc3addc25f2886cec9",
+    "best_epoch": 6,
+    "core": "mamba3",
+    "dataset": "CharacterTrajectories",
+    "epochs": 16,
+    "fixed": 1,
+    "full": {
+      "accuracy": 0.9909470752089137,
+      "correct": 1423,
+      "loss": 0.03256766125559807,
+      "n": 1436
+    },
+    "full_sha": "260420e013e471bc5b35ca975c34cae06af50147471298465beb3045c4f4833f",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9902506963788301,
+      "correct": 1422,
+      "loss": 0.0329393669962883,
+      "n": 1436
+    },
+    "original_sha": "55641babd3a27abea47d4e38aa1a12dc8ecd15ad5dbc817aa26dd875cd302705",
+    "pure": {
+      "accuracy": 0.9874651810584958,
+      "correct": 1418,
+      "loss": 0.04314117878675461,
+      "n": 1436
+    },
+    "pure_sha": "ed3019b534f7b5fc7fde2aaa709fb8ff459076a27bd34eb0712aeeadadced0ed",
+    "seed": 42
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "e3b73135beaed287f91368870fd015015aa07c7cc6297fa953a18f3e33d0cbcd",
+    "best_epoch": 10,
+    "core": "linoss_im",
+    "dataset": "CharacterTrajectories",
+    "epochs": 20,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.9930362116991643,
+      "correct": 1426,
+      "loss": 0.044125769287347794,
+      "n": 1436
+    },
+    "full_sha": "6a4462ba8a678b2bc629bfeab4df44ca59bea04668ea81e30ebfabeccfbcf4d9",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9930362116991643,
+      "correct": 1426,
+      "loss": 0.04406321793794632,
+      "n": 1436
+    },
+    "original_sha": "c2a3728352d92ab8089e2e12dca3bd415407cff9268337f7bcfc2ada2aa45b5a",
+    "pure": {
+      "accuracy": 0.9923398328690808,
+      "correct": 1425,
+      "loss": 0.04496150463819504,
+      "n": 1436
+    },
+    "pure_sha": "b5110b4fa716b33dc6de2a36a5dcd23f8de41ad6d50d72d14548f31307156f52",
+    "seed": 2021
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "311c88018e757933626b6a2dd74f1cfa6187330dee0daaf98f29989c83371020",
+    "best_epoch": 21,
+    "core": "lrc_real",
+    "dataset": "CharacterTrajectories",
+    "epochs": 31,
+    "fixed": 0,
+    "full": {
+      "accuracy": 0.9895543175487466,
+      "correct": 1421,
+      "loss": 0.05387435853481293,
+      "n": 1436
+    },
+    "full_sha": "145e325d6d7844d26b05262c4012ad460559b6c7ffe7544d85a62b5c8a593755",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9895543175487466,
+      "correct": 1421,
+      "loss": 0.054229460656642914,
+      "n": 1436
+    },
+    "original_sha": "a4ca5de1377ca3f818309445c3b7886628a957951430989eea981691d6f54469",
+    "pure": {
+      "accuracy": 0.9735376044568245,
+      "correct": 1398,
+      "loss": 0.09072308242321014,
+      "n": 1436
+    },
+    "pure_sha": "0683b2aeb14ea0d18604e2a7641b6794aa1de26d74624c0c97dc4afd864509dc",
+    "seed": 2021
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "2e22b80cf86387cdcf8180f8339bf7b8e98f3dce290ca57f07a5e47b2f4828ba",
+    "best_epoch": 2,
+    "core": "lru",
+    "dataset": "CharacterTrajectories",
+    "epochs": 12,
+    "fixed": 1,
+    "full": {
+      "accuracy": 0.9853760445682451,
+      "correct": 1415,
+      "loss": 0.07134365290403366,
+      "n": 1436
+    },
+    "full_sha": "986b4d1b9fc3fa358fd40a707d60a7a495d140c9689bcea4e88870fd31cc06bf",
+    "harmed": 0,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9846796657381616,
+      "correct": 1414,
+      "loss": 0.0712488666176796,
+      "n": 1436
+    },
+    "original_sha": "640d03ca7ebe70e51dd741de889efd5515e0826c30f3d5b6ce981116363908df",
+    "pure": {
+      "accuracy": 0.9825905292479109,
+      "correct": 1411,
+      "loss": 0.07744837552309036,
+      "n": 1436
+    },
+    "pure_sha": "90538d85d29c68492ecb9a9262dbd6ceb3cea42c548e69a1b5d7cabb6fd83535",
+    "seed": 2021
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "e7fcceac320f644043ae58ec305dd2d799b9e046a09e373958f62b4d80aac079",
+    "best_epoch": 10,
+    "core": "mamba2",
+    "dataset": "CharacterTrajectories",
+    "epochs": 20,
+    "fixed": 2,
+    "full": {
+      "accuracy": 0.9860724233983287,
+      "correct": 1416,
+      "loss": 0.06255616247653961,
+      "n": 1436
+    },
+    "full_sha": "d43679ea6166845a7074dee2d51d75651427ba8ee323f82c007e1ce575aaefe0",
+    "harmed": 2,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9860724233983287,
+      "correct": 1416,
+      "loss": 0.05864860117435455,
+      "n": 1436
+    },
+    "original_sha": "31d97133253d6a7a2cdcb03c4d4a59633c685855fbcc13b377705d218c545016",
+    "pure": {
+      "accuracy": 0.983983286908078,
+      "correct": 1413,
+      "loss": 0.05891577526926994,
+      "n": 1436
+    },
+    "pure_sha": "78623ce6a3246a2be348be3e2a25da903d8f9994c23b97071501a18a889135c1",
+    "seed": 2021
+  },
+  {
+    "arm": "interaction8",
+    "baseline": "24ee5d5dbcbecf021c4e7965a2f8149ac9d80b4470f3bfff7962b957a5d7ea22",
+    "best_epoch": 16,
+    "core": "mamba3",
+    "dataset": "CharacterTrajectories",
+    "epochs": 26,
+    "fixed": 1,
+    "full": {
+      "accuracy": 0.9895543175487466,
+      "correct": 1421,
+      "loss": 0.03913139924407005,
+      "n": 1436
+    },
+    "full_sha": "0959a50cf2660a6aff519bbd2606fb6eea5785419f2c90235bc8d525bfe6e90c",
+    "harmed": 3,
+    "notice": "TEST accuracy used for checkpoint selection; author score = TEST accuracy - 1e-5 * TEST loss (mean of batch means); equal score replaces checkpoint; patience=10; stop at TEST accuracy=1.0; not an independent test estimate",
+    "original271": {
+      "accuracy": 0.9909470752089137,
+      "correct": 1423,
+      "loss": 0.0355745367705822,
+      "n": 1436
+    },
+    "original_sha": "f5fc999b74697776dfdbbe08a090864071a164c693263a2fc25738c966b94367",
+    "pure": {
+      "accuracy": 0.983983286908078,
+      "correct": 1413,
+      "loss": 0.05944160372018814,
+      "n": 1436
+    },
+    "pure_sha": "35d2830ed51c96165d61e7360af52d0f97511f32f256d277fa2ba7ebde387c07",
+    "seed": 2021
+  }
+]
