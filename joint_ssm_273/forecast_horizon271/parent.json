@@ -1,0 +1,26 @@
+{
+  "commit": "3eda594fe989377aabbf461882115539d277b222",
+  "sha256": {
+    "input271.py": "0d7eaf63d6f3f7e30b33e20dc3a728c5e04dcd98d261e273ee046577ba3bcba0",
+    "protocol.json": "776b9d826e089fdd1471636016e4ce1b8aa7a6f47df076f5484b88a7d8090b73",
+    "src/forecast282/data.py": "da871cd877beffec96b6cbf5e8c1b3cc8a4c7585267d7c37830548b63724a807",
+    "src/forecast282/graphs/ETTh1.json": "a2492e4e00fa8e159fc57bac45f834733f6125194921af3c6d251809d1a8bee7",
+    "src/forecast282/graphs/ETTh2.json": "deb6da6b561f1e52d16eba64574291553c467b8222983dc3897e724efe0f1b3c",
+    "src/forecast282/graphs/ETTm1.json": "71ef17f8eb99908004a52796aae888267c48dec234dd0315e1b424fe683e21c6",
+    "src/forecast282/graphs/ETTm2.json": "7c1a3a0d5d40bf88d3dfe13024da0af755ae842fef1e98e4edd4bba3849df273",
+    "src/forecast282/graphs/Electricity.json": "cb7bbd4d7d4de8b66a94e0594000d8152805b6e1f73c94cc87322c20072a2995",
+    "src/forecast282/graphs/Weather.json": "22df2d246ef872c1439cb09f18d890608b500b87c948b4f84f743344702d114d",
+    "src/forecast282/readout.py": "31c5d8a4d21aab1dd84df21d09ab5cae8355912330a32ff264b4c931cc2d2d6b",
+    "src/forecast282/run.py": "f4cc5279d736a5797ee1e436f0e3a94e7ba952ed90ad8bf11a96a4a7a0b5b121",
+    "src/forecast285/audit.json": "a5745f8220024da42cc7446de13e8b3e4190cd460287bf6d7d721166c7aa4d6a",
+    "src/forecast285/models.py": "af7d38f7f7f6689772517a954a44215b6dda0571b29460ab5e4e86eaba16f6c7",
+    "src/forecast286/model.py": "85f5e9a655ce027ee14f1340e9596fd16e075598f420bad5e53c591e8a1dda33",
+    "src/forecast286/run.py": "eab6051e9a1bf0e9379a49e95e81642ab00f49f3a6234b4373468dac433cd2f8",
+    "src/frozen271/model271.py": "f1c8a79a08b0d7b980ad26c4a8e411653f6c096b827a05252895813e646d7eb4",
+    "src/helpers.py": "55915de059594662dde721e1dd05bacb60de27ac7bd9949eba1bdc2835017f76",
+    "src/lrc_scan.py": "f7252601a3eb82e636d8c85ebaa07b5929ffa449a9d3f1bd9c0d44ac7539b016",
+    "src/model.py": "f7c88b07abebf59dfa26a2dad0b4be5963f6fc36c07212b19b35c7494648348b",
+    "src/relational_scan_266.py": "68fb8e1e46ba5dfc28b93e551206d419763addf55e67a718275ceeb298f85d2a",
+    "worker.py": "91a904e7d8298dee48235068c55066d17b481a1a8d2725223376ac62afc049ef"
+  }
+}
