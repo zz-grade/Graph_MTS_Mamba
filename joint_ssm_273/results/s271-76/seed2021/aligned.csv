@@ -1,0 +1,11 @@
+dataset,backbone,seed,micro,best_epoch,epochs,arm,test_n,correct,accuracy,pure_micro,pure_correct,joint271_correct,frozen271_correct
+MotorImagery,linoss_im,2021,2,5,15,base76,100,55,0.55,2,54,54,54
+MotorImagery,lrc_real,2021,2,11,21,base76,100,51,0.51,2,51,51,51
+MotorImagery,lru,2021,2,5,15,base76,100,55,0.55,2,53,53,54
+MotorImagery,mamba2,2021,2,2,12,base76,100,52,0.52,2,54,53,57
+MotorImagery,mamba3,2021,2,10,20,base76,100,53,0.53,2,51,60,50
+PEMS-SF,linoss_im,2021,3,20,30,base76,173,140,0.8092485549132948,3,137,143,141
+PEMS-SF,lrc_real,2021,3,45,55,base76,173,141,0.815028901734104,3,137,143,138
+PEMS-SF,lru,2021,3,20,30,base76,173,138,0.7976878612716763,3,135,139,142
+PEMS-SF,mamba2,2021,3,16,26,base76,173,140,0.8092485549132948,3,132,140,132
+PEMS-SF,mamba3,2021,3,16,26,base76,173,137,0.791907514450867,3,132,137,134
