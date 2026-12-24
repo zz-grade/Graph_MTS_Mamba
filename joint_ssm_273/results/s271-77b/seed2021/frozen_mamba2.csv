@@ -1,0 +1,4 @@
+dataset,n,pure,joint,frozen,pure_pct,joint_pct,frozen_pct,vs_pure_pp,vs_joint_pp,fixed,hurt,original_losses,recovered,joint_fixed,retained,best,epochs,original271_correct,changed_vs_271,fixed_vs_271,hurt_vs_271
+FingerMovements,100,60,52,59,60.0,52.0,59.0,-1.0,7.0,1,2,21,19,13,1,1,11,58,5,3,2
+HandMovementDirection,74,43,40,45,58.108108108108105,54.054054054054056,60.810810810810814,2.7027027027027026,6.756756756756757,4,2,4,3,1,0,6,16,45,2,1,1
+SelfRegulationSCP1,293,264,256,264,90.10238907849829,87.37201365187714,90.10238907849829,0.0,2.7303754266211606,6,6,14,14,6,0,7,17,263,11,6,5
