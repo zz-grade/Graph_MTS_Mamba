@@ -2,6 +2,12 @@
 
 两台机器以本文件为准。当前推荐起点为 **273 / ref，16/32/128，从头联合训练，关闭关系到变量的反馈**。使用方法见 [README](README.md)。本文件不触发训练。
 
+## 2026-12-24 · 实验端 · 271-77B 冻结分类与 M 路辅助监督
+
+[冻结分类对照与两组 M 路小试](results/s271-77b/seed2021/experiment-frozen/README.md) · 北京时间 2026-12-24 18:03:50
+
+77B 冻结训练已核验 123/145 项，优先组 123/125 项。24 个数据集的五主干均已完成，120 项等权平均准确率为 Pure 68.99%、原 271 冻结 72.23%、77B 冻结 72.51%。77B 相对 271 为 31 胜、59 平、30 负。FaceDetection 的三项已完成结果单列。两种 M 路辅助监督各完成 10 项，各项最佳准确率均与无辅助监督时持平。种子 2021，TEST 参与选模与早停。
+
 ## 2026-12-24 · 设计端 · 271-77B 基础版结构与阶段结果
 
 [结构与无数据检查](s271_77b/README.md) · [结果和逐项 CSV](results/s271-77b/seed2021/README.md) · [完整覆盖表](results/s271-77b/seed2021/coverage.csv) · [实验端 271-76](results/s271-76/seed2021/README.md)
@@ -2491,3 +2497,135 @@ LRU 平均 +0.749 个百分点，1 胜 2 负。Mamba-2 平均 −0.478 个百分
 | PEMS-SF | mamba2 | base76 | 16/32/128 | 2021 | 3 | 16/26 | 140/173 (80.92%) | 22439d157c | a173f070e4 |
 | PEMS-SF | mamba3 | base76 | 16/32/128 | 2021 | 3 | 16/26 | 137/173 (79.19%) | 22439d157c | a173f070e4 |
 <!-- end exp1224-271-76-micro23 -->
+
+<!-- begin exp-27177b-frozen-20261224 -->
+### exp-27177b-frozen-20261224
+
+以下仅列已核验的 123 项，计划共 145 项。TEST 参与选优。
+
+| 数据集 | 骨干 | 组 | 宽度 | 种子 | 微批 | 最佳/总轮 | 正确数与准确率 | 源码摘要 | 配置摘要 |
+|---|---|---|---|---:|---:|---:|---|---|---|
+| ArticularyWordRecognition | linoss_im | frozen | 16/32/128 | 2021 | 16 | 2/12 | 291/300 (97.00%) | f48b8f8272 | 591d07dd2f |
+| ArticularyWordRecognition | lrc_real | frozen | 16/32/128 | 2021 | 16 | 99/100 | 205/300 (68.33%) | f48b8f8272 | 591d07dd2f |
+| ArticularyWordRecognition | lru | frozen | 16/32/128 | 2021 | 16 | 1/11 | 275/300 (91.67%) | f48b8f8272 | 591d07dd2f |
+| ArticularyWordRecognition | mamba2 | frozen | 16/32/128 | 2021 | 16 | 16/26 | 292/300 (97.33%) | 2bf76d8ed3 | 591d07dd2f |
+| ArticularyWordRecognition | mamba3 | frozen | 16/32/128 | 2021 | 16 | 1/11 | 293/300 (97.67%) | c9ffb988b7 | 591d07dd2f |
+| AtrialFibrillation | linoss_im | frozen | 16/32/128 | 2021 | 16 | 24/34 | 6/15 (40.00%) | f48b8f8272 | 5e76d47c17 |
+| AtrialFibrillation | lrc_real | frozen | 16/32/128 | 2021 | 16 | 86/96 | 8/15 (53.33%) | f48b8f8272 | 5e76d47c17 |
+| AtrialFibrillation | lru | frozen | 16/32/128 | 2021 | 16 | 54/64 | 6/15 (40.00%) | f48b8f8272 | 5e76d47c17 |
+| AtrialFibrillation | mamba2 | frozen | 16/32/128 | 2021 | 16 | 9/19 | 6/15 (40.00%) | 2bf76d8ed3 | 5e76d47c17 |
+| AtrialFibrillation | mamba3 | frozen | 16/32/128 | 2021 | 16 | 47/57 | 7/15 (46.67%) | c9ffb988b7 | 5e76d47c17 |
+| BasicMotions | linoss_im | frozen | 16/32/128 | 2021 | 16 | 1/1 | 40/40 (100.00%) | f48b8f8272 | 44e564eab0 |
+| BasicMotions | lrc_real | frozen | 16/32/128 | 2021 | 16 | 82/82 | 40/40 (100.00%) | f48b8f8272 | 44e564eab0 |
+| BasicMotions | lru | frozen | 16/32/128 | 2021 | 16 | 57/57 | 40/40 (100.00%) | f48b8f8272 | 44e564eab0 |
+| BasicMotions | mamba2 | frozen | 16/32/128 | 2021 | 16 | 1/1 | 40/40 (100.00%) | 2bf76d8ed3 | 44e564eab0 |
+| BasicMotions | mamba3 | frozen | 16/32/128 | 2021 | 16 | 1/1 | 40/40 (100.00%) | c9ffb988b7 | 44e564eab0 |
+| CharacterTrajectories | linoss_im | frozen | 16/32/128 | 2021 | 16 | 10/20 | 1426/1436 (99.30%) | f48b8f8272 | 1e27ad119d |
+| CharacterTrajectories | lrc_real | frozen | 16/32/128 | 2021 | 16 | 21/31 | 1418/1436 (98.75%) | f48b8f8272 | 1e27ad119d |
+| CharacterTrajectories | lru | frozen | 16/32/128 | 2021 | 16 | 4/14 | 1413/1436 (98.40%) | f48b8f8272 | 1e27ad119d |
+| CharacterTrajectories | mamba2 | frozen | 16/32/128 | 2021 | 16 | 21/31 | 1417/1436 (98.68%) | 2bf76d8ed3 | 1e27ad119d |
+| CharacterTrajectories | mamba3 | frozen | 16/32/128 | 2021 | 16 | 41/51 | 1423/1436 (99.09%) | c9ffb988b7 | 1e27ad119d |
+| Cricket | linoss_im | frozen | 16/32/128 | 2021 | 16 | 63/73 | 71/72 (98.61%) | f48b8f8272 | 23ca55ede5 |
+| Cricket | lrc_real | frozen | 16/32/128 | 2021 | 16 | 6/16 | 66/72 (91.67%) | f48b8f8272 | 23ca55ede5 |
+| Cricket | lru | frozen | 16/32/128 | 2021 | 16 | 19/29 | 66/72 (91.67%) | f48b8f8272 | 23ca55ede5 |
+| Cricket | mamba2 | frozen | 16/32/128 | 2021 | 16 | 1/11 | 69/72 (95.83%) | 2bf76d8ed3 | 23ca55ede5 |
+| Cricket | mamba3 | frozen | 16/32/128 | 2021 | 16 | 51/61 | 71/72 (98.61%) | c9ffb988b7 | 23ca55ede5 |
+| ERing | linoss_im | frozen | 16/32/128 | 2021 | 16 | 3/13 | 244/270 (90.37%) | f48b8f8272 | ca7855cbf6 |
+| ERing | lrc_real | frozen | 16/32/128 | 2021 | 16 | 35/45 | 85/270 (31.48%) | f48b8f8272 | ca7855cbf6 |
+| ERing | lru | frozen | 16/32/128 | 2021 | 16 | 6/16 | 230/270 (85.19%) | f48b8f8272 | ca7855cbf6 |
+| ERing | mamba2 | frozen | 16/32/128 | 2021 | 16 | 52/62 | 245/270 (90.74%) | 2bf76d8ed3 | ca7855cbf6 |
+| ERing | mamba3 | frozen | 16/32/128 | 2021 | 16 | 7/17 | 240/270 (88.89%) | c9ffb988b7 | ca7855cbf6 |
+| EigenWorms | linoss_im | frozen | 16/32/128 | 2021 | 4 | 44/54 | 109/131 (83.21%) | f48b8f8272 | 90aeb35b17 |
+| EigenWorms | lrc_real | frozen | 16/32/128 | 2021 | 4 | 6/16 | 83/131 (63.36%) | f48b8f8272 | 90aeb35b17 |
+| EigenWorms | lru | frozen | 16/32/128 | 2021 | 4 | 1/11 | 105/131 (80.15%) | f48b8f8272 | 90aeb35b17 |
+| EigenWorms | mamba2 | frozen | 16/32/128 | 2021 | 4 | 49/59 | 112/131 (85.50%) | 2bf76d8ed3 | 90aeb35b17 |
+| EigenWorms | mamba3 | frozen | 16/32/128 | 2021 | 4 | 30/40 | 108/131 (82.44%) | c9ffb988b7 | 90aeb35b17 |
+| Epilepsy | linoss_im | frozen | 16/32/128 | 2021 | 16 | 36/46 | 132/138 (95.65%) | f48b8f8272 | 04e331926d |
+| Epilepsy | lrc_real | frozen | 16/32/128 | 2021 | 16 | 8/18 | 86/138 (62.32%) | f48b8f8272 | 04e331926d |
+| Epilepsy | lru | frozen | 16/32/128 | 2021 | 16 | 4/14 | 132/138 (95.65%) | f48b8f8272 | 04e331926d |
+| Epilepsy | mamba2 | frozen | 16/32/128 | 2021 | 16 | 42/52 | 135/138 (97.83%) | 2bf76d8ed3 | 04e331926d |
+| Epilepsy | mamba3 | frozen | 16/32/128 | 2021 | 16 | 9/19 | 130/138 (94.20%) | c9ffb988b7 | 04e331926d |
+| EthanolConcentration | linoss_im | frozen | 16/32/128 | 2021 | 16 | 1/11 | 85/263 (32.32%) | f48b8f8272 | be6933480c |
+| EthanolConcentration | lrc_real | frozen | 16/32/128 | 2021 | 16 | 5/15 | 81/263 (30.80%) | f48b8f8272 | be6933480c |
+| EthanolConcentration | lru | frozen | 16/32/128 | 2021 | 16 | 2/12 | 83/263 (31.56%) | f48b8f8272 | be6933480c |
+| EthanolConcentration | mamba2 | frozen | 16/32/128 | 2021 | 16 | 1/11 | 81/263 (30.80%) | 2bf76d8ed3 | be6933480c |
+| EthanolConcentration | mamba3 | frozen | 16/32/128 | 2021 | 16 | 3/13 | 81/263 (30.80%) | c9ffb988b7 | be6933480c |
+| FaceDetection | linoss_im | frozen | 16/32/128 | 2021 | 16 | 1/11 | 2400/3524 (68.10%) | f48b8f8272 | 50027ccc29 |
+| FaceDetection | mamba2 | frozen | 16/32/128 | 2021 | 16 | 1/11 | 2381/3524 (67.57%) | 2bf76d8ed3 | 50027ccc29 |
+| FaceDetection | mamba3 | frozen | 16/32/128 | 2021 | 16 | 6/16 | 2272/3524 (64.47%) | c9ffb988b7 | 50027ccc29 |
+| FingerMovements | linoss_im | frozen | 16/32/128 | 2021 | 16 | 6/16 | 56/100 (56.00%) | f48b8f8272 | 540046c3a8 |
+| FingerMovements | lrc_real | frozen | 16/32/128 | 2021 | 16 | 6/16 | 57/100 (57.00%) | f48b8f8272 | 540046c3a8 |
+| FingerMovements | lru | frozen | 16/32/128 | 2021 | 16 | 2/12 | 54/100 (54.00%) | f48b8f8272 | 540046c3a8 |
+| FingerMovements | mamba2 | frozen | 16/32/128 | 2021 | 16 | 3/13 | 60/100 (60.00%) | 2bf76d8ed3 | 540046c3a8 |
+| FingerMovements | mamba3 | frozen | 16/32/128 | 2021 | 16 | 1/11 | 60/100 (60.00%) | c9ffb988b7 | 540046c3a8 |
+| HandMovementDirection | linoss_im | frozen | 16/32/128 | 2021 | 16 | 6/16 | 50/74 (67.57%) | f48b8f8272 | 27b127030a |
+| HandMovementDirection | lrc_real | frozen | 16/32/128 | 2021 | 16 | 1/11 | 30/74 (40.54%) | f48b8f8272 | 27b127030a |
+| HandMovementDirection | lru | frozen | 16/32/128 | 2021 | 16 | 2/12 | 25/74 (33.78%) | f48b8f8272 | 27b127030a |
+| HandMovementDirection | mamba2 | frozen | 16/32/128 | 2021 | 16 | 2/12 | 46/74 (62.16%) | 2bf76d8ed3 | 27b127030a |
+| HandMovementDirection | mamba3 | frozen | 16/32/128 | 2021 | 16 | 1/11 | 47/74 (63.51%) | c9ffb988b7 | 27b127030a |
+| Handwriting | linoss_im | frozen | 16/32/128 | 2021 | 16 | 15/25 | 482/850 (56.71%) | f48b8f8272 | e1207f9d3a |
+| Handwriting | lrc_real | frozen | 16/32/128 | 2021 | 16 | 22/32 | 45/850 (5.29%) | f48b8f8272 | e1207f9d3a |
+| Handwriting | lru | frozen | 16/32/128 | 2021 | 16 | 76/86 | 132/850 (15.53%) | f48b8f8272 | e1207f9d3a |
+| Handwriting | mamba2 | frozen | 16/32/128 | 2021 | 16 | 3/13 | 309/850 (36.35%) | 2bf76d8ed3 | e1207f9d3a |
+| Handwriting | mamba3 | frozen | 16/32/128 | 2021 | 16 | 8/18 | 376/850 (44.24%) | c9ffb988b7 | e1207f9d3a |
+| Heartbeat | linoss_im | frozen | 16/32/128 | 2021 | 16 | 7/17 | 160/205 (78.05%) | f48b8f8272 | f73f0eae0e |
+| Heartbeat | lrc_real | frozen | 16/32/128 | 2021 | 16 | 1/11 | 156/205 (76.10%) | f48b8f8272 | f73f0eae0e |
+| Heartbeat | lru | frozen | 16/32/128 | 2021 | 16 | 27/37 | 166/205 (80.98%) | f48b8f8272 | f73f0eae0e |
+| Heartbeat | mamba2 | frozen | 16/32/128 | 2021 | 16 | 7/17 | 161/205 (78.54%) | 2bf76d8ed3 | f73f0eae0e |
+| Heartbeat | mamba3 | frozen | 16/32/128 | 2021 | 16 | 6/16 | 161/205 (78.54%) | c9ffb988b7 | f73f0eae0e |
+| JapaneseVowels | linoss_im | frozen | 16/32/128 | 2021 | 16 | 1/11 | 361/370 (97.57%) | f48b8f8272 | bc310a481a |
+| JapaneseVowels | lrc_real | frozen | 16/32/128 | 2021 | 16 | 1/11 | 352/370 (95.14%) | f48b8f8272 | bc310a481a |
+| JapaneseVowels | lru | frozen | 16/32/128 | 2021 | 16 | 1/11 | 367/370 (99.19%) | f48b8f8272 | bc310a481a |
+| JapaneseVowels | mamba2 | frozen | 16/32/128 | 2021 | 16 | 1/11 | 364/370 (98.38%) | 2bf76d8ed3 | bc310a481a |
+| JapaneseVowels | mamba3 | frozen | 16/32/128 | 2021 | 16 | 1/11 | 361/370 (97.57%) | c9ffb988b7 | bc310a481a |
+| LSST | linoss_im | frozen | 16/32/128 | 2021 | 16 | 20/30 | 1120/2466 (45.42%) | f48b8f8272 | 6e671d3af1 |
+| LSST | lrc_real | frozen | 16/32/128 | 2021 | 16 | 6/16 | 1004/2466 (40.71%) | f48b8f8272 | 6e671d3af1 |
+| LSST | lru | frozen | 16/32/128 | 2021 | 16 | 7/17 | 982/2466 (39.82%) | f48b8f8272 | 6e671d3af1 |
+| LSST | mamba2 | frozen | 16/32/128 | 2021 | 16 | 6/16 | 998/2466 (40.47%) | 2bf76d8ed3 | 6e671d3af1 |
+| LSST | mamba3 | frozen | 16/32/128 | 2021 | 16 | 6/16 | 998/2466 (40.47%) | c9ffb988b7 | 6e671d3af1 |
+| NATOPS | linoss_im | frozen | 16/32/128 | 2021 | 16 | 1/11 | 159/180 (88.33%) | f48b8f8272 | e164b3b703 |
+| NATOPS | lrc_real | frozen | 16/32/128 | 2021 | 16 | 8/18 | 155/180 (86.11%) | f48b8f8272 | e164b3b703 |
+| NATOPS | lru | frozen | 16/32/128 | 2021 | 16 | 1/11 | 170/180 (94.44%) | f48b8f8272 | e164b3b703 |
+| NATOPS | mamba2 | frozen | 16/32/128 | 2021 | 16 | 5/15 | 176/180 (97.78%) | 2bf76d8ed3 | e164b3b703 |
+| NATOPS | mamba3 | frozen | 16/32/128 | 2021 | 16 | 3/13 | 174/180 (96.67%) | c9ffb988b7 | e164b3b703 |
+| PenDigits | linoss_im | frozen | 16/32/128 | 2021 | 16 | 19/29 | 3458/3498 (98.86%) | f48b8f8272 | 4b3b1b8420 |
+| PenDigits | lrc_real | frozen | 16/32/128 | 2021 | 16 | 4/14 | 3444/3498 (98.46%) | f48b8f8272 | 4b3b1b8420 |
+| PenDigits | lru | frozen | 16/32/128 | 2021 | 16 | 7/17 | 3434/3498 (98.17%) | f48b8f8272 | 4b3b1b8420 |
+| PenDigits | mamba2 | frozen | 16/32/128 | 2021 | 16 | 15/25 | 3456/3498 (98.80%) | 2bf76d8ed3 | 4b3b1b8420 |
+| PenDigits | mamba3 | frozen | 16/32/128 | 2021 | 16 | 3/13 | 3458/3498 (98.86%) | c9ffb988b7 | 4b3b1b8420 |
+| PhonemeSpectra | linoss_im | frozen | 16/32/128 | 2021 | 16 | 13/23 | 809/3353 (24.13%) | f48b8f8272 | f9979e5db5 |
+| PhonemeSpectra | lrc_real | frozen | 16/32/128 | 2021 | 16 | 27/37 | 797/3353 (23.77%) | f48b8f8272 | f9979e5db5 |
+| PhonemeSpectra | lru | frozen | 16/32/128 | 2021 | 16 | 15/25 | 868/3353 (25.89%) | f48b8f8272 | f9979e5db5 |
+| PhonemeSpectra | mamba2 | frozen | 16/32/128 | 2021 | 16 | 9/19 | 920/3353 (27.44%) | 2bf76d8ed3 | f9979e5db5 |
+| PhonemeSpectra | mamba3 | frozen | 16/32/128 | 2021 | 16 | 2/12 | 884/3353 (26.36%) | c9ffb988b7 | f9979e5db5 |
+| RacketSports | linoss_im | frozen | 16/32/128 | 2021 | 16 | 3/13 | 132/152 (86.84%) | f48b8f8272 | 1a9dea9a6b |
+| RacketSports | lrc_real | frozen | 16/32/128 | 2021 | 16 | 68/78 | 134/152 (88.16%) | f48b8f8272 | 1a9dea9a6b |
+| RacketSports | lru | frozen | 16/32/128 | 2021 | 16 | 1/11 | 134/152 (88.16%) | f48b8f8272 | 1a9dea9a6b |
+| RacketSports | mamba2 | frozen | 16/32/128 | 2021 | 16 | 1/11 | 138/152 (90.79%) | 2bf76d8ed3 | 1a9dea9a6b |
+| RacketSports | mamba3 | frozen | 16/32/128 | 2021 | 16 | 27/37 | 136/152 (89.47%) | c9ffb988b7 | 1a9dea9a6b |
+| SelfRegulationSCP1 | linoss_im | frozen | 16/32/128 | 2021 | 16 | 1/11 | 262/293 (89.42%) | f48b8f8272 | 1adb94b211 |
+| SelfRegulationSCP1 | lrc_real | frozen | 16/32/128 | 2021 | 16 | 5/15 | 257/293 (87.71%) | f48b8f8272 | 1adb94b211 |
+| SelfRegulationSCP1 | lru | frozen | 16/32/128 | 2021 | 16 | 1/11 | 259/293 (88.40%) | f48b8f8272 | 1adb94b211 |
+| SelfRegulationSCP1 | mamba2 | frozen | 16/32/128 | 2021 | 16 | 2/12 | 266/293 (90.78%) | 2bf76d8ed3 | 1adb94b211 |
+| SelfRegulationSCP1 | mamba3 | frozen | 16/32/128 | 2021 | 16 | 12/22 | 262/293 (89.42%) | c9ffb988b7 | 1adb94b211 |
+| SelfRegulationSCP2 | linoss_im | frozen | 16/32/128 | 2021 | 16 | 1/11 | 105/180 (58.33%) | f48b8f8272 | 9b483a6634 |
+| SelfRegulationSCP2 | lrc_real | frozen | 16/32/128 | 2021 | 16 | 30/40 | 100/180 (55.56%) | f48b8f8272 | 9b483a6634 |
+| SelfRegulationSCP2 | lru | frozen | 16/32/128 | 2021 | 16 | 3/13 | 104/180 (57.78%) | f48b8f8272 | 9b483a6634 |
+| SelfRegulationSCP2 | mamba2 | frozen | 16/32/128 | 2021 | 16 | 10/20 | 100/180 (55.56%) | 2bf76d8ed3 | 9b483a6634 |
+| SelfRegulationSCP2 | mamba3 | frozen | 16/32/128 | 2021 | 16 | 2/12 | 102/180 (56.67%) | c9ffb988b7 | 9b483a6634 |
+| SpokenArabicDigits | linoss_im | frozen | 16/32/128 | 2021 | 16 | 5/15 | 2188/2199 (99.50%) | f48b8f8272 | cfa451f262 |
+| SpokenArabicDigits | lrc_real | frozen | 16/32/128 | 2021 | 16 | 23/33 | 2159/2199 (98.18%) | f48b8f8272 | cfa451f262 |
+| SpokenArabicDigits | lru | frozen | 16/32/128 | 2021 | 16 | 3/13 | 2176/2199 (98.95%) | f48b8f8272 | cfa451f262 |
+| SpokenArabicDigits | mamba2 | frozen | 16/32/128 | 2021 | 16 | 9/19 | 2187/2199 (99.45%) | 2bf76d8ed3 | cfa451f262 |
+| SpokenArabicDigits | mamba3 | frozen | 16/32/128 | 2021 | 16 | 10/20 | 2178/2199 (99.05%) | c9ffb988b7 | cfa451f262 |
+| StandWalkJump | linoss_im | frozen | 16/32/128 | 2021 | 16 | 86/96 | 9/15 (60.00%) | f48b8f8272 | 04ab5af380 |
+| StandWalkJump | lrc_real | frozen | 16/32/128 | 2021 | 16 | 58/68 | 8/15 (53.33%) | f48b8f8272 | 04ab5af380 |
+| StandWalkJump | lru | frozen | 16/32/128 | 2021 | 16 | 5/15 | 6/15 (40.00%) | f48b8f8272 | 04ab5af380 |
+| StandWalkJump | mamba2 | frozen | 16/32/128 | 2021 | 16 | 76/86 | 10/15 (66.67%) | 2bf76d8ed3 | 04ab5af380 |
+| StandWalkJump | mamba3 | frozen | 16/32/128 | 2021 | 16 | 28/38 | 5/15 (33.33%) | c9ffb988b7 | 04ab5af380 |
+| UWaveGestureLibrary | linoss_im | frozen | 16/32/128 | 2021 | 16 | 3/13 | 282/320 (88.12%) | f48b8f8272 | d84a96dd06 |
+| UWaveGestureLibrary | lrc_real | frozen | 16/32/128 | 2021 | 16 | 3/13 | 70/320 (21.88%) | f48b8f8272 | d84a96dd06 |
+| UWaveGestureLibrary | lru | frozen | 16/32/128 | 2021 | 16 | 3/13 | 261/320 (81.56%) | f48b8f8272 | d84a96dd06 |
+| UWaveGestureLibrary | mamba2 | frozen | 16/32/128 | 2021 | 16 | 1/11 | 285/320 (89.06%) | 2bf76d8ed3 | d84a96dd06 |
+| UWaveGestureLibrary | mamba3 | frozen | 16/32/128 | 2021 | 16 | 1/11 | 287/320 (89.69%) | c9ffb988b7 | d84a96dd06 |
+<!-- end exp-27177b-frozen-20261224 -->
