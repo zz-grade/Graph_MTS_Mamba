@@ -102,6 +102,9 @@ class EdgeInput(nn.Module):
                 edge = q.index_select(2,s) * key.index_select(2,d)
                 updates.append(graph.change(edge, eligible, src, dst, rev, n, "real"))
             change = torch.stack(updates,dim=2)
+        # Optional 271-101 increment. 91 alone has no extra parameters or reads.
+        if hasattr(self, "episode"):
+            change = change + self.episode(q, key, valid)
         r = unpack(prefix(b,(1-b)*(joint+pack(change))))
         state = F.layer_norm(r,(32,))
         return state*mask, q, key
